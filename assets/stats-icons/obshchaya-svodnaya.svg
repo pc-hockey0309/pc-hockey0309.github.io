@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#222222" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <clipPath id="sheet">
+      <rect x="13" y="10" width="38" height="44" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="13" y="10" width="38" height="44" rx="5" fill="#ffffff"/>
+  <g clip-path="url(#sheet)">
+    <rect x="13" y="10" width="38" height="11" fill="#C00000" stroke="none"/>
+  </g>
+  <rect x="13" y="10" width="38" height="44" rx="5"/>
+  <line x1="18" y1="29.5" x2="46" y2="29.5"/>
+  <line x1="18" y1="38.5" x2="46" y2="38.5"/>
+  <line x1="18" y1="47.5" x2="46" y2="47.5"/>
+  <line x1="32" y1="21" x2="32" y2="54"/>
+</svg>

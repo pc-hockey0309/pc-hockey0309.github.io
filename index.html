@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чемпионаты России по киберхоккею 2003–2009 — STILL ON THE SCOREBOARD</title>
+<link rel="icon" href="assets/logos/favicon.png">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:'Montserrat';src:url('assets/fonts/Montserrat-VariableFont_wght.ttf');font-weight:100 900;font-style:normal}
+@font-face{font-family:'Roboto Condensed';src:url('assets/fonts/RobotoCondensed-VariableFont_wght.ttf');font-weight:100 900;font-style:normal}
+@font-face{font-family:'Roboto Condensed';src:url('assets/fonts/RobotoCondensed-Italic-VariableFont_wght.ttf');font-weight:100 900;font-style:italic}
+
+:root{
+  --burg:#B0262E;
+  --burg2:#C4373F;
+  --dark:#14254A;
+  --darker:#0B1730;
+  --ink:#141A26;
+  --muted:#5F6878;
+  --line:#DDE2EA;
+  --blue:#3F7FD1;
+  --ice:#f4f7f9;
+  --cond:'Roboto Condensed','Arial Narrow',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Montserrat','Segoe UI',Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.cond{font-family:var(--cond)}
+
+/* ---------- header ---------- */
+.hdr{background:#fff;position:relative;z-index:5;border-bottom:1px solid var(--line)}
+.hdr:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,var(--dark) 0 22%,var(--burg) 22% 78%,var(--blue) 78% 100%)}
+.hdr-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:22px;padding:10px 20px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand img{width:auto;height:54px;object-fit:contain;display:block}
+.brand span{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:18px;line-height:1;color:var(--dark);letter-spacing:.01em}
+.brand span small{display:block;font-family:'Montserrat',sans-serif;font-style:normal;font-weight:600;font-size:9.5px;letter-spacing:.16em;color:var(--burg);margin-top:4px}
+.nav{display:flex;gap:2px;align-items:center;margin-left:auto}
+.nav .item{position:relative}
+.nav .item>a,.nav .item>span.lbl{display:flex;align-items:center;gap:6px;padding:9px 14px;font-family:var(--cond);font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;position:relative}
+.nav .item>a:hover,.nav .item:hover>span.lbl{color:var(--burg)}
+.nav .item:hover>span.lbl:after,.nav .item>a:hover:after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:3px;background:var(--burg);transform:skewX(-24deg)}
+.nav .caret{font-size:9px;color:var(--burg)}
+.dd{position:absolute;top:calc(100% + 4px);left:0;min-width:210px;background:#fff;border-top:3px solid var(--burg);box-shadow:0 14px 28px rgba(15,30,58,.18);padding:6px;display:none;z-index:10;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+.item:hover .dd{display:block}
+.dd a{display:block;padding:7px 10px;font-family:var(--cond);font-weight:600;font-size:16px;text-transform:uppercase;letter-spacing:.03em}
+.dd a:hover{background:#FBEDEE;color:var(--burg)}
+.search{position:relative;flex:0 0 240px}
+.search input{width:100%;height:38px;border:1px solid #d3cbc9;padding:0 16px 0 42px;font:500 13px 'Montserrat',sans-serif;background:#f7f8f9;color:var(--ink);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.search svg{position:absolute;left:16px;top:10px;width:18px;height:18px;z-index:2;pointer-events:none}
+.burger{display:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:#dfe6ec url('assets/arena/arena_bg_v4.jpg') center 30%/cover no-repeat}
+.hero .fx{position:absolute;inset:0;pointer-events:none;z-index:1}
+.hero .veil{position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.18) 30%,rgba(255,255,255,0) 55%,rgba(20,30,45,.10) 100%)}
+.stage{position:relative;z-index:2;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:262px 1fr 262px;gap:30px;align-items:center;padding:58px 24px 150px}
+
+/* jumbotron */
+.jumbo{position:relative;justify-self:center;width:100%;max-width:540px;order:2;filter:drop-shadow(0 30px 30px rgba(20,24,34,.45))}
+.hang{position:absolute;top:-58px;width:4px;height:60px;background:linear-gradient(90deg,#4a4f57,#c9ced5 50%,#4a4f57);z-index:0}
+.hang.h1{left:22%}.hang.h2{right:22%}
+.jb{position:relative;padding:3px;clip-path:polygon(22px 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%,0 22px);
+  background:linear-gradient(135deg,#f2f4f6 0%,#9aa1aa 18%,#e6e9ec 34%,#6d747d 52%,#cfd4d9 70%,#8b929b 86%,#eef0f2 100%)}
+.jb-in{position:relative;clip-path:polygon(20px 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%,0 20px);
+  background:linear-gradient(160deg,#1B2F5C 0%,#14254A 40%,#0C1830 100%);padding:14px 16px 14px}
+.jb-in:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,rgba(0,0,0,.04) 1px 3px);pointer-events:none}
+.jb-top{position:relative;display:flex;align-items:center;justify-content:space-between;padding:2px 10px 10px;color:#E6ECF6}
+.jb-top .t{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:.16em;font-size:15px}
+.jb-top .bar{height:3px;flex:1;margin:0 12px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));transform:skewX(-24deg)}
+.screen{position:relative;overflow:hidden;background:linear-gradient(180deg,#ffffff 0%,#eef1f4 100%);padding:16px 18px 14px;text-align:center;
+  clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.screen > img.sb-logo{position:relative;z-index:3;width:auto;height:176px;max-width:70%;object-fit:contain;display:block;margin:0 auto 8px;filter:drop-shadow(0 0 8px rgba(255,255,255,0.9))}
+.screen .sheen{position:absolute;inset:0;z-index:5;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.55) 48%,rgba(255,255,255,.15) 52%,rgba(255,255,255,0) 60%)}
+.screen .bug{z-index:4}
+.screen .grid{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;background:radial-gradient(circle,rgba(20,37,74,.08) 1px,transparent 1.4px) 0 0/7px 7px}
+.screen .sb-covers{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.screen .sb-wing{position:absolute;top:12px;height:186px;width:245px;opacity:0.43;filter:saturate(0.84) contrast(1.04)}
+.screen .sb-wing.left{left:0;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0.82) 0%,rgba(0,0,0,1) 10%,rgba(0,0,0,1) 58%,rgba(0,0,0,0.65) 72%,rgba(0,0,0,0.18) 86%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(90deg,rgba(0,0,0,0.82) 0%,rgba(0,0,0,1) 10%,rgba(0,0,0,1) 58%,rgba(0,0,0,0.65) 72%,rgba(0,0,0,0.18) 86%,rgba(0,0,0,0) 96%)}
+.screen .sb-wing.right{right:0;-webkit-mask-image:linear-gradient(270deg,rgba(0,0,0,0.82) 0%,rgba(0,0,0,1) 10%,rgba(0,0,0,1) 58%,rgba(0,0,0,0.65) 72%,rgba(0,0,0,0.18) 86%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(270deg,rgba(0,0,0,0.82) 0%,rgba(0,0,0,1) 10%,rgba(0,0,0,1) 58%,rgba(0,0,0,0.65) 72%,rgba(0,0,0,0.18) 86%,rgba(0,0,0,0) 96%)}
+.screen .sb-wing img.sb-c{position:absolute;margin:0;max-width:none;height:auto;border-radius:3px;border:1px solid rgba(20,37,74,0.16);box-shadow:0 6px 14px rgba(14,28,58,0.22),0 1px 3px rgba(0,0,0,0.12);object-fit:cover}
+.screen .sb-wing.left .c03{width:68px;height:96px;left:8px;top:46px;transform:rotate(-7deg);z-index:1}
+.screen .sb-wing.left .c04{width:70px;height:99px;left:40px;top:18px;transform:rotate(-3.5deg);z-index:2}
+.screen .sb-wing.left .c05{width:70px;height:99px;left:74px;top:46px;transform:rotate(-1deg);z-index:3}
+.screen .sb-wing.left .c06{width:68px;height:96px;left:108px;top:18px;transform:rotate(2deg);z-index:4}
+.screen .sb-wing.right .c07{width:72px;height:102px;right:104px;top:18px;transform:rotate(-2deg);z-index:3}
+.screen .sb-wing.right .c08{width:74px;height:105px;right:54px;top:44px;transform:rotate(2.5deg);z-index:2}
+.screen .sb-wing.right .c09{width:72px;height:102px;right:8px;top:18px;transform:rotate(6.5deg);z-index:1}
+.screen .sb-covers:after{content:"";position:absolute;left:0;right:0;bottom:0;height:96px;z-index:10;background:linear-gradient(180deg,rgba(242,244,247,0) 0%,rgba(240,243,246,0.75) 58%,rgba(238,241,244,1) 100%)}
+
+/* broadcast score bug */
+.bug{position:relative;z-index:3;margin:12px auto 0;display:flex;align-items:stretch;max-width:440px;height:84px;
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+.bug .tag{display:flex;align-items:center;justify-content:center;padding:0 22px 0 26px;background:linear-gradient(180deg,#C8323A,#B0262E 50%,#861A22);color:#fff;
+  font-family:var(--cond);font-weight:900;font-style:italic;font-size:40px;letter-spacing:.02em;
+  clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.bug .nums{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;background:
+  radial-gradient(circle, rgba(255,255,255,.06) 1px, transparent 1.4px) 0 0/5px 5px,
+  linear-gradient(180deg,#0a0a0c,#171518 60%,#0c0b0d);
+  margin-left:-14px;padding:0 10px 0 22px;position:relative;overflow:hidden}
+.bug .nums:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,0) 45%);pointer-events:none}
+.led{display:block;height:58px;width:auto}
+.bug .sep{display:flex;flex-direction:column;gap:12px;padding:0 2px}
+.bug .sep b{width:9px;height:9px;background:#ffd9b0;box-shadow:0 0 8px rgba(255,190,130,.9);display:block;transform:skewX(-8deg)}
+.bug .fl{display:flex;align-items:center;padding:0 22px 0 18px;background:linear-gradient(180deg,#2b2d33,#15161a);margin-left:-1px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.bug .flag{width:40px;height:27px;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(255,255,255,.45);box-shadow:0 1px 3px rgba(0,0,0,.6)}
+.bug .flag i{flex:1;display:block}
+.flag .w{background:#fff}.flag .b{background:#1d4a9c}.flag .r{background:#c8281c}
+.jb-bot{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;padding:11px 10px 0;color:#E6ECF6}
+.jb-bot span{font-family:var(--cond);font-weight:700;font-style:italic;text-transform:uppercase;letter-spacing:.22em;font-size:14px}
+.jb-bot i{display:block;width:46px;height:3px;background:var(--burg2);transform:skewX(-24deg)}
+
+/* fact panels */
+.fp{position:relative;justify-self:center;width:100%;max-width:262px;filter:drop-shadow(0 22px 22px rgba(20,24,34,.40))}
+.fp.l{order:1;transform:skewY(-2deg)}
+.fp.r{order:3;transform:skewY(2deg)}
+.fp .hd{position:relative;display:flex;align-items:center;gap:10px;height:46px;padding:0 22px;color:#fff;
+  background:linear-gradient(90deg,#8E1D25,#B0262E 60%,#C4373F);
+  clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.fp.r .hd{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 100%,16px 100%)}
+.fp .hd b{font-family:var(--cond);font-weight:900;font-style:italic;font-size:26px;letter-spacing:.14em}
+.fp .hd s{flex:1;height:3px;background:rgba(255,255,255,.55);transform:skewX(-24deg);text-decoration:none}
+.fp .bd{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(240,243,246,.94));padding:8px 20px 12px;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);
+  border-left:4px solid var(--dark)}
+.fp.r .bd{clip-path:polygon(0 0,100% 0,100% 100%,16px 100%,0 calc(100% - 16px));border-left:0;border-right:4px solid var(--dark)}
+.fp ul{list-style:none;margin:0;padding:0}
+.fp li{display:grid;grid-template-columns:minmax(78px,max-content) 1fr;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid rgba(20,37,74,.12)}
+.fp li:last-child{border-bottom:0}
+.fp li b{font-family:var(--cond);font-weight:900;font-style:italic;font-size:42px;padding-right:4px;line-height:.9;color:var(--burg);text-align:right;letter-spacing:-.01em}
+.fp li span{font-family:var(--cond);font-weight:700;text-transform:uppercase;font-size:17px;line-height:1.05;color:var(--dark);letter-spacing:.02em}
+.fp li small{display:block;font-family:'Montserrat',sans-serif;font-weight:500;text-transform:none;font-size:11px;line-height:1.3;color:#566070;margin-top:3px;letter-spacing:0}
+
+/* ice foreground transition */
+.ice{position:absolute;left:0;right:0;bottom:0;height:120px;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 55%,rgba(244,247,249,.95) 100%)}
+
+/* ---------- lower: boards area ---------- */
+.lower{position:relative;background:
+  linear-gradient(180deg,#f4f7f9 0%,#eef2f5 100%);}
+.lower:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background:url('assets/arena/boards_v4.jpg') center/cover}
+.lower .stripe{position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,var(--dark),var(--burg) 60%,var(--burg2));z-index:2}
+.lower-in{position:relative;z-index:3;max-width:1180px;margin:0 auto;padding:38px 24px 0}
+.shead{display:flex;align-items:center;gap:14px;margin:0 0 22px}
+.shead h2{margin:0;font-family:var(--cond);font-weight:900;font-style:italic;text-transform:uppercase;font-size:34px;letter-spacing:.03em;color:var(--dark);line-height:1}
+.shead .acc{width:54px;height:8px;background:var(--burg);transform:skewX(-24deg)}
+.shead .ln{flex:1;height:2px;background:linear-gradient(90deg,rgba(20,37,74,.35),rgba(20,37,74,0))}
+.shead .cnt{font-family:var(--cond);font-weight:700;font-style:italic;font-size:18px;color:var(--burg);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;flex-shrink:0}
+
+/* championship tiles */
+.tiles-wrap{overflow:visible}
+.tiles{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;padding:6px 4px 10px}
+.tile{position:relative;display:block;height:286px;filter:drop-shadow(0 12px 14px rgba(30,30,40,.22));transition:transform .18s}
+.tile:hover{transform:translateY(-4px)}
+.tile .in{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%);
+  background:linear-gradient(180deg,#ffffff 0%,#f1f3f5 100%);overflow:hidden}
+.tile .in:before{content:"";position:absolute;left:0;right:0;top:0;height:118px;background:linear-gradient(160deg,#14254A 0%,#0F1E3A 55%,#14254A 100%)}
+.tile .in:after{content:"";position:absolute;left:-20%;right:-20%;top:104px;height:16px;background:linear-gradient(90deg,var(--burg),var(--burg2));transform:skewY(-5deg)}
+.tile .streaks{position:absolute;left:0;right:0;top:0;height:118px;opacity:.22;background:repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.35) 14px 16px)}
+.tile .yr{position:absolute;top:16px;left:0;right:0;text-align:center;font-family:var(--cond);font-weight:900;font-style:italic;font-size:50px;line-height:1;color:#fff;letter-spacing:.01em;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.tile .puck{position:absolute;top:92px;left:50%;transform:translateX(-50%);width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 35% 30%,#3c3c40,#161618 55%,#0b0b0c);color:#fff;font-family:var(--cond);font-weight:900;font-style:italic;font-size:24px;
+  box-shadow:0 6px 10px rgba(0,0,0,.35), inset 0 0 0 3px #111, inset 0 0 0 5px #C4373F, inset 0 2px 4px rgba(255,255,255,.18);z-index:2}
+.tile .city{position:absolute;top:168px;left:4px;right:4px;text-align:center;font-family:var(--cond);font-weight:700;text-transform:uppercase;font-size:14px;white-space:nowrap;letter-spacing:.04em;color:#465060;line-height:1.15}
+.tile .ch{position:absolute;left:8px;right:8px;bottom:30px;text-align:center}
+.tile .ch small{display:block;font-family:var(--cond);font-weight:700;text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--burg2)}
+.tile .ch b{display:block;font-family:var(--cond);font-weight:900;font-style:italic;font-size:23px;color:var(--dark);line-height:1.05;margin-top:2px;word-break:break-word}
+.tile .edge{position:absolute;right:0;bottom:0;width:26px;height:26px;background:var(--burg);clip-path:polygon(100% 0,100% 100%,0 100%)}
+
+/* stats tiles */
+.stats{padding:40px 0 54px}
+.stiles{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding:0 4px}
+.st{position:relative;display:block;height:168px;filter:drop-shadow(0 10px 12px rgba(30,30,40,.16));transition:transform .18s}
+.st:hover{transform:translateY(-3px)}
+.st .in{position:absolute;inset:0;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
+  background:linear-gradient(180deg,#ffffff,#f2f4f6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:14px 8px 16px}
+.st .in:before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:linear-gradient(90deg,var(--burg),var(--burg2))}
+.st .in:after{content:"";position:absolute;right:0;bottom:0;width:18px;height:18px;background:var(--dark);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.st svg{width:58px;height:58px}
+.st .nm{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:18px;letter-spacing:.04em;color:var(--dark);text-align:center;line-height:1.05}
+.st:hover .nm{color:var(--burg)}
+
+/* footer */
+.ftr{background:var(--darker);position:relative}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--burg),var(--burg2) 70%,var(--blue))}
+.ftr-in{max-width:1180px;margin:0 auto;padding:22px 20px 24px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;font-family:var(--cond);font-weight:600;font-size:16px;text-transform:uppercase;letter-spacing:.06em;color:#E3E8F2}
+.ftr a{padding:2px 14px}
+.ftr a:hover{color:#fff}
+.ftr i{font-style:normal;color:#E0606A}
+
+/* ---------- mobile ---------- */
+@media (max-width:820px){
+  .hdr-in{flex-wrap:wrap;gap:10px 12px;padding:10px 14px}
+  .brand img{width:auto;height:46px}
+  .brand span{font-size:16px}
+  .burger{display:flex;margin-left:auto;width:40px;height:38px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:4px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+  .burger i{display:block;width:18px;height:2px;background:var(--dark)}
+  .search{order:3;flex:1 1 100%}
+  .nav{order:4;flex:1 1 100%;margin:0;flex-wrap:nowrap;justify-content:center;gap:0;border-top:1px solid var(--line);padding-top:4px}
+  .nav .item>a,.nav .item>span.lbl{padding:7px 5px;font-size:13.5px;white-space:nowrap;letter-spacing:.02em}
+  .dd{display:none!important}
+  .stage{grid-template-columns:1fr;gap:26px;padding:50px 16px 90px}
+  .jumbo{max-width:358px;order:1}
+  .hang{top:-50px;height:52px}
+  .fp{max-width:340px}
+  .fp.l,.fp.r{transform:none}
+  .fp.l{order:2}.fp.r{order:3}
+  .screen > img.sb-logo{width:auto;height:168px;max-width:82%}
+  .screen .sb-wing{width:118px;height:128px;top:8px;opacity:0.40}
+  .screen .sb-wing.left .c03{width:40px;height:56px;left:2px;top:34px}
+  .screen .sb-wing.left .c04{width:42px;height:59px;left:20px;top:10px}
+  .screen .sb-wing.left .c05{width:42px;height:59px;left:40px;top:34px}
+  .screen .sb-wing.left .c06{width:40px;height:56px;left:60px;top:10px}
+  .screen .sb-wing.right .c07{width:42px;height:59px;right:58px;top:10px}
+  .screen .sb-wing.right .c08{width:44px;height:62px;right:28px;top:32px}
+  .screen .sb-wing.right .c09{width:42px;height:59px;right:2px;top:10px}
+  .screen .sb-covers:after{height:58px}
+  .lower-in{padding:28px 0 0}
+  .shead{padding:0 16px}
+  .shead h2{font-size:28px}
+  .tiles-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px}
+  .tiles{display:flex;gap:14px;padding:6px 16px 14px;width:max-content}
+  .tile{flex:0 0 150px}
+  .stats{padding:26px 16px 40px}
+  .stiles{grid-template-columns:repeat(2,1fr);gap:12px;padding:0}
+  .st{height:140px}
+  .st svg{width:48px;height:48px}
+  .st .nm{font-size:17px}
+  .ftr-in{font-size:14px;padding:18px 8px 20px}
+  .ftr a{padding:3px 8px}
+}
+@media (max-width:600px){
+  .ftr-in{gap:8px 16px}
+  .ftr i{display:none}
+  .ftr a{padding:2px 2px}
+}
+@media (max-width:420px){
+  .jb-top{padding:2px 6px 10px}
+  .jb-top .t{font-size:12.5px;letter-spacing:.06em;white-space:nowrap}
+  .jb-top .bar{margin:0 6px;min-width:12px}
+}
+@media (max-width:420px){
+  .bug{height:70px}
+  .bug .tag{font-size:32px;padding:0 16px 0 20px}
+  .led{height:46px}
+  .bug .sep b{width:7px;height:7px}
+  .bug .fl{padding:0 16px 0 16px}
+  .bug .flag{width:30px;height:20px}
+}
+
+/* v6: championship logos on the pucks */
+.tile .puck{width:96px;height:96px;top:70px;background:#fff;overflow:hidden;clip-path:circle(50%);color:transparent;font-size:0;
+  box-shadow:0 6px 10px rgba(0,0,0,.35), inset 0 0 0 3px #111, inset 0 0 0 5px #C4373F}
+.tile .puck img{display:block;position:absolute;height:auto;max-width:none;z-index:1}
+
+/* v7: subtle volume — rubber side wall, bevel and soft highlight on the championship pucks */
+.tile .puck{overflow:visible;clip-path:none;border-radius:50%;background:transparent;box-shadow:none}
+.tile .puck .side{position:absolute;left:5.5px;top:2px;width:96px;height:96px;border-radius:50%;z-index:0;
+  background-color:#1a1a1d;
+  background-image:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.075) 0 .7px,rgba(255,255,255,0) .7px 1.9px,rgba(0,0,0,.45) 1.9px 2.6px,rgba(0,0,0,0) 2.6px 3.6px),
+    linear-gradient(112deg,#44444a 0%,#2c2c31 24%,#1b1b1e 55%,#101012 100%);
+  box-shadow:5px 1.5px 7px rgba(0,0,0,.30), 2px 1px 2.5px rgba(0,0,0,.26)}
+.tile .puck .face{position:absolute;inset:0;border-radius:50%;overflow:hidden;z-index:1;background:#fff;
+  box-shadow:
+    inset 0 0 0 3px #111,
+    inset 0 0 0 5px #C4373F,
+    inset 1.4px 1.6px 1.2px rgba(255,255,255,.30),
+    inset -1.6px -1.8px 1.6px rgba(0,0,0,.55)}
+.tile .puck .face:after{content:"";position:absolute;inset:5px;border-radius:50%;pointer-events:none;z-index:2;
+  background:radial-gradient(ellipse 62% 50% at 30% 22%,rgba(255,255,255,.26) 0%,rgba(255,255,255,.10) 38%,rgba(255,255,255,0) 70%);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.10), inset 1px 1px 2px rgba(255,255,255,.35)}
+
+button.burger{appearance:none;border:0;background:transparent;padding:0;cursor:pointer;font:inherit;color:inherit}
+.suggest{position:absolute;z-index:40;top:calc(100% + 4px);left:0;right:0;background:#fff;border:1px solid #d5dbe6;box-shadow:0 12px 28px rgba(11,23,48,.18);max-height:320px;overflow:auto}
+.suggest[hidden]{display:none}
+.suggest a{display:block;padding:8px 12px;color:#141A26;text-decoration:none;font-family:var(--cond);font-size:16px;font-weight:700;border-bottom:1px solid #eef1f6}
+.suggest a small{display:block;font-weight:500;color:#5F6878;font-size:12px;font-family:Montserrat,sans-serif}
+.suggest a:hover,.suggest a.active{background:#f4f7fb;color:#B0262E}
+.facts-btn{appearance:none;border:0;background:transparent;color:#fff;font-family:var(--cond);font-weight:700;font-style:italic;letter-spacing:.08em;text-transform:uppercase;font-size:13px;cursor:pointer}
+@media (max-width:820px){
+  .nav{display:none}
+  .nav.open{display:flex;flex-direction:column;align-items:stretch;background:#fff}
+  .nav.open .item{border-bottom:1px solid var(--line)}
+  .nav.open .dd{display:block !important;position:static;min-width:0;box-shadow:none;background:#f7f8fb;padding:4px 8px 8px}
+  .nav.open .dd a{color:#141A26;padding:7px 10px}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="index.html"><img src="assets/logos/logo_header.png" alt="Логотип ЧР 2003–2009"><span>Чемпионаты России<br>по киберхоккею</span></a>
+    <button type="button" class="burger" aria-label="Меню" aria-expanded="false" aria-controls="main-nav"><i></i><i></i><i></i></button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню"><div class="item"><span class="lbl">Чемпионаты <span class="caret">▼</span></span><div class="dd"><a href="championships/2003/">ЧР 2003</a><a href="championships/2004/">ЧР 2004</a><a href="championships/2005/">ЧР 2005</a><a href="championships/2006/">ЧР 2006</a><a href="championships/2007/">ЧР 2007</a><a href="championships/2008/">ЧР 2008</a><a href="championships/2009/">ЧР 2009</a></div></div><div class="item"><span class="lbl">Статистика <span class="caret">▼</span></span><div class="dd"><a href="stats/summary/">Общая сводная</a><a href="stats/leaders/">Топы по участникам</a><a href="stats/performances/">Лучшие выступления</a><a href="stats/champions/">Чемпионы</a><a href="stats/cities/">Города</a><a href="stats/championships/">Чемпионаты</a></div></div><div class="item"><a href="players/">Участники</a></div><div class="item"><a href="texts/">Тексты</a></div></nav>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#B0262E" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" id="player-search" placeholder="Найти участника" aria-label="Найти участника" autocomplete="off">
+      <div class="suggest" id="player-suggest" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="veil"></div>
+  <svg class="fx" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="streak" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="streakB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B0262E" stop-opacity="0"/><stop offset=".5" stop-color="#B0262E" stop-opacity=".55"/><stop offset="1" stop-color="#B0262E" stop-opacity="0"/></linearGradient>
+      <linearGradient id="streakU" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3F7FD1" stop-opacity="0"/><stop offset=".5" stop-color="#3F7FD1" stop-opacity=".35"/><stop offset="1" stop-color="#3F7FD1" stop-opacity="0"/></linearGradient>
+      <radialGradient id="flare"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="soft2"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs>
+    <!-- light flares from arena lamps -->
+    <circle cx="690" cy="20" r="150" fill="url(#flare)"/>
+    <circle cx="1230" cy="30" r="120" fill="url(#flare)" opacity=".8"/>
+    <!-- diagonal motion streaks -->
+    <g transform="rotate(-18 720 410)" filter="url(#soft)">
+      <rect x="-200" y="640" width="1900" height="6" fill="url(#streak)"/>
+      <rect x="-200" y="668" width="1900" height="3" fill="url(#streakB)"/>
+      <rect x="-100" y="700" width="1700" height="10" fill="url(#streak)" opacity=".7"/>
+      <rect x="-200" y="730" width="1900" height="2" fill="url(#streakU)"/>
+      <rect x="100" y="120" width="1200" height="3" fill="url(#streak)" opacity=".6"/>
+    </g>
+    <!-- ice spray particles -->
+    <g fill="#fff">
+      <circle cx="897" cy="753" r="2.7" opacity="0.77"/><circle cx="1065" cy="800" r="0.9" opacity="0.51"/><circle cx="1358" cy="729" r="3.0" opacity="0.31"/><circle cx="675" cy="624" r="2.1" opacity="0.57"/><circle cx="19" cy="616" r="1.5" opacity="0.75"/><circle cx="1103" cy="601" r="2.7" opacity="0.33"/><circle cx="889" cy="593" r="0.8" opacity="0.73"/><circle cx="302" cy="616" r="3.2" opacity="0.73"/><circle cx="417" cy="810" r="2.1" opacity="0.62"/><circle cx="295" cy="805" r="2.5" opacity="0.78"/><circle cx="1287" cy="638" r="1.7" opacity="0.34"/><circle cx="210" cy="577" r="1.5" opacity="0.58"/><circle cx="5" cy="736" r="1.6" opacity="0.42"/><circle cx="1179" cy="685" r="1.6" opacity="0.51"/><circle cx="1015" cy="575" r="3.1" opacity="0.26"/><circle cx="1080" cy="780" r="0.8" opacity="0.68"/><circle cx="527" cy="710" r="0.8" opacity="0.28"/><circle cx="261" cy="808" r="1.3" opacity="0.67"/><circle cx="1339" cy="805" r="1.6" opacity="0.45"/><circle cx="756" cy="762" r="1.1" opacity="0.66"/><circle cx="1148" cy="784" r="0.9" opacity="0.77"/><circle cx="131" cy="649" r="2.3" opacity="0.75"/><circle cx="490" cy="800" r="2.1" opacity="0.42"/><circle cx="456" cy="606" r="1.0" opacity="0.33"/><circle cx="992" cy="819" r="1.2" opacity="0.28"/><circle cx="1421" cy="699" r="1.8" opacity="0.38"/><circle cx="855" cy="775" r="1.9" opacity="0.48"/><circle cx="80" cy="798" r="0.9" opacity="0.52"/><circle cx="1207" cy="594" r="2.6" opacity="0.77"/><circle cx="908" cy="765" r="1.1" opacity="0.49"/><circle cx="215" cy="780" r="1.5" opacity="0.50"/><circle cx="1439" cy="782" r="3.1" opacity="0.50"/><circle cx="703" cy="750" r="1.9" opacity="0.41"/><circle cx="581" cy="598" r="1.7" opacity="0.79"/><circle cx="1382" cy="723" r="2.0" opacity="0.44"/><circle cx="128" cy="631" r="2.7" opacity="0.73"/><circle cx="520" cy="764" r="2.7" opacity="0.63"/><circle cx="956" cy="758" r="1.7" opacity="0.64"/><circle cx="404" cy="686" r="2.6" opacity="0.63"/><circle cx="423" cy="806" r="2.4" opacity="0.57"/><circle cx="17" cy="702" r="1.4" opacity="0.62"/><circle cx="667" cy="772" r="2.4" opacity="0.69"/><circle cx="501" cy="727" r="2.6" opacity="0.71"/><circle cx="504" cy="779" r="2.9" opacity="0.63"/><circle cx="1406" cy="809" r="2.0" opacity="0.54"/><circle cx="239" cy="778" r="3.0" opacity="0.51"/><circle cx="996" cy="747" r="2.6" opacity="0.34"/><circle cx="1124" cy="711" r="2.4" opacity="0.48"/><circle cx="898" cy="761" r="2.3" opacity="0.65"/><circle cx="40" cy="602" r="1.9" opacity="0.61"/><circle cx="315" cy="738" r="2.3" opacity="0.27"/><circle cx="679" cy="619" r="0.9" opacity="0.32"/><circle cx="457" cy="607" r="1.3" opacity="0.27"/><circle cx="670" cy="659" r="2.3" opacity="0.57"/><circle cx="342" cy="795" r="0.8" opacity="0.47"/><circle cx="401" cy="667" r="1.1" opacity="0.71"/><circle cx="538" cy="569" r="2.3" opacity="0.30"/><circle cx="785" cy="648" r="2.2" opacity="0.78"/><circle cx="1179" cy="669" r="2.8" opacity="0.60"/><circle cx="532" cy="597" r="2.2" opacity="0.56"/><circle cx="1378" cy="812" r="2.3" opacity="0.44"/><circle cx="1287" cy="560" r="1.1" opacity="0.56"/><circle cx="886" cy="597" r="2.3" opacity="0.74"/><circle cx="541" cy="672" r="1.3" opacity="0.41"/><circle cx="1400" cy="659" r="3.1" opacity="0.75"/><circle cx="858" cy="628" r="3.2" opacity="0.52"/><circle cx="598" cy="643" r="3.2" opacity="0.52"/><circle cx="412" cy="684" r="1.1" opacity="0.59"/><circle cx="639" cy="636" r="2.7" opacity="0.70"/><circle cx="19" cy="698" r="1.5" opacity="0.76"/><line x1="1126" y1="654" x2="1147" y2="649" stroke="#fff" stroke-width="1.2" opacity="0.25"/><line x1="1424" y1="665" x2="1454" y2="657" stroke="#fff" stroke-width="1.2" opacity="0.34"/><line x1="929" y1="733" x2="962" y2="725" stroke="#fff" stroke-width="1.2" opacity="0.24"/><line x1="1095" y1="666" x2="1123" y2="659" stroke="#fff" stroke-width="1.2" opacity="0.30"/><line x1="427" y1="717" x2="453" y2="710" stroke="#fff" stroke-width="1.2" opacity="0.31"/><line x1="1073" y1="730" x2="1088" y2="726" stroke="#fff" stroke-width="1.2" opacity="0.28"/><line x1="656" y1="802" x2="693" y2="792" stroke="#fff" stroke-width="1.2" opacity="0.36"/><line x1="21" y1="771" x2="46" y2="765" stroke="#fff" stroke-width="1.2" opacity="0.37"/><line x1="1020" y1="739" x2="1046" y2="732" stroke="#fff" stroke-width="1.2" opacity="0.47"/><line x1="555" y1="686" x2="591" y2="677" stroke="#fff" stroke-width="1.2" opacity="0.26"/><line x1="427" y1="783" x2="443" y2="779" stroke="#fff" stroke-width="1.2" opacity="0.45"/><line x1="1000" y1="695" x2="1022" y2="690" stroke="#fff" stroke-width="1.2" opacity="0.43"/><line x1="1311" y1="631" x2="1338" y2="625" stroke="#fff" stroke-width="1.2" opacity="0.36"/><line x1="717" y1="673" x2="735" y2="668" stroke="#fff" stroke-width="1.2" opacity="0.38"/><line x1="1169" y1="615" x2="1189" y2="610" stroke="#fff" stroke-width="1.2" opacity="0.45"/><line x1="1140" y1="746" x2="1155" y2="742" stroke="#fff" stroke-width="1.2" opacity="0.42"/><line x1="1409" y1="820" x2="1442" y2="812" stroke="#fff" stroke-width="1.2" opacity="0.21"/><line x1="1213" y1="648" x2="1243" y2="641" stroke="#fff" stroke-width="1.2" opacity="0.49"/>
+    </g>
+  </svg>
+
+  <div class="stage">
+    <!-- left facts -->
+    <aside class="fp l" aria-label="Факты">
+      <div class="hd"><b>ФАКТЫ</b><s></s></div>
+      <div class="bd"><ul>
+        <li><b>7</b><span>чемпионатов<small>с 2003 по 2009 год</small></span></li>
+        <li><b>152</b><span>участника</span></li>
+        <li><b>1072</b><span>матча</span></li>
+        <li><b>25</b><span>городов<small>откуда приезжали игроки</small></span></li>
+      </ul></div>
+    </aside>
+
+    <!-- scoreboard -->
+    <div class="jumbo">
+      <span class="hang h1" aria-hidden="true"></span><span class="hang h2" aria-hidden="true"></span>
+      <div class="jb"><div class="jb-in">
+        <div class="jb-top"><span class="bar"></span><span class="t">Чемпионаты России · EA NHL</span><span class="bar"></span></div>
+        <div class="screen">
+          <span class="grid"></span>
+          <div class="sb-covers" aria-hidden="true">
+            <div class="sb-wing left">
+              <img class="sb-c c03" src="assets/covers/nhl_2003.jpg" alt="">
+              <img class="sb-c c04" src="assets/covers/nhl_2004.png" alt="">
+              <img class="sb-c c05" src="assets/covers/nhl_2005.jpg" alt="">
+              <img class="sb-c c06" src="assets/covers/nhl_2006.png" alt="">
+            </div>
+            <div class="sb-wing right">
+              <img class="sb-c c07" src="assets/covers/nhl_2007.jpg" alt="">
+              <img class="sb-c c08" src="assets/covers/nhl_2008.jpg" alt="">
+              <img class="sb-c c09" src="assets/covers/nhl_2009.jpg" alt="">
+            </div>
+          </div>
+          <img class="sb-logo" src="assets/logos/logo_scoreboard.png" alt="Логотип: монитор и хоккейная площадка, «ЧР 2003–2009», «STILL ON THE SCOREBOARD»">
+          <div class="bug" aria-label="ЧР 03:09">
+            <div class="tag">ЧР</div>
+            <div class="nums"><svg class="led" viewBox="-2 -2 54 94" aria-hidden="true"><circle cx="5" cy="5" r="2.625" fill="#262224"/><circle cx="15" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="5" r="2.625" fill="#262224"/><circle cx="5" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="15" r="2.625" fill="#262224"/><circle cx="25" cy="15" r="2.625" fill="#262224"/><circle cx="35" cy="15" r="2.625" fill="#262224"/><circle cx="45" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="25" r="2.625" fill="#262224"/><circle cx="25" cy="25" r="2.625" fill="#262224"/><circle cx="35" cy="25" r="2.625" fill="#262224"/><circle cx="45" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="35" r="2.625" fill="#262224"/><circle cx="25" cy="35" r="2.625" fill="#262224"/><circle cx="35" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="45" r="2.625" fill="#262224"/><circle cx="25" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="45" r="2.625" fill="#262224"/><circle cx="45" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="55" r="2.625" fill="#262224"/><circle cx="35" cy="55" r="2.625" fill="#262224"/><circle cx="45" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="65" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="65" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="64.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="65" r="2.625" fill="#262224"/><circle cx="25" cy="65" r="2.625" fill="#262224"/><circle cx="35" cy="65" r="2.625" fill="#262224"/><circle cx="45" cy="65" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="65" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="64.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="75" r="2.625" fill="#262224"/><circle cx="25" cy="75" r="2.625" fill="#262224"/><circle cx="35" cy="75" r="2.625" fill="#262224"/><circle cx="45" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="85" r="2.625" fill="#262224"/><circle cx="15" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="85" r="2.625" fill="#262224"/></svg><svg class="led" viewBox="-2 -2 54 94" aria-hidden="true"><circle cx="5" cy="5" r="2.625" fill="#262224"/><circle cx="15" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="5" r="2.625" fill="#262224"/><circle cx="5" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="15" r="2.625" fill="#262224"/><circle cx="25" cy="15" r="2.625" fill="#262224"/><circle cx="35" cy="15" r="2.625" fill="#262224"/><circle cx="45" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="25" r="2.625" fill="#262224"/><circle cx="15" cy="25" r="2.625" fill="#262224"/><circle cx="25" cy="25" r="2.625" fill="#262224"/><circle cx="35" cy="25" r="2.625" fill="#262224"/><circle cx="45" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="35" r="2.625" fill="#262224"/><circle cx="15" cy="35" r="2.625" fill="#262224"/><circle cx="25" cy="35" r="2.625" fill="#262224"/><circle cx="35" cy="35" r="2.625" fill="#262224"/><circle cx="45" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="45" r="2.625" fill="#262224"/><circle cx="15" cy="45" r="2.625" fill="#262224"/><circle cx="25" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="45" r="2.625" fill="#262224"/><circle cx="5" cy="55" r="2.625" fill="#262224"/><circle cx="15" cy="55" r="2.625" fill="#262224"/><circle cx="25" cy="55" r="2.625" fill="#262224"/><circle cx="35" cy="55" r="2.625" fill="#262224"/><circle cx="45" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="65" r="2.625" fill="#262224"/><circle cx="15" cy="65" r="2.625" fill="#262224"/><circle cx="25" cy="65" r="2.625" fill="#262224"/><circle cx="35" cy="65" r="2.625" fill="#262224"/><circle cx="45" cy="65" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="65" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="64.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="75" r="2.625" fill="#262224"/><circle cx="25" cy="75" r="2.625" fill="#262224"/><circle cx="35" cy="75" r="2.625" fill="#262224"/><circle cx="45" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="85" r="2.625" fill="#262224"/><circle cx="15" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="85" r="2.625" fill="#262224"/></svg> <span class="sep"><b></b><b></b></span> <svg class="led" viewBox="-2 -2 54 94" aria-hidden="true"><circle cx="5" cy="5" r="2.625" fill="#262224"/><circle cx="15" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="5" r="2.625" fill="#262224"/><circle cx="5" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="15" r="2.625" fill="#262224"/><circle cx="25" cy="15" r="2.625" fill="#262224"/><circle cx="35" cy="15" r="2.625" fill="#262224"/><circle cx="45" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="25" r="2.625" fill="#262224"/><circle cx="25" cy="25" r="2.625" fill="#262224"/><circle cx="35" cy="25" r="2.625" fill="#262224"/><circle cx="45" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="35" r="2.625" fill="#262224"/><circle cx="25" cy="35" r="2.625" fill="#262224"/><circle cx="35" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="45" r="2.625" fill="#262224"/><circle cx="25" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="45" r="2.625" fill="#262224"/><circle cx="45" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="55" r="2.625" fill="#262224"/><circle cx="35" cy="55" r="2.625" fill="#262224"/><circle cx="45" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="65" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="65" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="64.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="65" r="2.625" fill="#262224"/><circle cx="25" cy="65" r="2.625" fill="#262224"/><circle cx="35" cy="65" r="2.625" fill="#262224"/><circle cx="45" cy="65" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="65" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="64.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="75" r="2.625" fill="#262224"/><circle cx="25" cy="75" r="2.625" fill="#262224"/><circle cx="35" cy="75" r="2.625" fill="#262224"/><circle cx="45" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="85" r="2.625" fill="#262224"/><circle cx="15" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="85" r="2.625" fill="#262224"/></svg><svg class="led" viewBox="-2 -2 54 94" aria-hidden="true"><circle cx="5" cy="5" r="2.625" fill="#262224"/><circle cx="15" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="5" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="5" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="4.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="5" r="2.625" fill="#262224"/><circle cx="5" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="15" r="2.625" fill="#262224"/><circle cx="25" cy="15" r="2.625" fill="#262224"/><circle cx="35" cy="15" r="2.625" fill="#262224"/><circle cx="45" cy="15" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="15" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="14.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="25" r="2.625" fill="#262224"/><circle cx="25" cy="25" r="2.625" fill="#262224"/><circle cx="35" cy="25" r="2.625" fill="#262224"/><circle cx="45" cy="25" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="25" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="24.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="35" r="2.625" fill="#262224"/><circle cx="25" cy="35" r="2.625" fill="#262224"/><circle cx="35" cy="35" r="2.625" fill="#262224"/><circle cx="45" cy="35" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="35" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="34.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="45" r="2.625" fill="#262224"/><circle cx="15" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="45" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="45" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="44.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="55" r="2.625" fill="#262224"/><circle cx="15" cy="55" r="2.625" fill="#262224"/><circle cx="25" cy="55" r="2.625" fill="#262224"/><circle cx="35" cy="55" r="2.625" fill="#262224"/><circle cx="45" cy="55" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="55" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="54.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="65" r="2.625" fill="#262224"/><circle cx="15" cy="65" r="2.625" fill="#262224"/><circle cx="25" cy="65" r="2.625" fill="#262224"/><circle cx="35" cy="65" r="2.625" fill="#262224"/><circle cx="45" cy="65" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="65" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="64.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="5" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="4.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="15" cy="75" r="2.625" fill="#262224"/><circle cx="25" cy="75" r="2.625" fill="#262224"/><circle cx="35" cy="75" r="2.625" fill="#262224"/><circle cx="45" cy="75" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="45" cy="75" r="3.5" fill="#ffe6c9"/><circle cx="44.3" cy="74.2" r="1.575" fill="#fffdf8"/><circle cx="5" cy="85" r="2.625" fill="#262224"/><circle cx="15" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="15" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="14.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="25" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="25" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="24.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="35" cy="85" r="5.5" fill="#ffcf9a" opacity=".28"/><circle cx="35" cy="85" r="3.5" fill="#ffe6c9"/><circle cx="34.3" cy="84.2" r="1.575" fill="#fffdf8"/><circle cx="45" cy="85" r="2.625" fill="#262224"/></svg></div>
+            <div class="fl"><span class="flag" title="Россия" aria-label="Флаг России"><i class="w"></i><i class="b"></i><i class="r"></i></span></div>
+          </div>
+          <span class="sheen"></span>
+        </div>
+        <div class="jb-bot"><i></i><span>Архив чемпионатов 2003–2009</span><i></i></div>
+      </div></div>
+    </div>
+
+    <!-- right facts -->
+    <aside class="fp r" aria-label="Факты">
+      <div class="hd"><b>ФАКТЫ</b><s></s><button type="button" class="facts-btn" id="facts-refresh">ещё</button></div>
+      <div class="bd"><ul id="rot-facts">
+        <li><b>3</b><span>титула<small>у Zamutchik: 2004, 2006, 2009</small></span></li>
+        <li><b>1</b><span>игрок сыграл<small>во всех семи чемпионатах — Rich Pilon</small></span></li>
+        <li><b>89</b><span>матчей<small>больше всех сыграл Fata1ity</small></span></li>
+        <li><b>126</b><span>матчей<small>закончились в овертайме</small></span></li>
+      </ul></div>
+    </aside>
+  </div>
+  <div class="ice" aria-hidden="true"></div>
+</section>
+
+<section class="lower">
+  <div class="stripe" aria-hidden="true"></div>
+  <div class="lower-in">
+    <div class="shead"><span class="acc"></span><h2>Чемпионаты</h2><span class="ln"></span><span class="cnt">2003 — 2009</span></div>
+    <div class="tiles-wrap"><div class="tiles">
+      <a class="tile" href="championships/2003/"><span class="in"><span class="streaks"></span></span><span class="yr">2003</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2003.png" alt="Логотип чемпионата России 2003" style="width:81.8px;left:7.1px;top:32.2px"></span></span><span class="city">Санкт-Петербург</span><span class="ch"><small>чемпион</small><b>4e6ypь</b></span><span class="edge"></span></a>
+      <a class="tile" href="championships/2004/"><span class="in"><span class="streaks"></span></span><span class="yr">2004</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2004.png" alt="Логотип чемпионата России 2004" style="width:95.7px;left:-1.4px;top:-0.2px"></span></span><span class="city">Уфа</span><span class="ch"><small>чемпион</small><b>Zamutchik</b></span><span class="edge"></span></a>
+      <a class="tile" href="championships/2005/"><span class="in"><span class="streaks"></span></span><span class="yr">2005</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2005.png" alt="Логотип чемпионата России 2005" style="width:75.9px;left:10.1px;top:10.6px"></span></span><span class="city">Новосибирск</span><span class="ch"><small>чемпион</small><b>MIF</b></span><span class="edge"></span></a>
+      <a class="tile" href="championships/2006/"><span class="in"><span class="streaks"></span></span><span class="yr">2006</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2006.png" alt="Логотип чемпионата России 2006" style="width:58.2px;left:18.9px;top:5.4px"></span></span><span class="city">Москва</span><span class="ch"><small>чемпион</small><b>Zamutchik</b></span><span class="edge"></span></a>
+      <a class="tile" href="championships/2007/"><span class="in"><span class="streaks"></span></span><span class="yr">2007</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2007.png" alt="Логотип чемпионата России 2007" style="width:70.6px;left:12.7px;top:9.9px"></span></span><span class="city">Уфа</span><span class="ch"><small>чемпион</small><b>Snoopy</b></span><span class="edge"></span></a>
+      <a class="tile" href="championships/2008/"><span class="in"><span class="streaks"></span></span><span class="yr">2008</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2008.png" alt="Логотип чемпионата России 2008" style="width:85.8px;left:5.1px;top:22.2px"></span></span><span class="city">Магнитогорск</span><span class="ch"><small>чемпион</small><b>Fata1ity</b></span><span class="edge"></span></a>
+      <a class="tile" href="championships/2009/"><span class="in"><span class="streaks"></span></span><span class="yr">2009</span><span class="puck"><span class="side"></span><span class="face"><img src="assets/pucks/2009.png" alt="Логотип чемпионата России 2009" style="width:72.9px;left:11.5px;top:13.3px"></span></span><span class="city">Москва</span><span class="ch"><small>чемпион</small><b>Zamutchik</b></span><span class="edge"></span></a>
+    </div></div>
+
+    <div class="stats">
+      <div class="shead"><span class="acc"></span><h2>Сравнительная статистика</h2><span class="ln"></span></div>
+      <div class="stiles">
+        <a class="st" href="stats/summary/"><span class="in"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M12 8 V52 H56"/><rect x="19" y="34" width="8" height="18" fill="#B0262E"/><rect x="32" y="20" width="8" height="32" fill="#2F66B3"/><rect x="45" y="28" width="8" height="24" fill="#B0262E"/></svg><span class="nm">Общая сводная</span></span></a>
+        <a class="st" href="stats/leaders/"><span class="in"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M20 10 H44 V24 C44 32 39 37 32 37 C25 37 20 32 20 24 Z"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M20 15 H13 C13 23 16 26 20 26 M44 15 H51 C51 23 48 26 44 26"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M32 37 V46 M22 54 H42 M26 46 H38 V54"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#2F66B3" stroke-width="2.2" d="M32 16 L34 20.5 L39 21 L35.3 24.2 L36.4 29 L32 26.5 L27.6 29 L28.7 24.2 L25 21 L30 20.5 Z"/></svg><span class="nm">Топы по участникам</span></span></a>
+        <a class="st" href="stats/performances/"><span class="in"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M32 8 L38.5 23 L55 24.5 L42.5 35.5 L46 52 L32 43.5 L18 52 L21.5 35.5 L9 24.5 L25.5 23 Z"/></svg><span class="nm">Лучшие выступления</span></span></a>
+        <a class="st" href="stats/champions/"><span class="in"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M10 46 L8 18 L22 29 L32 12 L42 29 L56 18 L54 46 Z"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M12 54 H52"/><circle cx="32" cy="36" r="2.8" fill="#2F66B3"/><circle cx="21" cy="38" r="2.2" fill="#2F66B3"/><circle cx="43" cy="38" r="2.2" fill="#2F66B3"/></svg><span class="nm">Чемпионы</span></span></a>
+        <a class="st" href="stats/cities/"><span class="in"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M32 56 C32 56 14 39 14 27 C14 17 22 9 32 9 C42 9 50 17 50 27 C50 39 32 56 32 56 Z"/><circle fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" cx="32" cy="27" r="6.5" stroke="#B0262E"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#2F66B3" stroke-width="2.2" d="M22 60 H42"/></svg><span class="nm">Города</span></span></a>
+        <a class="st" href="stats/championships/"><span class="in"><svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" x="10" y="14" width="44" height="42" rx="3" stroke="#14254A"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M10 25 H54 M21 8 V18 M43 8 V18"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M18 35 H24 M30 35 H36 M42 35 H48 M18 46 H24 M30 46 H36"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#2F66B3" d="M41 45 L44.5 48.5 L50 42"/></svg><span class="nm">Чемпионаты</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr"><div class="ftr-in"><a href="about/">О проекте и контакты</a><i>·</i><a href="privacy/">Конфиденциальность и удаление</a><i>·</i><a href="feedback/">Обратная связь</a></div></footer>
+
+<script src="assets/js/players.js"></script>
+<script src="assets/js/facts.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

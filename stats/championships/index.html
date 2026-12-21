@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чемпионаты — ЧР 2003–2009</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Чемпионаты">
+<link rel="icon" href="../../assets/logos/favicon.png">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<style>
+
+/* === Карточки сравнения (.rcc) === */
+.rcc{--rcc-red:#B0262E;--rcc-bar:#e3e3e3;--rcc-text:#1f1f1f;--rcc-muted:#6b6b6b;--rcc-card:#ffffff;--rcc-border:#e6e6e6;
+  font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--rcc-text);background:#fff;padding:16px;box-sizing:border-box;line-height:1.35}
+.rcc *,.rcc *::before,.rcc *::after{box-sizing:border-box}
+.rcc .rcc-title{margin:0 0 4px;font-size:20px;font-weight:700}
+.rcc .rcc-title span{color:var(--rcc-red)}
+.rcc .rcc-sub{margin:0 0 14px;font-size:13px;color:var(--rcc-muted)}
+.rcc .rcc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:1100px){.rcc .rcc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.rcc .rcc-grid{grid-template-columns:minmax(0,1fr)}}
+.rcc .rcc-card{background:var(--rcc-card);border:1px solid var(--rcc-border);border-top:4px solid var(--rcc-red);border-radius:8px;padding:14px 14px 10px}
+.rcc .rcc-card h3{margin:0 0 12px;font-size:15px;font-weight:700;min-height:2.7em}
+.rcc .rcc-row{display:grid;grid-template-columns:40px 1fr 52px;align-items:center;gap:8px;margin:0 0 8px;font-size:13px}
+.rcc .rcc-year{color:var(--rcc-muted);font-variant-numeric:tabular-nums}
+.rcc .rcc-track{height:14px;background:#f2f2f2;border-radius:3px;overflow:hidden}
+.rcc .rcc-bar{display:block;height:100%;background:var(--rcc-bar);border-radius:3px}
+.rcc .rcc-row.is-max .rcc-bar{background:var(--rcc-red)}
+.rcc .rcc-row.is-max .rcc-val{color:var(--rcc-red);font-weight:700}
+.rcc .rcc-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.rcc .rcc-row.is-null .rcc-val{color:var(--rcc-muted);font-weight:400}
+.rcc .rcc-nodata{font-size:11px;color:var(--rcc-muted);font-style:italic}
+.rcc .rcc-notes{margin-top:16px;font-size:12px;color:var(--rcc-muted)}
+.rcc .rcc-notes p{margin:0 0 6px}
+.rcc .rcc-legend{display:inline-block;width:10px;height:10px;background:var(--rcc-red);border-radius:2px;margin-right:4px;vertical-align:-1px}
+.rcc .rcc-nodata{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:14px}
+.rcc .rcc-mark{color:var(--rcc-red);font-weight:700}
+.rcc .rcc-foot{margin:2px 0 6px;font-size:11px;color:var(--rcc-muted)}
+.rcc details{margin-top:6px;font-size:12px;color:var(--rcc-muted)}
+.rcc details summary{cursor:pointer;color:var(--rcc-red);font-weight:600}
+.rcc details p{margin:6px 0}
+.rcc details ul{margin:4px 0 0;padding-left:16px}
+.rcc details li{margin:0 0 2px}
+.rcc .rcc-section{grid-column:1/-1;margin:8px 0 0;font-size:14px;font-weight:700;color:var(--rcc-text)}
+/* === Участники по городам (.rct) === */
+.rct{--rct-red:#B0262E;--rct-text:#1f1f1f;--rct-muted:#6b6b6b;--rct-line:#dfe4ec;--rct-head:#f0f0f0;
+  font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--rct-text);background:#fff;padding:16px;box-sizing:border-box;line-height:1.3}
+.rct *,.rct *::before,.rct *::after{box-sizing:border-box}
+.rct .rct-title{margin:0 0 12px;font-size:18px;font-weight:700}
+.rct .rct-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:16px;align-items:start}
+@media (max-width:1150px){.rct .rct-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:700px){.rct .rct-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.rct .rct-grid{grid-template-columns:minmax(0,1fr)}}
+.rct table{width:100%;border-collapse:collapse;font-size:13px}
+.rct caption{text-align:left;background:var(--rct-head);padding:6px 6px 8px;margin-bottom:10px}
+.rct .rct-year{display:block;font-weight:700;font-size:14px}
+.rct .rct-host{display:block;color:var(--rct-muted);font-size:12px;margin-top:4px}
+.rct th,.rct td{padding:3px 6px;border-bottom:1px solid var(--rct-line);font-weight:400}
+.rct th{text-align:left;color:var(--rct-red);font-weight:600}
+.rct td{text-align:right;font-variant-numeric:tabular-nums}
+.rct .rct-cities th,.rct .rct-cities td{background:var(--rct-head);color:var(--rct-text);font-weight:700}
+.rct .rct-cities td{color:var(--rct-red)}
+.rct .rct-total th,.rct .rct-total td{background:var(--rct-red);color:#fff;font-weight:700;border-bottom-color:var(--rct-red)}
+.rct sup{color:var(--rct-red);font-size:10px;margin-left:1px}
+.rct details{margin-top:14px;font-size:12px;color:var(--rct-muted)}
+.rct details summary{cursor:pointer;color:var(--rct-red);font-weight:600}
+.rct details p{margin:6px 0}
+.rct{margin-top:8px}
+
+
+.v5 .up-photo img,.v5 .wb-photo{border:0;clip-path:none;border-radius:0;object-fit:contain;height:auto;background:transparent}
+.v5 .up-head,.v5 .rrc .card,.v5 .rrc details,.v5 .rcp .rcp-card,.v5 .ch-card,.card{
+  background:#fff;clip-path:none;box-shadow:none;border:1px solid #DDE2EA;border-top:4px solid #14254A
+}
+.v5 .ch-hero{background:#fff;border:1px solid #DDE2EA;border-top:4px solid #14254A;padding:16px 18px;margin:0 0 14px}
+.v5 .ch-hero > img{width:auto;height:92px;max-width:120px;object-fit:contain;background:#fff;border:0;border-radius:0}
+body.v5{background:#f4f7f9}
+.pt,.rcm,.rcc,.rct,.rcp,.up{background:#fff}
+.rcc,.rcm,.rct{background:#fff}
+.pt-scroll,.rcm-wrap,.rcp-wrap,.rcpx-wrap,.rct-wrap,.scroll-x{background:#fff}
+.pt-table th.pt-nick,.pt-table td.pt-nick,
+.rcp-nick,.rcm-city,
+table.chess th.nick,table.chess td.nick,
+table.final tr > :nth-child(2),
+.rcp table td.rcp-pl,.rcp table th.rcp-pl,
+.rcpx-t tbody th:first-child,.rcpx-t thead th:first-child,
+.rct table th[scope="row"]{
+  position:sticky;left:0;z-index:2;background:#fff
+}
+.rcp table th.rcp-y{
+  position:sticky;left:34px;z-index:2;background:#fff
+}
+.pt-table thead th,.rcp-t thead th,.rcm-t thead th,
+table.chess thead th,table.final thead th,.rcpx-t thead th{
+  background:#14254A;color:#e6ecf6
+}
+.pt-table thead th.pt-nick,.rcp-t thead th.rcp-nick,.rcm-t thead th.rcm-city,
+table.chess thead th.nick,table.final thead th.nick,.rcpx-t thead th:first-child{
+  z-index:4;background:#14254A;color:#fff
+}
+.pt-table tbody tr:nth-child(even) td.pt-nick{background:#f4f6f8}
+.pt-table tbody tr:hover td.pt-nick{background:#f7eeee}
+.rcm-t tbody tr:nth-child(even) .rcm-city,.rcm-t tbody tr:nth-child(even) .rcp-nick{background:#f4f6f8}
+.rcp tr.rcp-off>*,.rcp th.rcp-off{color:#8a93a3}
+.rcp th.rcp-y{white-space:nowrap;vertical-align:middle}
+.rcp .rcp-nu{display:inline;margin-left:.45em;font-size:11px;font-weight:600;color:#8a93a3;line-height:1}
+.rcp td.rcp-pl,.rcp th.rcp-pl{vertical-align:middle}
+img{object-fit:contain}
+.up-photo img{width:100%;height:auto;object-fit:contain}
+
+
+.stats-doc,.stats-doc .rcc,.stats-doc .rcm,.stats-doc .rct,.stats-doc .rcp,.stats-doc .pt,.stats-doc .rcc-card,.stats-doc .rcp-h3,.stats-doc .rcp-path h3,.stats-doc .rcp-vs h3{
+  font-family:Montserrat,sans-serif !important
+}
+.stats-doc h1,.stats-doc h2,.stats-doc h3,.stats-doc .stats-kicker,.stats-doc table,.stats-doc .rcp-box b{
+  font-family:"Roboto Condensed",sans-serif !important
+}
+.stats-doc .rcc,.stats-doc .rcm,.stats-doc .rct{background:#fff;padding:0}
+.stats-doc h2,.stats-doc .rcc-title,.stats-doc .rcp-part,.stats-doc .rct-title{
+  font-family:"Roboto Condensed",sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;
+  letter-spacing:.03em;color:#14254A;text-align:left;font-size:26px;line-height:1.15;margin:18px 0 8px
+}
+.stats-doc h3,.stats-doc .rcp-h3,.stats-doc .rcc-card h3,.stats-doc .rcc-section{
+  font-family:"Roboto Condensed",sans-serif;font-style:italic;font-weight:800;color:#14254A;text-align:left
+}
+.stats-doc .rcp-box,.stats-doc .rcc-card{
+  background:#fff;border:1px solid #DDE2EA;border-top:4px solid #14254A;border-radius:0;box-shadow:none
+}
+.stats-doc .rcp-box b{font-family:"Roboto Condensed",sans-serif;color:#B0262E}
+.stats-doc table thead th,
+.stats-doc .rcm .rcm-t thead th,
+.stats-doc .rcm .rcp-t thead th,
+.stats-doc .pt-table thead th,
+.stats-doc .pt-method-table thead th,
+.stats-doc .rct tr.rct-cities th,
+.stats-doc .rct tr.rct-cities td{
+  background:#14254A !important;color:#fff !important;
+  font-family:"Roboto Condensed",sans-serif !important;font-size:13px !important;font-weight:700;
+  vertical-align:middle !important;padding:8px 8px;border-bottom:0;box-shadow:none
+}
+.stats-doc table thead th a,.stats-doc .rct tr.rct-cities a{color:#fff !important}
+.stats-doc .pt-table thead th:hover{color:#fff !important}
+.stats-doc table thead th.rcp-nick,
+.stats-doc table thead th.rcm-city,
+.stats-doc table thead th.pt-nick,
+.stats-doc .rcm .rcm-t thead th.rcm-city,
+.stats-doc .rcm .rcp-t thead th.rcp-nick,
+.stats-doc .rct tr.rct-cities th{
+  position:sticky;left:0;z-index:5;background:#14254A !important;color:#fff !important
+}
+.stats-doc .rct,.stats-doc .rct th,.stats-doc .rct td,.stats-doc .rct caption{
+  font-family:"Roboto Condensed",sans-serif
+}
+.stats-doc .rct caption{background:#fff;border-bottom:2px solid #14254A}
+.stats-doc .rct th{color:#14254A}
+.stats-doc .rct tr.rct-total th,.stats-doc .rct tr.rct-total td{background:#B0262E;color:#fff;border-bottom-color:#B0262E}
+.stats-doc table:has(thead th:first-child.rcp-nick) tbody td:first-child,
+.stats-doc table:has(thead th:first-child.rcm-city) tbody td:first-child{
+  position:sticky;left:0;z-index:2;background:#fff
+}
+.stats-doc table:has(thead th:first-child.rcp-nick) tbody tr:nth-child(even) td:first-child,
+.stats-doc table:has(thead th:first-child.rcm-city) tbody tr:nth-child(even) td:first-child{
+  background:#f4f6f8
+}
+
+</style>
+</head>
+<body class="v5 stats-doc">
+<header class="hdr"><div class="hdr-in">
+    <a class="brand" href="../../index.html"><img src="../../assets/logos/logo_header.png" alt="Логотип ЧР 2003–2009"><span>Чемпионаты России<br>по киберхоккею</span></a>
+    <button type="button" class="burger" aria-label="Меню" aria-expanded="false" aria-controls="main-nav"><i></i><i></i><i></i></button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню"><div class="item"><span class="lbl">Чемпионаты <span class="caret">▼</span></span><div class="dd"><a href="../../championships/2003/">ЧР 2003</a><a href="../../championships/2004/">ЧР 2004</a><a href="../../championships/2005/">ЧР 2005</a><a href="../../championships/2006/">ЧР 2006</a><a href="../../championships/2007/">ЧР 2007</a><a href="../../championships/2008/">ЧР 2008</a><a href="../../championships/2009/">ЧР 2009</a></div></div><div class="item"><span class="lbl">Статистика <span class="caret">▼</span></span><div class="dd"><a href="../../stats/summary/">Общая сводная</a><a href="../../stats/leaders/">Топы по участникам</a><a href="../../stats/performances/">Лучшие выступления</a><a href="../../stats/champions/">Чемпионы</a><a href="../../stats/cities/">Города</a><a href="../../stats/championships/">Чемпионаты</a></div></div><div class="item"><a href="../../players/">Участники</a></div><div class="item"><a href="../../texts/">Тексты</a></div></nav>
+    <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="#B0262E" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" id="player-search" placeholder="Найти участника" aria-label="Найти участника" autocomplete="off">
+      <div class="suggest" id="player-suggest" hidden></div>
+    </div>
+  </div></header>
+<main class="page">
+<p class="stats-kicker"><svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" x="10" y="14" width="44" height="42" rx="3" stroke="#14254A"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M10 25 H54 M21 8 V18 M43 8 V18"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M18 35 H24 M30 35 H36 M42 35 H48 M18 46 H24 M30 46 H36"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#2F66B3" d="M41 45 L44.5 48.5 L50 42"/></svg><span>Чемпионаты</span></p>
+<div class="rcc" id="rcc-root">
+  <h2 class="rcc-title">Чемпионаты России по EA NHL <span>2003–2009</span></h2>
+  <p class="rcc-sub">Сравнение чемпионатов по годам</p>
+  <div class="rcc-grid" id="rcc-grid"></div>
+  <div class="rcc-notes">
+    <p><span class="rcc-legend"></span>Красным выделено максимальное значение показателя.</p>
+    <p>Города и доля иногородних — по основной базе; город игрока учитывается отдельно за каждый чемпионат. Средняя результативность всех матчей сверена с основной базой в пятиминутной шкале.</p>
+    <p>Показатель результативности 2006 года — из сводки t_RC_stats (1483 шайбы за полный чемпионат), а не по неполному перечню матчевых счетов. Часть протоколов 2006 года по-прежнему без счёта.</p>
+    <p>Среднее шайб за матч приведено к 5-минутным периодам (в части матчей 2007 года периоды длились 10 минут). Результативность плей-офф — по матчам плей-офф с известным счётом, в той же шкале.</p>
+  </div>
+<noscript><p style="font-size:12px">Для отображения карточек нужен JavaScript.</p></noscript>
+</div>
+<div class="rct" id="rct-root">
+ <h2 class="rct-title">Участники чемпионатов России по EA NHL по городам, 2003–2009</h2>
+ <div class="rct-grid scroll-x">
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2003/">2003</a></span><span class="rct-host">С-Петербург</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>9</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>40</td></tr>
+<tr><th scope="row">С-Петербург</th><td>17</td></tr><tr><th scope="row">Москва</th><td>12</td></tr><tr><th scope="row">Иркутск</th><td>3</td></tr><tr><th scope="row">Тольятти</th><td>2</td></tr><tr><th scope="row">Уфа</th><td>2</td></tr><tr><th scope="row">Брянск</th><td>1</td></tr><tr><th scope="row">Краснодар</th><td>1</td></tr><tr><th scope="row">Северодвинск</th><td>1</td></tr><tr><th scope="row">Таллинн</th><td>1</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2004/">2004</a></span><span class="rct-host">Уфа</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>12</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>40</td></tr>
+<tr><th scope="row">Уфа</th><td>12</td></tr><tr><th scope="row">Новосибирск</th><td>7</td></tr><tr><th scope="row">Магнитогорск</th><td>5</td></tr><tr><th scope="row">Москва</th><td>4</td></tr><tr><th scope="row">Тольятти</th><td>3</td></tr><tr><th scope="row">Краснодар</th><td>2</td></tr><tr><th scope="row">С-Петербург</th><td>2</td></tr><tr><th scope="row">Глазов</th><td>1</td></tr><tr><th scope="row">Ижевск</th><td>1</td></tr><tr><th scope="row">Иркутск</th><td>1</td></tr><tr><th scope="row">Норильск</th><td>1</td></tr><tr><th scope="row">Сургут</th><td>1</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2005/">2005</a></span><span class="rct-host">Новосибирск</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>9</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>40</td></tr>
+<tr><th scope="row">Новосибирск</th><td>14</td></tr><tr><th scope="row">Уфа</th><td>6</td></tr><tr><th scope="row">Иркутск</th><td>5</td></tr><tr><th scope="row">Москва</th><td>5</td></tr><tr><th scope="row">Краснодар</th><td>2</td></tr><tr><th scope="row">Магнитогорск</th><td>2</td></tr><tr><th scope="row">Омск</th><td>2</td></tr><tr><th scope="row">С-Петербург</th><td>2</td></tr><tr><th scope="row">Тольятти</th><td>2</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2006/">2006</a></span><span class="rct-host">Москва</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>10</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>40</td></tr>
+<tr><th scope="row">Москва<sup>*</sup></th><td>18</td></tr><tr><th scope="row">Новосибирск</th><td>7</td></tr><tr><th scope="row">С-Петербург<sup>*</sup></th><td>4</td></tr><tr><th scope="row">Уфа</th><td>4</td></tr><tr><th scope="row">Тольятти</th><td>2</td></tr><tr><th scope="row">Иркутск</th><td>1</td></tr><tr><th scope="row">Минск</th><td>1</td></tr><tr><th scope="row">Омск</th><td>1</td></tr><tr><th scope="row">Саратов</th><td>1</td></tr><tr><th scope="row">Ярославль</th><td>1</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2007/">2007</a></span><span class="rct-host">Уфа</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>10</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>36</td></tr>
+<tr><th scope="row">Уфа</th><td>10</td></tr><tr><th scope="row">Москва</th><td>7</td></tr><tr><th scope="row">Магнитогорск</th><td>5</td></tr><tr><th scope="row">Новосибирск</th><td>4</td></tr><tr><th scope="row">Саратов</th><td>3</td></tr><tr><th scope="row">С-Петербург</th><td>2</td></tr><tr><th scope="row">Тольятти</th><td>2</td></tr><tr><th scope="row">Иркутск</th><td>1</td></tr><tr><th scope="row">Омск</th><td>1</td></tr><tr><th scope="row">Ярославль</th><td>1</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2008/">2008</a></span><span class="rct-host">Магнитогорск</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>10</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>42</td></tr>
+<tr><th scope="row">Магнитогорск</th><td>11</td></tr><tr><th scope="row">Новосибирск</th><td>9</td></tr><tr><th scope="row">Москва</th><td>8</td></tr><tr><th scope="row">Уфа</th><td>7</td></tr><tr><th scope="row">Омск</th><td>2</td></tr><tr><th scope="row">Иркутск</th><td>1</td></tr><tr><th scope="row">С-Петербург</th><td>1</td></tr><tr><th scope="row">Саратов</th><td>1</td></tr><tr><th scope="row">Челябинск</th><td>1</td></tr><tr><th scope="row">Ярославль</th><td>1</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="rct-col">
+   <table>
+    <caption><span class="rct-year"><a href="../../championships/2009/">2009</a></span><span class="rct-host">Москва</span></caption>
+    <tbody>
+     <tr class="rct-cities"><th scope="row">Города</th><td>14</td></tr>
+     <tr class="rct-total"><th scope="row">Участники</th><td>48</td></tr>
+<tr><th scope="row">Москва<sup>*</sup></th><td>14</td></tr><tr><th scope="row">Новосибирск<sup>*</sup></th><td>7</td></tr><tr><th scope="row">Магнитогорск</th><td>5</td></tr><tr><th scope="row">Ярославль</th><td>5</td></tr><tr><th scope="row">С-Петербург</th><td>4</td></tr><tr><th scope="row">Минск</th><td>3</td></tr><tr><th scope="row">Саратов</th><td>2</td></tr><tr><th scope="row">Уфа</th><td>2</td></tr><tr><th scope="row">Белово</th><td>1</td></tr><tr><th scope="row">Гродно</th><td>1</td></tr><tr><th scope="row">Екатеринбург</th><td>1</td></tr><tr><th scope="row">Иркутск</th><td>1</td></tr><tr><th scope="row">Новомосковск</th><td>1</td></tr><tr><th scope="row">Тула</th><td>1</td></tr>
+    </tbody>
+   </table>
+  </section>
+ </div>
+ <details>
+  <summary>Источник и методика</summary>
+  <p>Числа — по основной базе результатов: каждый участник (ID игрока) учитывается один раз за год; участие сверено с таблицей игроков и с официальными местами (t_Places). Город берётся за этот чемпионат (t_Players, колонки City_RC03…City_RC09; то же поле City в матчах). Два игрока меняли город между годами: charly_gold — 2004 Уфа, 2008–2009 Москва; Ustas — 2008 Новосибирск, 2009 Москва. Под шапкой года — город проведения чемпионата.</p>
+  <p>* 2006: в базе у Москвы 18 участников, у Санкт-Петербурга 4; в прежней опубликованной таблице было 17 и 5. Показаны значения базы.</p>
+  <p>* 2009: в базе у Москвы 14 участников, у Новосибирска 7 (Ustas в 2009 указан за Москву). В прежней версии этой страницы было 13 и 8: оба года Ustas были записаны как Новосибирск.</p>
+ </details>
+</div>
+
+
+</main>
+<footer class="ftr"><div class="ftr-in"><a href="../../about/">О проекте и контакты</a><i>·</i><a href="../../privacy/">Конфиденциальность и удаление</a><i>·</i><a href="../../feedback/">Обратная связь</a></div></footer>
+<script src="../../assets/js/players.js"></script>
+<script src="../../assets/js/facts.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+
+(function(){
+  /* ДАННЫЕ: правьте здесь. null = нет значения (показывается «—»). */
+  var YEARS=[2003,2004,2005,2006,2007,2008,2009];
+  var METRICS=[
+    {title:"Города-участники",          values:[9,12,9,10,10,10,14],                 decimals:0, suffix:""},
+    {title:"Иногородние участники",     values:[58,70,65,55,72,74,71],               decimals:0, suffix:"%"},
+    {title:"Среднее шайб за матч",      values:[9.97,10.91,8.67,10.75,7.64,8.23,6.95], decimals:2, suffix:""},
+    {title:"Среднее шайб за матч в плей-офф", values:[10.29,8.65,8.78,10.22,8.40,8.59,7.50], decimals:2, suffix:""}
+  ];
+  /* Новые показатели: рассчитаны по t_Results скриптом rebuild_pages/compute_all.py; notes = n/N по годам, nullNotes = причина «—», partial = неполный охват (*). */
+  var NEW_METRICS=[
+ {
+  "title": "Матчи, решённые в 1 шайбу",
+  "values": [
+   27.3,
+   22.1,
+   31.2,
+   23.0,
+   33.8,
+   36.0,
+   31.8
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   "33 из 121 матчей",
+   "31 из 140 матчей",
+   "43 из 138 матчей",
+   "17 из 74 матчей; только известные точные счета: 74 из 138 игровых матчей года",
+   "47 из 139 матчей; без 1 технического результата",
+   "63 из 175 матчей",
+   "70 из 220 матчей"
+  ],
+  "nullNotes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля матчей с разницей ровно 1 шайба по фактическому счёту (включая OT). Знаменатель — матчи с известным точным счётом (статус genau у хотя бы одной перспективы, без ungenau), без технических результатов. Шкала сырая: для 10-минутных матчей 2007 года не пересчитывается."
+ },
+ {
+  "title": "Крупные победы (разница ≥ 5 в 5-мин. шкале)",
+  "values": [
+   28.1,
+   35.7,
+   26.1,
+   40.5,
+   22.3,
+   24.6,
+   15.0
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   "34 из 121 матчей",
+   "50 из 140 матчей",
+   "36 из 138 матчей",
+   "30 из 74 матчей; только известные точные счета: 74 из 138 игровых матчей года",
+   "31 из 139 матчей; без 1 технического результата",
+   "43 из 175 матчей",
+   "33 из 220 матчей"
+  ],
+  "nullNotes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля матчей с разницей ≥ 5 шайб после приведения к 5-минутным периодам (Diff _ 5m; не индексная шкала 5mN и не авторское поле «Разгромы»). Тот же знаменатель: известные точные счета без технических результатов."
+ },
+ {
+  "title": "Матчи с отметкой OT — групповой этап",
+  "values": [
+   11.5,
+   10.8,
+   10.0,
+   9.7,
+   10.1,
+   14.2,
+   10.0
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   "12 из 104 матчей",
+   "13 из 120 матчей",
+   "12 из 120 матчей",
+   "7 из 72 матчей; только матчи с известным счётом и типом исхода: 72 из 120",
+   "9 из 89 матчей; без 1 технического результата",
+   "20 из 141 матчей",
+   "18 из 180 матчей"
+  ],
+  "nullNotes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля матчей с пометкой OT (тип исхода OT / «OT» в счёте) среди матчей группового этапа с известным счётом, без технических результатов. Регламент овертаймов по годам не восстанавливался; в группах встречаются ничьи. Неточные (ungenau) счета включены: тип исхода у них указан."
+ },
+ {
+  "title": "Матчи с отметкой OT — плей-офф",
+  "values": [
+   23.5,
+   15.0,
+   16.7,
+   11.1,
+   22.0,
+   8.8,
+   17.5
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   "4 из 17 матчей",
+   "3 из 20 матчей",
+   "3 из 18 матчей",
+   "2 из 18 матчей",
+   "11 из 50 матчей",
+   "3 из 34 матчей",
+   "7 из 40 матчей"
+  ],
+  "nullNotes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля матчей с пометкой OT (тип исхода OT / «OT» в счёте) среди матчей плей-офф с известным счётом, без технических результатов. Регламент овертаймов по годам не восстанавливался; в группах встречаются ничьи. Неточные (ungenau) счета включены: тип исхода у них указан."
+ },
+ {
+  "title": "Новички (впервые на ЧР)",
+  "values": [
+   null,
+   77.5,
+   40.0,
+   42.5,
+   30.6,
+   38.1,
+   43.8
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   null,
+   "31 из 40 участников",
+   "16 из 40 участников",
+   "17 из 40 участников",
+   "11 из 36 участников",
+   "16 из 42 участников",
+   "21 из 48 участников"
+  ],
+  "nullNotes": [
+   "нет предыдущих ЧР в базе",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля участников года, которых нет ни в одном предыдущем ЧР базы. Считается по ID игрока; charly_gold учтён как один игрок за все свои чемпионаты, включая 2004 год."
+ },
+ {
+  "title": "Удержание участников прошлого ЧР",
+  "values": [
+   null,
+   22.5,
+   50.0,
+   37.5,
+   42.5,
+   52.8,
+   45.2
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   null,
+   "9 из 40 участников ЧР-2003",
+   "20 из 40 участников ЧР-2004",
+   "15 из 40 участников ЧР-2005",
+   "17 из 40 участников ЧР-2006",
+   "19 из 36 участников ЧР-2007",
+   "19 из 42 участников ЧР-2008"
+  ],
+  "nullNotes": [
+   "нет предыдущего ЧР в базе",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля участников предыдущего ЧР, сыгравших и в этом году: |участники t ∩ участники t−1| / |участники t−1|. По ID игрока; charly_gold учтён как один игрок за все свои чемпионаты, включая 2004 год."
+ },
+ {
+  "title": "Вернулись после пропуска (чел.)",
+  "values": [
+   null,
+   null,
+   4,
+   8,
+   8,
+   7,
+   8
+  ],
+  "decimals": 0,
+  "suffix": "",
+  "notes": [
+   null,
+   null,
+   "4 из 40 участников",
+   "8 из 40 участников",
+   "8 из 36 участников",
+   "7 из 42 участников",
+   "8 из 48 участников"
+  ],
+  "nullNotes": [
+   "нет предыдущих ЧР в базе",
+   "пропуск невозможен: до 2004 был один ЧР",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Число участников года, игравших на каком-либо более раннем ЧР, но пропустивших предыдущий. Не путать с удержанием. По ID игрока; charly_gold учтён как один игрок за все свои чемпионаты, включая 2004 год."
+ },
+ {
+  "title": "Доля участников из 3 самых представленных городов",
+  "values": [
+   80.0,
+   60.0,
+   62.5,
+   72.5,
+   61.1,
+   66.7,
+   54.2
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   "32 из 40 участников; Санкт-Петербург 17, Москва 12, Иркутск 3",
+   "24 из 40 участников; Уфа 12, Новосибирск 7, Магнитогорск 5",
+   "25 из 40 участников; Новосибирск 14, Уфа 6, Иркутск 5",
+   "29 из 40 участников; Москва 18, Новосибирск 7, Уфа 4",
+   "22 из 36 участников; Уфа 10, Москва 7, Магнитогорск 5",
+   "28 из 42 участников; Магнитогорск 11, Новосибирск 9, Москва 8",
+   "26 из 48 участников; Москва 14, Новосибирск 7, Ярославль 5"
+  ],
+  "nullNotes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Сумма участников трёх самых представленных городов / все участники года. Город игрока берётся за этот чемпионат (t_Players, City_RC03…City_RC09; то же поле City в t_Results). Два игрока меняли город между годами: ID 20 (2004 Уфа, 2008–2009 Москва) и Ustas (2008 Новосибирск, 2009 Москва)."
+ },
+ {
+  "title": "Камбэки в сериях до 2 побед",
+  "values": [
+   0.0,
+   28.6,
+   28.6,
+   0.0,
+   33.3,
+   6.7,
+   13.3
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   "0 из 7 серий",
+   "2 из 7 серий",
+   "2 из 7 серий",
+   "0 из 7 серий",
+   "1 из 3 серий",
+   "1 из 15 серий",
+   "2 из 15 серий"
+  ],
+  "nullNotes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля серий плей-офф до 2 побед, которые выиграл игрок, проигравший первый матч серии. Матч за 3-е место не считается серией. Формат определён по базе (число побед победителя серии)."
+ },
+ {
+  "title": "Камбэки в сериях до 3 побед",
+  "values": [
+   null,
+   null,
+   null,
+   null,
+   16.7,
+   null,
+   null
+  ],
+  "decimals": 1,
+  "suffix": "%",
+  "notes": [
+   null,
+   null,
+   null,
+   null,
+   "2 из 12 серий",
+   null,
+   null
+  ],
+  "nullNotes": [
+   "в этом году таких серий не было",
+   "в этом году таких серий не было",
+   "в этом году таких серий не было",
+   "в этом году таких серий не было",
+   null,
+   "в этом году таких серий не было",
+   "в этом году таких серий не было"
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Доля серий плей-офф до 3 побед, которые выиграл игрок, проигравший первый матч серии. Матч за 3-е место не считается серией. Формат определён по базе (число побед победителя серии)."
+ },
+ {
+  "title": "Прошлогодние полуфиналисты снова в топ-4",
+  "values": [
+   null,
+   1,
+   1,
+   2,
+   1,
+   2,
+   2
+  ],
+  "decimals": 0,
+  "suffix": "",
+  "notes": [
+   null,
+   "1 из 4 полуфиналистов ЧР-2003",
+   "1 из 4 полуфиналистов ЧР-2004",
+   "2 из 4 полуфиналистов ЧР-2005",
+   "1 из 4 полуфиналистов ЧР-2006",
+   "2 из 4 полуфиналистов ЧР-2007",
+   "2 из 4 полуфиналистов ЧР-2008"
+  ],
+  "nullNotes": [
+   "нет предыдущего ЧР в базе",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "method": "Сколько из четырёх полуфиналистов прошлого ЧР снова вышли в полуфинал (топ-4 = участники полуфиналов; совпадает с финалом и матчем за 3-е место). По ID игрока."
+ }
+];
+  METRICS=METRICS.concat(NEW_METRICS);
+  function fmt(v,d,s){return v.toFixed(d).replace(".",",")+s;}
+  var grid=document.getElementById("rcc-grid");
+  METRICS.forEach(function(m){
+    var nums=m.values.filter(function(v){return v!==null&&v!==undefined;});
+    var max=nums.length?Math.max.apply(null,nums):null;
+    var card=document.createElement("section");card.className="rcc-card";
+    var h=document.createElement("h3");h.textContent=m.title;card.appendChild(h);
+    var foots=[];
+    YEARS.forEach(function(y,i){
+      var v=m.values[i],isNull=(v===null||v===undefined);
+      var note=m.notes?m.notes[i]:null, nn=(m.nullNotes&&m.nullNotes[i])||m.nullNote||"нет значения";
+      var part=m.partial&&m.partial[i];
+      var row=document.createElement("div");
+      row.className="rcc-row"+(isNull?" is-null":"")+(!isNull&&v===max?" is-max":"");
+      var yr=document.createElement("span");yr.className="rcc-year";yr.textContent=y;
+      var tr=document.createElement("span");tr.className="rcc-track";
+      if(isNull){var n=document.createElement("span");n.className="rcc-nodata";n.textContent=nn;tr.style.background="none";tr.appendChild(n);}
+      else{var b=document.createElement("span");b.className="rcc-bar";b.style.width=(max>0?(v/max*100):0).toFixed(1)+"%";tr.appendChild(b);}
+      var val=document.createElement("span");val.className="rcc-val";val.textContent=isNull?"—":fmt(v,m.decimals,m.suffix);
+      if(part){var mk=document.createElement("span");mk.className="rcc-mark";mk.textContent="*";val.appendChild(mk);foots.push(y+": "+note);}
+      var tip=isNull?nn:note; if(tip){row.title=y+": "+tip;}
+      row.appendChild(yr);row.appendChild(tr);row.appendChild(val);card.appendChild(row);
+    });
+    foots.forEach(function(f){var p=document.createElement("p");p.className="rcc-foot";p.textContent="* "+f;card.appendChild(p);});
+    if(m.method){
+      var d=document.createElement("details"),s=document.createElement("summary");s.textContent="Как рассчитано";d.appendChild(s);
+      var p=document.createElement("p");p.textContent=m.method;d.appendChild(p);
+      var ul=document.createElement("ul");
+      YEARS.forEach(function(y,i){var li=document.createElement("li");var v=m.values[i];
+        li.textContent=y+": "+((v===null||v===undefined)?"— ("+((m.nullNotes&&m.nullNotes[i])||"нет значения")+")":fmt(v,m.decimals,m.suffix)+(m.notes[i]?" — "+m.notes[i]:""));ul.appendChild(li);});
+      d.appendChild(ul);card.appendChild(d);
+    }
+    grid.appendChild(card);
+  });
+})();
+
+</script>
+</body>
+</html>
