@@ -175,7 +175,7 @@ img{object-fit:contain}
       <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
       <div class="suggest" id="player-suggest" hidden></div>
     </div>
-    <div class="lang" aria-label="Язык / Language"><a href="../../../stats/championships/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
+    <div class="lang" aria-label="Language"><a href="../../../stats/championships/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
   </div></header>
 <main class="page">
 <p class="stats-kicker"><svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" x="10" y="14" width="44" height="42" rx="3" stroke="#14254A"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M10 25 H54 M21 8 V18 M43 8 V18"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M18 35 H24 M30 35 H36 M42 35 H48 M18 46 H24 M30 46 H36"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#2F66B3" d="M41 45 L44.5 48.5 L50 42"/></svg><span>Championships</span></p>
@@ -185,9 +185,9 @@ img{object-fit:contain}
   <div class="rcc-grid" id="rcc-grid"></div>
   <div class="rcc-notes">
     <p><span class="rcc-legend"></span>Highest value in each metric is highlighted in red.</p>
-    <p>Cities и share иногородних — по основной базе; city игрока учитывается отдельно за каждый чемпионат. Средняя результативность всех games сверена с основной базой в пятиминутной шкале.</p>
-    <p>Показатель результативности 2006 года — из сводки t_RC_stats (1483 goals за полный чемпионат), а не по неполному перечню матчевых счетов. Часть протоколов 2006 года по-прежнему no score.</p>
-    <p>Среднее goals/game приведено к 5-минутным периодам (в части games 2007 года периоды длились 10 минут). Результативность плей-офф — по матчам плей-офф с известным счётом, в той же шкале.</p>
+    <p>Cities and visiting-player share are taken from the main database; each player's city is counted separately per championship. Average goals per game are verified against the database on a 5-minute scale.</p>
+    <p>The 2006 scoring rate comes from the t_RC_stats summary (1,483 goals across the full tournament) rather than the incomplete game-by-game score list. Some 2006 game sheets remain without scores.</p>
+    <p>Goals per game are normalized to 5-minute periods (some 2007 games used 10-minute periods). Playoff scoring covers playoff games with recorded scores on the same 5-minute scale.</p>
   </div>
 <noscript><p style="font-size:12px">JavaScript is required to display cards.</p></noscript>
 </div>
@@ -267,9 +267,9 @@ img{object-fit:contain}
  </div>
  <details>
   <summary>Source & Methodology</summary>
-  <p>Числа — по основной базе результатов: каждый участник (ID игрока) учитывается один раз за year; участие сверено с таблицей players и с официальными местами (t_Places). City берётся за этот чемпионат (t_Players, колонки City_RC03…City_RC09; то же поле City в матчах). Два игрока меняли city между годами: charly_gold — 2004 Ufa, 2008–2009 Moscow; Ustas — 2008 Novosibirsk, 2009 Moscow. Под шапкой года — city проведения чемпионата.</p>
-  <p>* 2006: в базе у Moscow 18 players, у Saint Petersburg 4; в прежней опубликованной таблице было 17 и 5. Показаны значения базы.</p>
-  <p>* 2009: в базе у Moscow 14 players, у Novosibirsk 7 (Ustas в 2009 указан за Moscow). В прежней версии этой страницы было 13 и 8: оба года Ustas были записаны как Novosibirsk.</p>
+  <p>Counts come from the main results database: each player (Player ID) is counted once per year, cross-checked against t_Players and official standings (t_Places). City reflects the player's city in that specific championship (City_RC03–City_RC09). Two players represented different cities in different years: charly_gold (2004 Ufa; 2008–2009 Moscow) and Ustas (2008 Novosibirsk; 2009 Moscow). The host city is shown beneath each year.</p>
+  <p>* 2006: the database lists 18 players for Moscow and 4 for Saint Petersburg (an earlier published table showed 17 and 5). Database figures are shown.</p>
+  <p>* 2009: the database lists 14 players for Moscow and 7 for Novosibirsk (Ustas represented Moscow in 2009; an earlier version listed him under Novosibirsk for both years).</p>
  </details>
 </div>
 
@@ -668,7 +668,7 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля series плей-офф до 2 wins, которые выиграл игрок, проигравший первый Game series. 3rd Place Match не считается серией. Формат определён по базе (число wins победителя series)."
+  "method": "Доля series плей-офф до 2 wins, которые выиграл игрок, проигравший первый Game series. 3rd Place Game не считается серией. Формат определён по базе (число wins победителя series)."
  },
  {
   "title": "Камбэки в сериях до 3 wins",
@@ -710,7 +710,7 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля series плей-офф до 3 wins, которые выиграл игрок, проигравший первый Game series. 3rd Place Match не считается серией. Формат определён по базе (число wins победителя series)."
+  "method": "Доля series плей-офф до 3 wins, которые выиграл игрок, проигравший первый Game series. 3rd Place Game не считается серией. Формат определён по базе (число wins победителя series)."
  },
  {
   "title": "Прошлогодние полуфиналисты снова в топ-4",

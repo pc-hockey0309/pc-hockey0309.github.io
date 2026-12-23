@@ -185,7 +185,7 @@ img{object-fit:contain}
       <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
       <div class="suggest" id="player-suggest" hidden></div>
     </div>
-    <div class="lang" aria-label="Язык / Language"><a href="../../../stats/summary/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
+    <div class="lang" aria-label="Language"><a href="../../../stats/summary/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
   </div></header>
 <main class="page">
 <p class="stats-kicker"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#14254A" d="M12 8 V52 H56"/><rect x="19" y="34" width="8" height="18" fill="#B0262E"/><rect x="32" y="20" width="8" height="32" fill="#2F66B3"/><rect x="45" y="28" width="8" height="24" fill="#B0262E"/></svg><span>All-Time Summary</span></p>
@@ -246,8 +246,8 @@ img{object-fit:contain}
   </div>
   <div class="pt-legend">
     <h3>Legend</h3>
-    <p>OVR — общий рейтинг по десяти шкалам карточки игрока. Rank (# of 90) получают только участники с 7 и более матчами; у остальных OVR показан как ориентир, без места («unranked»).</p>
-    <p>Win % считается как (В + ½·Н) / games. Goals (забитые : пропущенные) и diff — карьерные итоги с карточек players. В 2006 году часть games учтена только по исходу, no score.</p>
+    <p>OVR is the overall rating across the ten player-card metrics. Only players with 7+ games played receive an official rank (# of 90); for others, OVR is shown for reference only (unranked).</p>
+    <p>P% (points percentage) is calculated as (W + ½·T) / GP. Goals (GF : GA) and DIFF are career totals from player cards. In 2006, some games are counted by outcome only without a recorded score.</p>
     <p>Finish colors:
       <span class="pt-sw" style="background:#f3e3a8"></span>gold
       <span class="pt-sw" style="background:#e4e4e4"></span>silver
@@ -383,8 +383,8 @@ window.PT_DATA=[{"id":"143","nick":"Zamutchik","name":"Artem Duplinsky","city":"
     var cols = [
       ["nick","Nick",""],["name","Full Name",""],["city","City",""],["n","RC","num"],
       ["years","Years",""],["best","Best","num"],["med","Medals","cen"],
-      ["G","Games","num"],["W","В","num"],["T","Н","num"],["L","П","num"],
-      ["win","Win %","num"],["goals","Goals","num"],["diff","Diff","num"],
+      ["G","GP","num"],["W","W","num"],["T","T","num"],["L","L","num"],
+      ["win","P%","num"],["goals","Goals","num"],["diff","DIFF","num"],
       ["ovr","OVR","num"],["rank","Rank","num"]
     ];
     return "<tr>"+cols.map(function(c){

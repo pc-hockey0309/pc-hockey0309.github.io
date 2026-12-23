@@ -198,7 +198,7 @@ img{object-fit:contain}
       <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
       <div class="suggest" id="player-suggest" hidden></div>
     </div>
-    <div class="lang" aria-label="Язык / Language"><a href="../../../stats/performances/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
+    <div class="lang" aria-label="Language"><a href="../../../stats/performances/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
   </div></header>
 <main class="page">
 <p class="stats-kicker"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M32 8 L38.5 23 L55 24.5 L42.5 35.5 L46 52 L32 43.5 L18 52 L21.5 35.5 L9 24.5 L25.5 23 Z"/></svg><span>Best Performances</span></p>
@@ -255,7 +255,7 @@ img{object-fit:contain}
     </table>
   </div>
   <div class="pt-legend">
-    <h3>Legend</h3><p><b>Prime OVR</b> rates each player's single best championship using the same weighted percentile formula as career OVR (<code>40 + 0.59 × avg percentile</code>). Only each player's best tournament (one prime year per player) enters the pool. Players with 5+ games in that year receive a Prime Rank (# of 110); others are marked unranked.</p><p><b>Strength Index (S)</b> accounts for field size and roster quality (~1.000 = average year) and scales the RC Finish metric. <b>Win %</b> = (W + ½·T) / G. <b>Career OVR</b> is the career rating from player cards; <b>Diff</b> = Prime OVR − Career OVR.</p><p>Finish colors: <span class="c1">gold</span> · <span class="c2">silver</span> · <span class="c3">bronze</span> · <span class="c4">4th–8th</span> · 9th and below.</p><details><summary>How Prime Rating is calculated</summary><h4>1. Each tournament appearance is evaluated separately</h4><p>The unit of analysis is one player-championship (286 total across 152 players), scored on 7 metrics: <b>Wins</b> (W% with draws = ½), <b>Dominance</b> (5-minute normalized goal diff/game), <b>RC Finish</b> (place adjusted by Strength Index), <b>vs Top-16</b>, <b>Playoffs</b>, <b>Experience</b> (games in that tournament), and <b>Medals</b> (5/3/2 pts).</p><h4>2. Tournament strength adjustment</h4><p>Strength Index <code>S = (N/40)^0.20 × (Q/Q̄)^1.10</code> rewards strong finishes in larger, deeper fields (N = players, Q = mean of field career OVR and top-8 career OVR).</p><h4>3. Selecting each player's prime year</h4><p>For players with multiple appearances, the tournament with the highest Prime OVR is selected.</p><h4>4. Comparing peak performances only</h4><p>Percentiles are computed across the 152 peak seasons (ranked among the 110 with 5+ games).</p></details>
+    <h3>Legend</h3><p><b>Prime OVR</b> rates each player's single best championship using the same weighted percentile formula as career OVR (<code>40 + 0.59 × avg percentile</code>). Only each player's best tournament (one prime year per player) enters the pool. Players with 5+ games in that year receive a Prime Rank (# of 110); others are marked unranked.</p><p><b>Strength Index (S)</b> accounts for field size and roster quality (~1.000 = average year) and scales the RC Finish metric. <b>P%</b> = (W + ½·T) / GP. <b>Career OVR</b> is the career rating from player cards; <b>DIFF</b> = Prime OVR − Career OVR.</p><p>Finish colors: <span class="c1">gold</span> · <span class="c2">silver</span> · <span class="c3">bronze</span> · <span class="c4">4th–8th</span> · 9th and below.</p><details><summary>How Prime Rating is calculated</summary><h4>1. Each tournament appearance is evaluated separately</h4><p>The unit of analysis is one player-championship (286 total across 152 players), scored on 7 metrics: <b>Wins</b> (P% with ties = ½), <b>Dominance</b> (5-minute normalized DIFF/GP*), <b>RC Finish</b> (place adjusted by Strength Index), <b>vs Top-16</b>, <b>Playoffs</b>, <b>Experience</b> (games in that tournament), and <b>Medals</b> (5/3/2 pts).</p><h4>2. Tournament strength adjustment</h4><p>Strength Index <code>S = (N/40)^0.20 × (Q/Q̄)^1.10</code> rewards strong finishes in larger, deeper fields (N = players, Q = mean of field career OVR and top-8 career OVR).</p><h4>3. Selecting each player's prime year</h4><p>For players with multiple appearances, the tournament with the highest Prime OVR is selected.</p><h4>4. Comparing peak performances only</h4><p>Percentiles are computed across the 152 peak seasons (ranked among the 110 with 5+ games).</p></details>
   <p class="pt-src">Table compiled from 2003–2009 Russian Championships statistics.</p>
 </div>
 
@@ -321,7 +321,7 @@ window.PT_DATA=[{"id":"37","nick":"Fata1ity","name":"Evgeny Podkovyrov","city":"
   }
   function rankCell(d){
     if (d.rank == null) return '<span class="pt-outrank">unranked</span>';
-    return "#"+d.rank+" из "+d.of;
+    return "#"+d.rank+" of "+d.of;
   }
   function deltaCell(n){
     if (n == null) return "—";
@@ -339,17 +339,17 @@ window.PT_DATA=[{"id":"37","nick":"Fata1ity","name":"Evgeny Podkovyrov","city":"
     ["nick","Nick",""],
     ["city","City",""],
     ["year","Prime Year","num"],
-    ["place","Place в<br>тот year","cen"],
-    ["G","Games","num"],
-    ["wtl","W–D–L","num"],
-    ["win","Win %","num"],
+    ["place","Year<br>Place","cen"],
+    ["G","GP","num"],
+    ["wtl","W–T–L","num"],
+    ["win","P%","num"],
     ["goals","Goals","num"],
-    ["diff","Diff","num"],
-    ["S","Сила RC<br>(индекс)","num"],
-    ["ovr","Прайм-OVR","num"],
+    ["diff","DIFF","num"],
+    ["S","Strength<br>(S)","num"],
+    ["ovr","Prime OVR","num"],
     ["rank","Prime Rank","num"],
     ["covr","Career OVR","num"],
-    ["delta","Прайм −<br>общий","num"]
+    ["delta","Prime −<br>Career","num"]
   ];
 
   function val(d, key){
@@ -426,7 +426,7 @@ window.PT_DATA=[{"id":"37","nick":"Fata1ity","name":"Evgeny Podkovyrov","city":"
 
   function render(){
     var list = sorted(filtered());
-    els.count.textContent = "Showing " + list.length + " из " + TOTAL;
+    els.count.textContent = "Showing " + list.length + " of " + TOTAL;
     els.thead.innerHTML = head();
     els.tbody.innerHTML = list.map(row).join("");
     els.thead.querySelectorAll("th[data-key]").forEach(function(th){
