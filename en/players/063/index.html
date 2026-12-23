@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEIF — RC 2003–2009 Player</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="LEIF, player profile for the 2003–2009 Russian Cyberhockey Championships.">
+<link rel="icon" href="../../../assets/logos/favicon.png">
+<link rel="stylesheet" href="../../../assets/css/site.css">
+<style>
+
+html,body{margin:0;padding:0}
+.up{--up-gap:16px;box-sizing:border-box;max-width:1100px;margin:0 auto;padding:0;width:100%;color:#222}
+.up *,.up *::before,.up *::after{box-sizing:border-box}
+.up-head{display:flex;gap:24px;align-items:flex-start;background:#fff;border:1px solid #ddd;border-radius:10px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.up-photo{flex:0 0 260px;width:260px}
+.up-photo img{display:block;width:100%;height:auto}
+.up-side{flex:1 1 auto;min-width:0}
+.up-id{margin:0 0 14px}
+.up-id-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:0;column-gap:0}
+.up-id h1{margin:0;font-family:"Roboto Condensed","Barlow Condensed","Arial Narrow",sans-serif;font-size:28px;font-weight:700;line-height:1.1;color:#B0262E;white-space:nowrap}
+.up-sep{color:#bbb;font-weight:700;margin:0 0.3em}
+.up-name{margin:0;font-family:"Roboto Condensed","Barlow Condensed","Arial Narrow",sans-serif;font-size:28px;font-weight:700;line-height:1.1;color:#222}
+.up-meta{margin:2px 0 0;font-family:"Roboto Condensed","Barlow Condensed","Arial Narrow",sans-serif;font-size:13px;color:#666}
+.up-achievements{font-family:"Bitter",Georgia,serif;color:#222;margin:0}
+.up-achievements h2{margin:0 0 10px;font-size:11pt;font-weight:700;color:#222;border-bottom:2px solid #B0262E;padding-bottom:8px}
+.up-ach-list{margin:0;padding:0;list-style:none;font-size:11pt;line-height:1.55}
+.up-ach-list li{margin:0}
+.up-ach-list li.up-ach-gap{margin-top:1em}
+.up-about{font-family:"Bitter",Georgia,serif;color:#222}
+.up-about h2{margin:0 0 10px;font-size:11pt;font-weight:700;color:#222;border-bottom:2px solid #B0262E;padding-bottom:8px}
+.up-about p{margin:0;font-size:11pt;line-height:1.55}
+.up-about p.src{margin:10px 0 0;font-size:8.5pt;color:#9a9a9a;line-height:1.4}
+.up-block{margin-top:16px;width:100%}
+.up .rcp{padding:0;background:#fff}
+.up-split{display:grid;grid-template-columns:36% 1fr;gap:16px 24px;align-items:start}
+@media (max-width:700px){
+  .up-head{flex-direction:column;align-items:center;gap:14px}
+  .up-photo{flex:0 0 auto;width:220px;max-width:70%}
+  .up-side{width:100%}
+  .up-id{text-align:center}
+  .up-id-line{justify-content:center}
+  .up-split{grid-template-columns:1fr;gap:14px}
+  .up-achievements,.up-about{text-align:left}
+}
+.rrc, .rrc *{box-sizing:border-box}.rrc,.rrc{margin:0;padding:0;background:#fff}.rrc{font-family:"Roboto Condensed","Barlow Condensed","Arial Narrow",sans-serif;color:#222}.rrc .wrap{display:block;margin:0;padding:0;width:100%;max-width:1100px}.rrc .card{width:100%;background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px 16px 10px;box-shadow:0 1px 3px rgba(0,0,0,.08)}.rrc header{display:flex;gap:14px;align-items:center;border-bottom:2px solid #B0262E;padding-bottom:10px;margin-bottom:6px}.rrc .ovr{width:64px;height:64px;background:#B0262E;color:#fff;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center}.rrc .ovr b{font-size:32px;line-height:30px}.rrc .ovr span{font-size:11px;letter-spacing:1px}.rrc .who h2{margin:0;font-size:26px}.rrc .meta{font-size:13px;color:#666}.rrc .tag{font-size:12px;color:#B0262E;margin-top:2px}.rrc .row{display:grid;grid-template-columns:96px 1fr 62px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #eee}.rrc .lv{display:flex;flex-direction:column;align-items:flex-end}.rrc .lb{font-size:11px;color:#888;text-transform:uppercase}.rrc .v{color:#B0262E;font-weight:700;font-size:20px;line-height:22px}.rrc .t{font-size:15px;font-weight:700}.rrc .sub{font-weight:400;color:#777;font-size:11.5px;margin-left:6px}.rrc .bl{display:flex;align-items:center;gap:6px;margin-top:3px}.rrc .track{flex:1;height:12px;background:#ececec;border-radius:2px}.rrc .bar{height:12px;background:#B0262E;border-radius:2px}.rrc .pv{width:22px;text-align:right;font-size:11px;color:#555}.rrc .rk{background:#d9d9d9;border-radius:4px;text-align:center;padding:2px 0;display:flex;flex-direction:column;line-height:1.05}.rrc .rkl{font-size:9.5px;color:#555;text-transform:uppercase}.rrc .rk b{font-size:18px}.rrc .rk small{font-size:9.5px;color:#555}.rrc .rk-na{font-size:11px;color:#555;padding:5px 0}.rrc footer{font-size:10.5px;color:#777;margin-top:6px}.rrc .meth{max-width:1100px;margin:8px 24px 40px;background:#fff;border:1px solid #ddd;border-radius:10px;padding:16px 22px;font-size:15px;line-height:1.4}.rrc .meth h2{color:#B0262E;margin:0 0 8px}.rrc .meth table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}.rrc .meth th,.rrc .meth td{border-bottom:1px solid #e3e3e3;padding:5px 8px;text-align:left;vertical-align:top}.rrc .meth th{background:#efefef}.rrc h1.top{font-size:28px;margin:22px 24px 0;color:#B0262E}.rrc .how{width:100%;margin:0}.rrc details{background:#fff;border:1px solid #ddd;border-radius:10px;margin-top:12px}.rrc summary{cursor:pointer;padding:11px 16px;font-weight:700;font-size:16px;color:#B0262E;list-style:none}.rrc summary::-webkit-details-marker{display:none}.rrc summary::before{content:"▸ "}.rrc details[open]>summary::before{content:"▾ "}.rrc .inner{padding:0 16px 12px;font-size:13.5px;line-height:1.4}.rrc .inner h3{font-size:14.5px;margin:12px 0 4px}.rrc table.dt{border-collapse:collapse;width:100%;font-size:12.5px;margin:4px 0}.rrc table.dt th,.rrc table.dt td{border-bottom:1px solid #e6e6e6;padding:4px 6px;text-align:left;vertical-align:top}.rrc table.dt th{background:#efefef}.rrc table.dt td:nth-child(n+3){white-space:nowrap}.rrc .note{color:#666;font-size:12.5px;margin:4px 0}.rrc details details{border:none;border-top:1px solid #e6e6e6;border-radius:0;margin:12px -16px -12px}.rrc .inner .meth{margin:0;border:none;padding:0;max-width:none;font-size:13.5px}.rrc .inner .meth h2{display:none}.rrc .cols{display:grid;grid-template-columns:1fr 1fr;align-items:start}.rrc .sec:first-child{padding-right:24px;border-right:1px solid #eee}.rrc .sec:last-child{padding-left:24px}.rrc .sec-h{display:block;padding:8px 0 2px}@media (max-width:760px){.rrc .cols{grid-template-columns:1fr}.rrc .sec:first-child{padding-right:0;border-right:none}.rrc .sec:last-child{padding-left:0}.rrc .sec+.sec .sec-h{padding-top:14px}}
+
+.rcp{--rcp-red:#B0262E;--rcp-dred:#8E1D25;--rcp-blue:#163f6b;--rcp-grey:#b9b9b9;--rcp-line:#e4e4e4;--rcp-bar:#f0f0f0;
+ font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1f1f1f;background:#fff;padding:16px;box-sizing:border-box;line-height:1.3}
+.rcp *,.rcp *::before,.rcp *::after{box-sizing:border-box}
+.rcp .rcp-card{border:1px solid #d6d6d6;border-radius:18px;padding:12px 14px 14px;background:#fff}
+.rcp .rcp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rcp table{border-collapse:collapse;min-width:980px;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.rcp th,.rcp td{padding:5px 7px;text-align:right;white-space:nowrap;font-weight:400}
+.rcp thead th{color:#7a7a7a;font-size:13px;vertical-align:bottom}
+.rcp thead th.rcp-grp{font-size:11px;text-align:center;color:#9a9a9a;letter-spacing:.04em;padding-bottom:0;border-bottom:1px solid var(--rcp-line)}
+.rcp thead th.rcp-5h{color:var(--rcp-blue);border-bottom-color:#b8c7d8}
+.rcp .rcp-star{text-decoration:none;font-size:16px;font-weight:600;color:var(--rcp-blue);background:none;border:0;padding:0 2px;cursor:pointer}
+.rcp .rcp-star:focus-visible{outline:2px solid var(--rcp-blue);border-radius:4px}
+.rcp abbr{text-decoration:none;cursor:help}
+.rcp th.rcp-badge{text-align:left;vertical-align:top;padding:0 0 4px}
+.rcp .rcp-ico{display:block;border-radius:6px 6px 0 0}
+.rcp .rcp-badge-t{display:block;width:48px;background:#B0262E;color:#fff;font-weight:700;font-size:12px;text-align:center;border-radius:0 0 6px 6px;padding:1px 0 3px}
+.rcp .rcp-sep{border-left:1px solid var(--rcp-line)}
+.rcp .rcp-gap{border-left:14px solid #fff}
+.rcp tr.rcp-car>*{background:var(--rcp-bar);color:var(--rcp-dred);font-weight:700;font-size:16px}
+.rcp tr.rcp-car>.rcp-n{color:var(--rcp-blue)}
+.rcp tr.rcp-car>.rcp-gap{border-left-color:#fff}
+.rcp th.rcp-carl{text-align:left;color:var(--rcp-red)}
+.rcp tr.rcp-plh>*{padding:6px 0 2px;font-size:12px;color:#8a8a8a;text-align:left}
+.rcp tbody tr.rcp-act>td,.rcp tbody tr.rcp-off>td,.rcp tbody tr.rcp-act>th,.rcp tbody tr.rcp-off>th{border-top:1px solid var(--rcp-line)}
+.rcp td.rcp-pl,.rcp th.rcp-pl{width:34px;text-align:center;background:#e2e2e2;color:#9a9a9a}
+.rcp td.rcp-pla{background:var(--rcp-red);color:#fff;font-weight:700}
+.rcp .rcp-dag{font-size:10px;vertical-align:super;margin-left:1px}
+.rcp th.rcp-y{text-align:left;font-weight:700;color:var(--rcp-red);padding-left:12px}
+.rcp tr.rcp-act>td{font-weight:600}
+.rcp tr.rcp-off>td,.rcp th.rcp-off{color:var(--rcp-grey)}
+.rcp .rcp-nu{display:block;font-size:10px;font-weight:400;color:#9a9a9a;line-height:1}
+.rcp .rcp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rcp .rcp-leg{font-size:12px;color:#707070;margin:10px 2px 0}
+.rcp details{font-size:12px;color:#5a5a5a;margin:8px 2px 0}
+.rcp details summary{cursor:pointer;color:var(--rcp-red);font-weight:600}
+.rcp details#rcp-5mn summary{color:var(--rcp-blue)}
+.rcp details p{margin:6px 0}
+
+
+.rcp .rcpx{margin-top:22px}
+.rcp .rcpx h2{margin:26px 0 10px;color:var(--rcp-red);font-family:Georgia,"Times New Roman",serif;font-size:20px;font-weight:700;border-bottom:1px solid #555;padding-bottom:8px;display:flex;align-items:center;gap:10px}
+.rcp .rcpx h2.rcpx-top{font-size:22px;justify-content:center;border-bottom:3px double #555}
+.rcp .rcpx-no{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;background:#B0262E;color:#fff;font:700 13px -apple-system,"Segoe UI",Roboto,Arial,sans-serif;flex:none}
+.rcp .rcpx h3{font-size:14px;color:#5a5a5a;margin:14px 0 6px}
+.rcp .rcpx-nav ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:8px 0;justify-content:center;counter-reset:n}
+.rcp .rcpx-nav li{counter-increment:n}
+.rcp .rcpx-nav a{display:inline-block;padding:3px 10px;border:1px solid var(--rcp-line);border-radius:12px;font-size:12px;color:var(--rcp-red);text-decoration:none}
+.rcp .rcpx-nav a::before{content:counter(n) ". ";color:#9a9a9a}
+.rcp .rcpx-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rcp-line);border-radius:14px;margin:6px 0 8px}
+.rcp table.rcpx-t{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.rcp .rcpx-t thead th{background:var(--rcp-bar);color:#707070;font-weight:600;font-size:12px;padding:9px 7px;text-align:center;vertical-align:bottom;line-height:1.2}
+.rcp .rcpx-t th,.rcp .rcpx-t td{padding:5px 8px;text-align:center;white-space:nowrap;font-weight:400}
+.rcp .rcpx-t tbody tr+tr>*{border-top:1px solid #f0f0f0}
+.rcp .rcpx-t tbody th{color:var(--rcp-red);font-weight:700}
+.rcp .rcpx-t .rcpx-l{text-align:left}
+.rcp .rcpx-t thead th.rcpx-l{text-align:left}
+.rcp .rcpx-t td.rcpx-wrapc{white-space:normal;min-width:320px;font-size:13px}
+.rcp .rcpx-t tfoot th,.rcp .rcpx-t tfoot td{background:var(--rcp-bar);color:var(--rcp-dred);font-weight:700;border-top:1px solid var(--rcp-line);padding:7px 8px}
+.rcp .rcpx-k{color:var(--rcp-dred);font-weight:700}
+.rcp .rcpx-sep{border-left:1px solid var(--rcp-line)}
+.rcp .rcpx-n{color:var(--rcp-blue)}
+.rcp .rcpx-t thead th.rcpx-n{color:var(--rcp-blue)}
+.rcp .rcpx-w{color:#1d6b2f}
+.rcp .rcpx-l2{color:var(--rcp-red)}
+.rcp td.rcpx-w,.rcp td.rcpx-l2{font-weight:600}
+.rcp td.rcpx-rw{color:#1d6b2f;font-weight:600}
+.rcp td.rcpx-rl{color:var(--rcp-red);font-weight:600}
+.rcp td.rcpx-rt{color:#707070}
+.rcp .rcpx-mut{color:#8a8a8a;font-size:12px}
+.rcp .rcpx-best{background:#fbeaea;color:var(--rcp-dred);font-weight:700}
+.rcp .rcpx-diff{background:#e8eef6;color:var(--rcp-blue);font-weight:600}
+.rcp .rcpx-st{color:#707070;font-size:12px;background:#fafafa}
+.rcp .rcpx-sum{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 8px}
+.rcp .rcpx-box{border:1px solid var(--rcp-line);border-radius:12px;padding:7px 12px;min-width:120px;flex:1 1 120px;max-width:220px}
+.rcp .rcpx-box b{display:block;color:var(--rcp-dred);font-size:19px}
+.rcp .rcpx-box span{font-size:11px;color:#707070;line-height:1.2;display:block}
+.rcp .rcpx-note{font-size:12px;color:#5a5a5a;margin:4px 2px 0;line-height:1.45}
+.rcp .rcpx details{font-size:12px;color:#5a5a5a;margin:8px 2px 0}
+.rcp .rcpx details summary{cursor:pointer;color:var(--rcp-red);font-weight:600}
+.rcp .rcpx details p{margin:6px 0}
+
+
+
+.v5 .up-photo img,.v5 .wb-photo{border:0;clip-path:none;border-radius:0;object-fit:contain;height:auto;background:transparent}
+.v5 .up-head,.v5 .rrc .card,.v5 .rrc details,.v5 .rcp .rcp-card,.v5 .ch-card,.card{
+  background:#fff;clip-path:none;box-shadow:none;border:1px solid #DDE2EA;border-top:4px solid #14254A
+}
+.v5 .ch-hero{background:#fff;border:1px solid #DDE2EA;border-top:4px solid #14254A;padding:16px 18px;margin:0 0 14px}
+.v5 .ch-hero > img{width:auto;height:92px;max-width:120px;object-fit:contain;background:#fff;border:0;border-radius:0}
+body.v5{background:#f4f7f9}
+.pt,.rcm,.rcc,.rct,.rcp,.up{background:#fff}
+.rcc,.rcm,.rct{background:#fff}
+.pt-scroll,.rcm-wrap,.rcp-wrap,.rcpx-wrap,.rct-wrap,.scroll-x{background:#fff}
+.pt-table th.pt-nick,.pt-table td.pt-nick,
+.rcp-nick,.rcm-city,
+table.chess th.nick,table.chess td.nick,
+table.final tr > :nth-child(2),
+.rcp table td.rcp-pl,.rcp table th.rcp-pl,
+.rcpx-t tbody th:first-child,.rcpx-t thead th:first-child,
+.rct table th[scope="row"]{
+  position:sticky;left:0;z-index:2;background:#fff
+}
+.rcp table th.rcp-y{
+  position:sticky;left:34px;z-index:2;background:#fff
+}
+.pt-table thead th,.rcp-t thead th,.rcm-t thead th,
+table.chess thead th,table.final thead th,.rcpx-t thead th{
+  background:#14254A;color:#e6ecf6
+}
+.pt-table thead th.pt-nick,.rcp-t thead th.rcp-nick,.rcm-t thead th.rcm-city,
+table.chess thead th.nick,table.final thead th.nick,.rcpx-t thead th:first-child{
+  z-index:4;background:#14254A;color:#fff
+}
+.pt-table tbody tr:nth-child(even) td.pt-nick{background:#f4f6f8}
+.pt-table tbody tr:hover td.pt-nick{background:#f7eeee}
+.rcm-t tbody tr:nth-child(even) .rcm-city,.rcm-t tbody tr:nth-child(even) .rcp-nick{background:#f4f6f8}
+.rcp tr.rcp-off>*,.rcp th.rcp-off{color:#8a93a3}
+.rcp th.rcp-y{white-space:nowrap;vertical-align:middle}
+.rcp .rcp-nu{display:inline;margin-left:.45em;font-size:11px;font-weight:600;color:#8a93a3;line-height:1}
+.rcp td.rcp-pl,.rcp th.rcp-pl{vertical-align:middle}
+img{object-fit:contain}
+.up-photo img{width:100%;height:auto;object-fit:contain}
+
+
+</style>
+</head>
+<body class="v5">
+<header class="hdr"><div class="hdr-in">
+    <a class="brand" href="../../index.html"><img src="../../../assets/logos/logo_header.png" alt="RC 2003–2009 Logo"><span>Russian Cyberhockey<br>Championships</span></a>
+    <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><i></i><i></i><i></i></button>
+    <nav class="nav" id="main-nav" aria-label="Main menu"><div class="item"><span class="lbl">Championships <span class="caret">▼</span></span><div class="dd"><a href="../../championships/2003/">RC 2003</a><a href="../../championships/2004/">RC 2004</a><a href="../../championships/2005/">RC 2005</a><a href="../../championships/2006/">RC 2006</a><a href="../../championships/2007/">RC 2007</a><a href="../../championships/2008/">RC 2008</a><a href="../../championships/2009/">RC 2009</a></div></div><div class="item"><span class="lbl">Stats <span class="caret">▼</span></span><div class="dd"><a href="../../stats/summary/">All-Time Summary</a><a href="../../stats/leaders/">Player Leaders</a><a href="../../stats/performances/">Best Performances</a><a href="../../stats/champions/">Champions</a><a href="../../stats/cities/">Cities</a><a href="../../stats/championships/">Championships</a></div></div><div class="item"><a href="../../players/">Players</a></div><div class="item"><a href="../../texts/">Texts</a></div></nav>
+    <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="#B0262E" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
+      <div class="suggest" id="player-suggest" hidden></div>
+    </div>
+    <div class="lang" aria-label="Язык / Language"><a href="../../../players/063/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
+  </div></header>
+<main class="page">
+
+<div class="up">
+<section class="up-head">
+  <div class="up-photo"><img src="../../../assets/portraits/063.webp" alt="Andrey Puzanov (LEIF)"><a class="photo-del" href="../../feedback/?topic=removal&amp;player=LEIF">Request removal</a></div>
+  <div class="up-side">
+    <div class="up-id">
+      <div class="up-id-line">
+        <h1><a href="../../players/063/">LEIF</a><span class="up-sep" aria-hidden="true">|</span></h1>
+        <div class="up-name">Andrey Puzanov</div>
+      </div>
+      <div class="up-meta">Saint Petersburg · 2003, 2004</div>
+    </div>
+    <div class="up-split">
+    <div class="up-achievements">
+      <h2>Key Achievements</h2>
+            <ul class="up-ach-list">
+        <li><b><a href="../../championships/2003/">2003</a></b> — Russian Championship Participant (Saint Petersburg)</li>
+        <li><b><a href="../../championships/2004/">2004</a></b> — Russian Championship Participant (Saint Petersburg)</li>
+      </ul>
+    </div>
+    <div class="up-about">
+      <h2>About the Player</h2>
+      <p>LEIF competed in 2 Russian Championships (2003, 2004). Best finish: 25th place in 2004. Did not advance to the playoffs.</p>
+      <p class="src">AI-generated summary based on 2003–2009 Russian Championships statistics.</p>
+    </div>
+    </div>
+  </div>
+</section>
+<div class="up-block rrc">
+<section class="card" id="c63"><header><div class="ovr"><b>57</b><span>OVR</span></div><div class="who"><h2><a href="../../players/063/">LEIF</a></h2><div class="meta">Saint Petersburg · ID 63 · #70 of 90</div></div></header><div class="cols"><div class="sec"><span class="lb sec-h">Results</span><div class="row"><div class="lv"><span class="lb">G</span><span class="v">8</span></div><div class="mid"><div class="t">Experience<span class="sub">2 RC · 2003, 2004</span></div><div class="bl"><div class="track"><div class="bar" style="width:49.7%"></div></div><span class="pv">50</span></div></div><div class="rk"><span class="rkl">Rank</span><b>72</b><small>of 152</small></div></div><div class="row"><div class="lv"><span class="lb">W%</span><span class="v">38%</span></div><div class="mid"><div class="t">Wins<span class="sub">3–0–5 · draw = ½</span></div><div class="bl"><div class="track"><div class="bar" style="width:31.5%"></div></div><span class="pv">31</span></div></div><div class="rk"><span class="rkl">Rank</span><b>58</b><small>of 90</small></div></div><div class="row"><div class="lv"><span class="lb">Place</span><span class="v">36%</span></div><div class="mid"><div class="t">RC Finish<span class="sub">avg finish percentile · best 25</span></div><div class="bl"><div class="track"><div class="bar" style="width:39.1%"></div></div><span class="pv">39</span></div></div><div class="rk"><span class="rkl">Rank</span><b>93</b><small>of 152</small></div></div><div class="row"><div class="lv"><span class="lb">PO W%</span><span class="v">—</span></div><div class="mid"><div class="t">Playoffs<span class="sub">no playoff games</span></div><div class="bl"><div class="track"><div class="bar" style="width:1.5%"></div></div><span class="pv">0</span></div></div><div class="rk"><span class="rkl">Rank</span><span class="rk-na">no PO</span></div></div><div class="row"><div class="lv"><span class="lb">Medals</span><span class="v">0-0-0</span></div><div class="mid"><div class="t">Medals<span class="sub">gold-silver-bronze · 5/3/2 pts</span></div><div class="bl"><div class="track"><div class="bar" style="width:1.5%"></div></div><span class="pv">0</span></div></div><div class="rk"><span class="rkl">Rank</span><span class="rk-na">no medals</span></div></div></div><div class="sec"><span class="lb sec-h">Gameplay</span><div class="row"><div class="lv"><span class="lb">Ø GF*</span><span class="v">3.60</span></div><div class="mid"><div class="t">Offense<span class="sub">goals scored/game</span></div><div class="bl"><div class="track"><div class="bar" style="width:25.8%"></div></div><span class="pv">26</span></div></div><div class="rk"><span class="rkl">Rank</span><b>67</b><small>of 90</small></div></div><div class="row"><div class="lv"><span class="lb">Ø GA*</span><span class="v">6.16</span></div><div class="mid"><div class="t">Defense<span class="sub">goals allowed/game · lower = better</span></div><div class="bl"><div class="track"><div class="bar" style="width:21.3%"></div></div><span class="pv">21</span></div></div><div class="rk"><span class="rkl">Rank</span><b>71</b><small>of 90</small></div></div><div class="row"><div class="lv"><span class="lb">Ø Diff*</span><span class="v">−2.57</span></div><div class="mid"><div class="t">Dominance<span class="sub">goal diff/game</span></div><div class="bl"><div class="track"><div class="bar" style="width:18.0%"></div></div><span class="pv">18</span></div></div><div class="rk"><span class="rkl">Rank</span><b>74</b><small>of 90</small></div></div><div class="row"><div class="lv"><span class="lb">vs Top16</span><span class="v">0%</span></div><div class="mid"><div class="t">vs Top-16<span class="sub">0–0–1 vs top-16</span></div><div class="bl"><div class="track"><div class="bar" style="width:43.6%"></div></div><span class="pv">44</span></div></div><div class="rk"><span class="rkl">Rank</span><span class="rk-na">too few games</span></div></div><div class="row"><div class="lv"><span class="lb">Close W%</span><span class="v">67%</span></div><div class="mid"><div class="t">Clutch<span class="sub">1-goal or OT games: 3</span></div><div class="bl"><div class="track"><div class="bar" style="width:72.9%"></div></div><span class="pv">73</span></div></div><div class="rk"><span class="rkl">Rank</span><span class="rk-na">too few games</span></div></div></div></div><footer>* 5-minute Normalized · bar = percentile among qualified players (0–100)</footer></section><div class="how"><details><summary>How it's calculated</summary><div class="inner"><h3>Metrics</h3><table class="dt"><tr><th>Metric</th><th>Formula</th><th>Smoothed</th><th>Pct.</th><th>Rank</th></tr><tr><td>Experience</td><td>games played G (tiebreak: more RC appearances)</td><td>—</td><td>50</td><td>72/152</td></tr><tr><td>Wins</td><td>(W + ½·T) / G; + 10 prior games at 50%</td><td>44%</td><td>31</td><td>58/90</td></tr><tr><td>Offense</td><td>Ø GF*; + 10 prior games at DB avg 4.95</td><td>4.35</td><td>26</td><td>67/90</td></tr><tr><td>Defense</td><td>Ø GA* (lower is better); + 10 prior games at 4.95</td><td>5.49</td><td>21</td><td>71/90</td></tr><tr><td>Dominance</td><td>Ø Diff*; + 10 prior games at 0</td><td>−1.14</td><td>18</td><td>74/90</td></tr><tr><td>RC Finish</td><td>avg across RCs of (N − place)/(N − 1), N = field size</td><td>—</td><td>39</td><td>93/152</td></tr><tr><td>Playoffs</td><td>no playoff games — 0 in OVR</td><td>—</td><td>—</td><td>no PO</td></tr><tr><td>vs Top-16</td><td>points share vs top-16 (1 game, 0–0–1); + 6 games at avg 27%</td><td>23%</td><td>44</td><td>too few games</td></tr><tr><td>Clutch</td><td>points share in 1-goal games (incl. draws) or OT (3 games); + 6 games с 50%</td><td>56%</td><td>73</td><td>too few games</td></tr><tr><td>Medals</td><td>5 / 3 / 2 pts for 1st / 2nd / 3rd place</td><td>—</td><td>0</td><td>no medals</td></tr></table><p class="note">* 5-minute normalization, matching the stats tables. 'Smoothed' is the Bayesian-shrunk value used for the bar and rank. Percentile is the share of qualified players at or below this value (0–100). 'Rank' is the position among qualified players (1 = best).</p><h3>Top-16 for 'vs Top-16'</h3><p class="note">Top 16 by smoothed Ø Diff* among players with 7+ games: MIF, Zamutchik, Egorys, Fata1ity, 4e6ypь, 2ManyFaces, Alon, Sokol, Sport, Partyzan, Raul, Snoopy, DEMOn, Paka, eXranger, Spartak.</p><h3>OVR Breakdown: 57</h3><table class="dt"><tr><th>Component</th><th>Percentile</th><th>Weight</th><th>Contrib.</th></tr><tr><td>Wins</td><td>31.5</td><td>20%</td><td>6.3</td></tr><tr><td>Dominance</td><td>18.0</td><td>20%</td><td>3.6</td></tr><tr><td>RC Finish</td><td>39.1</td><td>20%</td><td>7.8</td></tr><tr><td>vs Top-16</td><td>43.6</td><td>15%</td><td>6.5</td></tr><tr><td>Playoffs</td><td>0.0</td><td>10%</td><td>0.0</td></tr><tr><td>Experience</td><td>49.7</td><td>10%</td><td>5.0</td></tr><tr><td>Medals</td><td>0.0</td><td>5%</td><td>0.0</td></tr><tr><td><b>Total</b></td><td></td><td>100%</td><td><b>29.2</b></td></tr></table><p class="note">OVR = 40 + 0.59 × 29.2 = 57.2 → 57; rank 70 of 90. Offense, Defense, and Clutch are shown on the card but excluded from OVR.</p><details class="meth-all"><summary>Methodology for all players</summary><div class="meth-body"><h4>Rating Cards Methodology (10 metrics)</h4><p>Data source: 2003–2009 Russian Championships database (t_Results, t_Players, t_Places, t_RC_stats). Bars show each metric as a 0–100 percentile among qualified players. Match-based metrics (Wins, Offense, Defense, Dominance) and OVR ranking require at least 7 games played (90 qualified players); players below the threshold appear as unranked. Small samples are smoothed toward the field average using Bayesian shrinkage. OVR combines 7 weighted percentiles: Wins (20%), Dominance (20%), RC Finish (20%), vs Top-16 (15%), Playoffs (10%), Experience (10%), and Medals (5%) on a 40–99 scale. Offense, Defense, and Clutch are shown for context but excluded from OVR.</p></div></details></div></details></div>
+</div>
+<div class="up-block">
+<div class="rcp" id="rcp-root">
+ <div class="rcp-card">
+  <div class="rcp-wrap scroll-x"><table aria-label="LEIF (Saint Petersburg): статистика карьеры на чемпионатах России 2003–2009"><thead><tr><th scope="col" rowspan="2" colspan="2" class="rcp-badge"><svg class="rcp-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="6" fill="#c0101a"/><g fill="#fff"><rect x="9" y="27" width="6" height="12" rx="1"/><rect x="18" y="22" width="6" height="17" rx="1"/><rect x="27" y="25" width="6" height="14" rx="1"/><rect x="36" y="15" width="6" height="24" rx="1"/></g><p class="rcp-note">G — games, W — wins, T — draws, L — losses, GF/GA — goals for/against, Diff — goal differential, Ø — per-game average. Gray rows indicate championships the player did not enter.</p>
+  <details id="rcp-5mn">
+   <summary>What is 5mN *</summary>
+   <p class="rcp-note">5mN ('5-minute Normalized') adjusts all matches to a standard 5-minute period length and divides by the tournament's GF Index so different scoring eras can be compared fairly.</p>
+   <p class="rcp-note">Career 5mN totals sum unrounded match values across all games played; career averages divide that total by games played.</p>
+   
+  </details>
+  <details>
+   <summary>Source & Final Standings</summary>
+   <p class="rcp-note">Source: official 2003–2009 Russian Championships match database; every game is counted once from the player's perspective.</p>
+   <p>25th place в 2004 году — официальное итоговое положение LEIF. LEIF eliminated после стадии «Group Stage 1» (Group D), in playoffs не вышел. Источник: Буклет «История Чемпионатов России по КиберХоккею. Итоговые места».</p>
+   <p>27th place в 2003 году — официальное итоговое положение LEIF. LEIF eliminated после стадии «Group Stage 1» (Group H), in playoffs не вышел. Источник: Буклет «История Чемпионатов России по КиберХоккею. Итоговые места»; брошюра RC 2004.</p>
+ </details>
+ </div>
+ <div class="rcpx" id="rcpx-root">
+ <h2 class="rcpx-top">Detailed Statistics — LEIF</h2>
+ <nav class="rcpx-nav" aria-label="Разделы"><ol><li><a href="#rcpx-opp">Opponents</a></li><li><a href="#rcpx-riv">Rivalries</a></li><li><a href="#rcpx-gp">Groups vs. Playoffs</a></li><li><a href="#rcpx-close">Close Games</a></li><li><a href="#rcpx-swing">Series Comebacks</a></li><li><a href="#rcpx-best">Best Tournament Run</a></li><li><a href="#rcpx-rel">vs. Field Avg</a></li><li><a href="#rcpx-div">Quality of Wins</a></li><li><a href="#rcpx-rec">Records</a></li><li><a href="#rcpx-strk">Streaks</a></li><li><a href="#rcpx-geo">Geography</a></li><li><a href="#rcpx-path">Tournament Path</a></li></ol></nav>
+ <details><summary>Source & Notes</summary><p class="rcp-note">Source: official 2003–2009 Russian Championships match database; every game is counted once from the player's perspective.</p><p class="rcp-note">W — win (including OT), T — draw, L — loss. Win % = wins / (W + T + L).</p><p class="rcp-note">Note: small tournament sample; comparisons are descriptive.</p></details>
+ <section class="rcpx-sec" id="rcpx-opp" aria-labelledby="rcpx-opp-h"><h2 id="rcpx-opp-h"><span class="rcpx-no">1</span>Favorable & Tough Opponents</h2>
+<div class="rcpx-sum"><div class="rcpx-box"><b>8</b><span>different opponents</span></div><div class="rcpx-box"><b>0</b><span>with 2+ games</span></div><div class="rcpx-box"><b>3</b><span>beaten at least once</span></div><div class="rcpx-box"><b>5</b><span>lost to at least once</span></div></div><div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:760px" aria-label="Results LEIF против каждого соперника"><thead><tr><th scope="col" class="rcpx-l">opponent</th><th scope="col" class="rcpx-l">city</th><th scope="col">years</th><th scope="col">Games</th><th scope="col">W–T–L</th><th scope="col">goals</th><th scope="col">diff</th><th scope="col">win %</th><th scope="col">PO series<br>W–L</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l"><a href="../../players/058/">Kip</a></th><td class="rcpx-l">Tolyatti</td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-k">1</td><td>1–0–0</td><td>4:3</td><td>+1</td><td title="1/1">100%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/059/">Klon</a></th><td class="rcpx-l">Ufa</td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-k">1</td><td>1–0–0</td><td>5:4</td><td>+1</td><td title="1/1">100%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/150/">Крайнюков</a></th><td class="rcpx-l">Saint Petersburg</td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-k">1</td><td>1–0–0</td><td>4:2</td><td>+2</td><td title="1/1">100%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/009/">Alon</a></th><td class="rcpx-l">Ufa</td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-k">1</td><td>0–0–1</td><td>2:13</td><td>−11</td><td title="0/1">0%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/030/">Dutch</a></th><td class="rcpx-l">Moscow</td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-k">1</td><td>0–0–1</td><td>5:9</td><td>−4</td><td title="0/1">0%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/054/">John</a></th><td class="rcpx-l">Saint Petersburg</td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-k">1</td><td>0–0–1</td><td>5:6</td><td>−1</td><td title="0/1">0%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/055/">Karlik</a></th><td class="rcpx-l">Novosibirsk</td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-k">1</td><td>0–0–1</td><td>3:11</td><td>−8</td><td title="0/1">0%</td><td>·</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/131/">Utah</a></th><td class="rcpx-l">Moscow</td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-k">1</td><td>0–0–1</td><td>2:4</td><td>−2</td><td title="0/1">0%</td><td>·</td></tr></tbody><tfoot><tr><th class="rcpx-l">total</th><td></td><td></td><td>8</td><td>3–0–5</td><td>30:52</td><td>−22</td><td>38%</td><td>0–0</td></tr></tfoot></table></div><p class="rcp-note">Sorted by games played. Single-game matchups reflect one match rather than a long-term trend.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-riv" aria-labelledby="rcpx-riv-h"><h2 id="rcpx-riv-h"><span class="rcpx-no">2</span>Key Rivalries</h2>
+<p class="rcpx-note">Ни с одним соперником не было больше одного матча.</p><h3>Playoff Series: Head-to-Head</h3><p class="rcpx-note">Серий плей-офф у LEIF не было.</p><p class="rcpx-note">3rd Place Match LEIF не играл.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-gp" aria-labelledby="rcpx-gp-h"><h2 id="rcpx-gp-h"><span class="rcpx-no">3</span>Groups vs. Playoffs</h2>
+<div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:900px" aria-label="Групповые этапы и плей-офф LEIF"><thead><tr><th scope="col" class="rcpx-l">year · stage</th><th scope="col">N</th><th scope="col">W–T–L</th><th scope="col">win %</th><th scope="col" class="rcpx-sep">goals</th><th scope="col">Ø GF<br>5m</th><th scope="col">Ø GA<br>5m</th><th scope="col">Ø Diff<br>5m</th><th scope="col" class="rcpx-sep rcpx-n">Ø GF<br>5mN</th><th scope="col" class="rcpx-n">Ø GA<br>5mN</th><th scope="col" class="rcpx-n">Ø Diff<br>5mN</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l">2003 · groups</th><td class="rcpx-k">4</td><td>1–0–3</td><td title="1/4">25%</td><td class="rcpx-sep">16:21</td><td>4.00</td><td>5.25</td><td>−1.25</td><td class="rcpx-sep rcpx-n">4.00</td><td class="rcpx-n">5.25</td><td class="rcpx-n">−1.25</td></tr><tr><th scope="row" class="rcpx-l">2003 · playoffs</th><td class="rcpx-k">0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><th scope="row" class="rcpx-l">2004 · groups</th><td class="rcpx-k">4</td><td>2–0–2</td><td title="2/4">50%</td><td class="rcpx-sep">14:31</td><td>3.50</td><td>7.75</td><td>−4.25</td><td class="rcpx-sep rcpx-n">3.20</td><td class="rcpx-n">7.08</td><td class="rcpx-n">−3.88</td></tr><tr><th scope="row" class="rcpx-l">2004 · playoffs</th><td class="rcpx-k">0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><th scope="row" class="rcpx-l">total · groups</th><td class="rcpx-k">8</td><td>3–0–5</td><td title="3/8">38%</td><td class="rcpx-sep">30:52</td><td>3.75</td><td>6.50</td><td>−2.75</td><td class="rcpx-sep rcpx-n">3.60</td><td class="rcpx-n">6.16</td><td class="rcpx-n">−2.57</td></tr><tr><th scope="row" class="rcpx-l">total · playoffs</th><td class="rcpx-k">0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div><p class="rcp-note">5m shows actual 5-minute period averages; 5mN shows era-normalized values.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-close" aria-labelledby="rcpx-close-h"><h2 id="rcpx-close-h"><span class="rcpx-no">4</span>Close Games</h2>
+<div class="rcpx-sum"><div class="rcpx-box"><b>2–1</b><span>1-goal games (N = 3), W–L</span></div><div class="rcpx-box"><b>2–0</b><span>in regulation (N = 2)</span></div><div class="rcpx-box"><b>0–1</b><span>in overtime (N = 1)</span></div><div class="rcpx-box"><b>0–1</b><span>all overtime games (N = 1)</span></div></div><div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:600px" aria-label="Матчи LEIF с разницей в одну шайбу"><thead><tr><th scope="col" class="rcpx-l">year</th><th scope="col" class="rcpx-l">stage</th><th scope="col" class="rcpx-l">opponent</th><th scope="col">score</th><th scope="col">result</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l"><a href="../../championships/2003/">2003</a></th><td class="rcpx-l">Group Stage 1</td><td class="rcpx-l"><a href="../../players/054/">John</a></td><td>5 : 6 OT</td><td class="rcpx-rl">OT loss</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../championships/2004/">2004</a></th><td class="rcpx-l">Group Stage 1</td><td class="rcpx-l"><a href="../../players/059/">Klon</a></td><td>5 : 4</td><td class="rcpx-rw">win</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../championships/2004/">2004</a></th><td class="rcpx-l">Group Stage 1</td><td class="rcpx-l"><a href="../../players/058/">Kip</a></td><td>4 : 3</td><td class="rcpx-rw">win</td></tr></tbody></table></div><p class="rcp-note">Close games are defined as matches decided by 1 goal or in overtime.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-swing" aria-labelledby="rcpx-swing-h"><h2 id="rcpx-swing-h"><span class="rcpx-no">5</span>Series Comebacks</h2>
+<p class="rcpx-note">LEIF не играл серий плей-офф, поэтому показатели переломов series не определены (прочерк, а не ноль).</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-best" aria-labelledby="rcpx-best-h"><h2 id="rcpx-best-h"><span class="rcpx-no">6</span>Best Tournament Run</h2>
+<div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:660px" aria-label="Сравнение двух чемпионатов LEIF"><thead><tr><th scope="col" class="rcpx-l">metric</th><th scope="col"><a href="../../championships/2003/">2003</a></th><th scope="col"><a href="../../championships/2004/">2004</a></th></tr></thead><tbody><tr><th scope="row" class="rcpx-l">final place</th><td class="">27</td><td class="rcpx-best">25</td></tr><tr><th scope="row" class="rcpx-l">games, W–T–L</th><td>4: 1–0–3</td><td>4: 2–0–2</td></tr><tr><th scope="row" class="rcpx-l">win %</th><td class="">25% (1/4)</td><td class="rcpx-best">50% (2/4)</td></tr><tr><th scope="row" class="rcpx-l">goal diff/game, 5m (фактический score)</th><td class="rcpx-best">−1.25</td><td class="">−4.25</td></tr><tr><th scope="row" class="rcpx-l">goal diff/game, 5mN</th><td class="rcpx-best">−1.25</td><td class="">−3.88</td></tr></tbody></table></div><p class="rcpx-note">Выделено лучшее value в каждой строке. Лучшая кампания выбрана прежде total по итоговому месту: 2004 year (25th place). По отдельным строкам лучше другой year: goal diff/game в 5m — 2003; goal diff/game в 5mN — 2003. Единицы не смешиваются — каждая строка сравнивает одну и ту же величину.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-rel" aria-labelledby="rcpx-rel-h"><h2 id="rcpx-rel-h"><span class="rcpx-no">7</span>Relative to Tournament Average</h2>
+<div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:1000px" aria-label="LEIF против среднего игрока своего чемпионата"><thead><tr><th scope="col" class="rcpx-l">RC</th><th scope="col">матчей<br>RC</th><th scope="col">шайб<br>total</th><th scope="col">шайб<br>per game (both)</th><th scope="col">avg player:<br>goals/game</th><th scope="col" class="rcpx-sep"><a href="../../players/063/">LEIF</a><br>GF/game</th><th scope="col">GF vs<br>avg</th><th scope="col" class="rcpx-sep"><a href="../../players/063/">LEIF</a><br>GA/game</th><th scope="col">GA vs<br>avg</th><th scope="col" class="rcpx-sep">avg player<br>excl. games of LEIF</th><th scope="col">GF / GA vs нему</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l"><a href="../../championships/2003/">2003</a></th><td>121</td><td>1206</td><td>9.97</td><td class="rcpx-k">4.98</td><td class="rcpx-sep">4.00</td><td>−19.7%</td><td class="rcpx-sep">5.25</td><td>+5.3%</td><td class="rcpx-sep rcpx-mut">5.00</td><td class="rcpx-mut">−19.9% / +5.1%</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../championships/2004/">2004</a></th><td>140</td><td>1528</td><td>10.91</td><td class="rcpx-k">5.46</td><td class="rcpx-sep">3.50</td><td>−35.9%</td><td class="rcpx-sep">7.75</td><td>+42.0%</td><td class="rcpx-sep rcpx-mut">5.45</td><td class="rcpx-mut">−35.8% / +42.1%</td></tr></tbody></table></div><p class="rcpx-note">Средний игрок per game = (все goals чемпионата / число матчей) / 2: в каждом матче goals забивают двое, поэтому LEIF сравнивается с одним игроком, а не с суммой обоих. Источник — сводная таблица чемпионатов базы (для этих лет совпадает с суммой по матчам); все games 2003, 2004 годов шли по 5 минут, поэтому поправка на длину периода не нужна. Шайбы LEIF — те же, что в карточке. В основное сравнение games самого LEIF включены; справа — вариант без них. Плюс по GF — забивал больше среднего; минус по GA — пропускал меньше среднего, что для игрока благоприятно.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-div" aria-labelledby="rcpx-div-h"><h2 id="rcpx-div-h"><span class="rcpx-no">8</span>Quality of Wins</h2>
+<div class="rcpx-sum"><div class="rcpx-box"><b>3 of 8</b><span>different opponents defeated</span></div><div class="rcpx-box"><b>0 / 0</b><span>champions / medalists at time of first win LEIF над ними</span></div><div class="rcpx-box"><b>0 / 0</b><span>champions / medalists (2003–2009)</span></div></div><div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:860px" aria-label="Обыгранные LEIF соперники и их статус"><thead><tr><th scope="col" class="rcpx-l">opponent</th><th scope="col" class="rcpx-l">city</th><th scope="col">wins<br><a href="../../players/063/">LEIF</a></th><th scope="col">years</th><th scope="col" class="rcpx-l">prior status<br>(previous years)</th><th scope="col" class="rcpx-l">medal finishes<br>in 2003–2009</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l"><a href="../../players/058/">Kip</a></th><td class="rcpx-l">Tolyatti</td><td>1</td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">—</td><td class="rcpx-l">—</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/059/">Klon</a></th><td class="rcpx-l">Ufa</td><td>1</td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">—</td><td class="rcpx-l">—</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../players/150/">Крайнюков</a></th><td class="rcpx-l">Saint Petersburg</td><td>1</td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-l">—</td><td class="rcpx-l">—</td></tr></tbody></table></div><p class="rcp-note">Prior status reflects medal finishes achieved before the player's first victory over that opponent.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-rec" aria-labelledby="rcpx-rec-h"><h2 id="rcpx-rec-h"><span class="rcpx-no">9</span>Records</h2>
+<div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:760px" aria-label="Records LEIF"><thead><tr><th scope="col" class="rcpx-l">record</th><th scope="col">score</th><th scope="col" class="rcpx-l">opponent</th><th scope="col">year</th><th scope="col" class="rcpx-l">stage</th><th scope="col">value</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l">biggest win</th><td>4 : 2</td><td class="rcpx-l"><a href="../../players/150/">Крайнюков</a></td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-l">Group Stage 1</td><td>+2</td></tr><tr><th scope="row" class="rcpx-l">highest-scoring game (GF+GA)</th><td>2 : 13</td><td class="rcpx-l"><a href="../../players/009/">Alon</a></td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">Group Stage 1</td><td>15</td></tr><tr><th scope="row" class="rcpx-l">most goals scored</th><td>5 : 6 OT</td><td class="rcpx-l"><a href="../../players/054/">John</a></td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-l">Group Stage 1</td><td>5</td></tr><tr><th scope="row" class="rcpx-l"></th><td>5 : 9</td><td class="rcpx-l"><a href="../../players/030/">Dutch</a></td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-l">Group Stage 1</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>5 : 4</td><td class="rcpx-l"><a href="../../players/059/">Klon</a></td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">Group Stage 1</td><td></td></tr><tr><th scope="row" class="rcpx-l">win with most goals allowed</th><td>5 : 4</td><td class="rcpx-l"><a href="../../players/059/">Klon</a></td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">Group Stage 1</td><td>GA 4</td></tr><tr><th scope="row" class="rcpx-l">shutouts</th><td>—</td><td class="rcpx-l">не было</td><td></td><td></td><td>0</td></tr><tr><th scope="row" class="rcpx-l">biggest loss</th><td>2 : 13</td><td class="rcpx-l"><a href="../../players/009/">Alon</a></td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">Group Stage 1</td><td>−11</td></tr><tr><th scope="row" class="rcpx-l">fewest goals scored</th><td>2 : 4</td><td class="rcpx-l"><a href="../../players/131/">Utah</a></td><td><a href="../../championships/2003/">2003</a></td><td class="rcpx-l">Group Stage 1</td><td>2</td></tr><tr><th scope="row" class="rcpx-l"></th><td>2 : 13</td><td class="rcpx-l"><a href="../../players/009/">Alon</a></td><td><a href="../../championships/2004/">2004</a></td><td class="rcpx-l">Group Stage 1</td><td></td></tr></tbody></table></div><p class="rcp-note">If a record was tied, all matching games are listed. A shutout is a game with zero goals allowed.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-strk" aria-labelledby="rcpx-strk-h"><h2 id="rcpx-strk-h"><span class="rcpx-no">10</span>Win & Unbeaten Streaks</h2>
+<div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:1000px" aria-label="Самые длинные series LEIF внутри чемпионата"><thead><tr><th scope="col" class="rcpx-l">RC</th><th scope="col">wins<br>streak</th><th scope="col" class="rcpx-l">from → to</th><th scope="col">unbeaten<br>streak</th><th scope="col" class="rcpx-l">from → to</th><th scope="col" class="rcpx-sep">wins in a row<br>in playoffs</th><th scope="col" class="rcpx-l">from → to</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l"><a href="../../championships/2003/">2003</a></th><td class="rcpx-k">1</td><td class="rcpx-l">Крайнюков (Group Stage 1) → Крайнюков (Group Stage 1)</td><td>1</td><td class="rcpx-l">Крайнюков (Group Stage 1) → Крайнюков (Group Stage 1)</td><td class="rcpx-sep">—</td><td class="rcpx-l rcpx-mut">no playoff games</td></tr><tr><th scope="row" class="rcpx-l"><a href="../../championships/2004/">2004</a></th><td class="rcpx-k">2</td><td class="rcpx-l">Klon (Group Stage 1) → Kip (Group Stage 1)</td><td>2</td><td class="rcpx-l">Klon (Group Stage 1) → Kip (Group Stage 1)</td><td class="rcpx-sep">—</td><td class="rcpx-l rcpx-mut">no playoff games</td></tr></tbody></table></div><p class="rcpx-note">Streaks считаются внутри одного чемпионата в порядке матчей базы (Game ID). Для групповых этапов фактическая очерёдность игр не подтверждена, поэтому «streak» там означает порядок базы, а не доказанную хронологию. Для плей-офф порядок известен (стадии и номера матчей series): wins in playoffs у LEIF нет. Между чемпионатами series не склеиваются. Ничьих не было, поэтому series wins и series unbeaten совпадают.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-geo" aria-labelledby="rcpx-geo-h"><h2 id="rcpx-geo-h"><span class="rcpx-no">11</span>Opponent Geography</h2>
+<div class="rcpx-sum"><div class="rcpx-box"><b>5</b><span>cities faced</span></div><div class="rcpx-box"><b>3</b><span>cities beaten</span></div></div><div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:720px" aria-label="Results LEIF против игроков unique городов"><thead><tr><th scope="col" class="rcpx-l">opponent city</th><th scope="col">Games</th><th scope="col">W–T–L</th><th scope="col">win %</th><th scope="col">goals</th><th scope="col">diff</th><th scope="col">unique<br>opponents</th><th scope="col">beaten<br>beaten</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l">Moscow</th><td class="rcpx-k">2</td><td>0–0–2</td><td title="0/2">0%</td><td>7:13</td><td>−6</td><td>2</td><td>0</td></tr><tr><th scope="row" class="rcpx-l">Saint Petersburg</th><td class="rcpx-k">2</td><td>1–0–1</td><td title="1/2">50%</td><td>9:8</td><td>+1</td><td>2</td><td>1</td></tr><tr><th scope="row" class="rcpx-l">Ufa</th><td class="rcpx-k">2</td><td>1–0–1</td><td title="1/2">50%</td><td>7:17</td><td>−10</td><td>2</td><td>1</td></tr><tr><th scope="row" class="rcpx-l">Novosibirsk</th><td class="rcpx-k">1</td><td>0–0–1</td><td title="0/1">0%</td><td>3:11</td><td>−8</td><td>1</td><td>0</td></tr><tr><th scope="row" class="rcpx-l">Tolyatti</th><td class="rcpx-k">1</td><td>1–0–0</td><td title="1/1">100%</td><td>4:3</td><td>+1</td><td>1</td><td>1</td></tr></tbody><tfoot><tr><th class="rcpx-l">total</th><td>8</td><td>3–0–5</td><td>38%</td><td>30:52</td><td>−22</td><td>8</td><td>3</td></tr></tfoot></table></div><p class="rcp-note">City reflects the opponent's registered city in the database.</p>
+ </section>
+ <section class="rcpx-sec" id="rcpx-path" aria-labelledby="rcpx-path-h"><h2 id="rcpx-path-h"><span class="rcpx-no">12</span>Tournament Path</h2>
+<h3><a href="../../championships/2003/">2003</a></h3><div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:780px" aria-label="Tournament Path LEIF в 2003 году"><thead><tr><th scope="col" class="rcpx-l">stage</th><th scope="col">матч</th><th scope="col" class="rcpx-l">opponent</th><th scope="col">score</th><th scope="col">result</th><th scope="col">stage: result</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l">Group Stage 1 (Group H)</th><td>1</td><td class="rcpx-l">Крайнюков <span class="rcpx-mut">(Saint Petersburg)</span></td><td>4 : 2</td><td class="rcpx-rw">win</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>2</td><td class="rcpx-l">Utah <span class="rcpx-mut">(Moscow)</span></td><td>2 : 4</td><td class="rcpx-rl">loss</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>3</td><td class="rcpx-l">John <span class="rcpx-mut">(Saint Petersburg)</span></td><td>5 : 6 OT</td><td class="rcpx-rl">OT loss</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>4</td><td class="rcpx-l">Dutch <span class="rcpx-mut">(Moscow)</span></td><td>5 : 9</td><td class="rcpx-rl">loss</td><td></td></tr><tr><th scope="row" class="rcpx-l rcpx-st">stage total</th><td></td><td class="rcpx-l rcpx-st">4 games: 1–0–3, goals 16:21</td><td class="rcpx-st">1–0–3</td><td class="rcpx-st"></td><td class="rcpx-st rcpx-k">eliminated</td></tr></tbody><tfoot><tr><th class="rcpx-l">result 2003</th><td></td><td class="rcpx-l">4 games: 1–0–3, goals 16:21</td><td></td><td></td><td>27th place (eliminated в 1-м групповом этапе)</td></tr></tfoot></table></div><h3><a href="../../championships/2004/">2004</a></h3><div class="rcpx-wrap scroll-x"><table class="rcpx-t" style="min-width:780px" aria-label="Tournament Path LEIF в 2004 году"><thead><tr><th scope="col" class="rcpx-l">stage</th><th scope="col">матч</th><th scope="col" class="rcpx-l">opponent</th><th scope="col">score</th><th scope="col">result</th><th scope="col">stage: result</th></tr></thead><tbody><tr><th scope="row" class="rcpx-l">Group Stage 1 (Group D)</th><td>1</td><td class="rcpx-l">Klon <span class="rcpx-mut">(Ufa)</span></td><td>5 : 4</td><td class="rcpx-rw">win</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>2</td><td class="rcpx-l">Kip <span class="rcpx-mut">(Tolyatti)</span></td><td>4 : 3</td><td class="rcpx-rw">win</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>3</td><td class="rcpx-l">Karlik <span class="rcpx-mut">(Novosibirsk)</span></td><td>3 : 11</td><td class="rcpx-rl">loss</td><td></td></tr><tr><th scope="row" class="rcpx-l"></th><td>4</td><td class="rcpx-l">Alon <span class="rcpx-mut">(Ufa)</span></td><td>2 : 13</td><td class="rcpx-rl">loss</td><td></td></tr><tr><th scope="row" class="rcpx-l rcpx-st">stage total</th><td></td><td class="rcpx-l rcpx-st">4 games: 2–0–2, goals 14:31</td><td class="rcpx-st">2–0–2</td><td class="rcpx-st"></td><td class="rcpx-st rcpx-k">eliminated</td></tr></tbody><tfoot><tr><th class="rcpx-l">result 2004</th><td></td><td class="rcpx-l">4 games: 2–0–2, goals 14:31</td><td></td><td></td><td>25th place (eliminated в 1-м групповом этапе)</td></tr></tfoot></table></div><p class="rcp-note">Lists all Russian Championship matches played by this participant in tournament order.</p>
+ </section>
+ </div>
+</div>
+</div>
+</div>
+
+</main>
+<footer class="ftr"><div class="ftr-in"><a href="../../about/">About &amp; Contact</a><i>·</i><a href="../../privacy/">Privacy &amp; Removal</a><i>·</i><a href="../../feedback/">Feedback</a></div></footer>
+<script src="../../../assets/js/players_en.js"></script>
+<script src="../../../assets/js/facts_en.js"></script>
+<script src="../../../assets/js/site.js"></script>
+</body>
+</html>

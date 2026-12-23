@@ -2,6 +2,7 @@
   "use strict";
 
   var root = document.documentElement.getAttribute("data-root") || "";
+  var isEn = (document.documentElement.getAttribute("lang") || "").toLowerCase() === "en";
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -48,7 +49,7 @@
     }
     if (!hits.length) {
       box.hidden = false;
-      box.innerHTML = '<a href="' + esc(root + "players/") + '">Никого не нашли — весь список</a>';
+      box.innerHTML = '<a href="' + esc(root + "players/") + '">' + (isEn ? "No players found — full list" : "Никого не нашли — весь список") + '</a>';
       active = -1;
       return;
     }
@@ -164,7 +165,7 @@
         if (isNaN(bn)) return -1;
         return (an - bn) * dir;
       }
-      return String(av).localeCompare(String(bv), "ru", { sensitivity: "base" }) * dir;
+      return String(av).localeCompare(String(bv), isEn ? "en" : "ru", { sensitivity: "base" }) * dir;
     });
     var body = table.tBodies[0];
     rows.forEach(function (r) { body.appendChild(r); });
@@ -195,7 +196,7 @@
       if (wide && !wrap.querySelector(".scroll-hint")) {
         var h = document.createElement("div");
         h.className = "scroll-hint";
-        h.textContent = "листайте вбок";
+        h.textContent = isEn ? "scroll sideways" : "листайте вбок";
         wrap.insertBefore(h, wrap.firstChild);
       }
     });
@@ -241,7 +242,7 @@
       shown += hits;
     });
     var count = document.getElementById("dir-count");
-    if (count) count.textContent = q ? ("Показано " + shown + " из 152") : "152 участника";
+    if (count) count.textContent = isEn ? (q ? ("Showing " + shown + " of 152") : "152 players") : (q ? ("Показано " + shown + " из 152") : "152 участника");
   }
   if (dirQ) dirQ.addEventListener("input", applyDir);
 
@@ -252,26 +253,26 @@
     var pageField = document.getElementById("feedback-page");
     var message = document.getElementById("feedback-message");
     var status = document.getElementById("copy-status");
-    if (params.get("topic") === "removal" && topic) topic.value = "Попросить удалить фото или данные";
+    if (params.get("topic") === "removal" && topic) topic.value = isEn ? "Request removal of photo or data" : "Попросить удалить фото или данные";
     if (pageField) pageField.value = params.get("player") || params.get("page") || "";
 
     function letterText() {
-      return "Тема: " + topic.value + "\nСтраница или участник: " + pageField.value + "\n\n" + message.value;
+      return (isEn ? "Topic: " : "Тема: ") + topic.value + (isEn ? "\nPage or player: " : "\nСтраница или участник: ") + pageField.value + "\n\n" + message.value;
     }
     function showCopied(text) {
       if (status) status.textContent = text;
     }
     function copyText(text, done) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () { showCopied(done); }).catch(function () { showCopied("Не удалось скопировать"); });
+        navigator.clipboard.writeText(text).then(function () { showCopied(done); }).catch(function () { showCopied(isEn ? "Could not copy" : "Не удалось скопировать"); });
       } else {
-        showCopied("Не удалось скопировать");
+        showCopied(isEn ? "Could not copy" : "Не удалось скопировать");
       }
     }
     var copyMail = document.getElementById("copy-mail");
-    if (copyMail) copyMail.addEventListener("click", function () { copyText("mif.nhl2005@gmail.com", "Скопировано"); });
+    if (copyMail) copyMail.addEventListener("click", function () { copyText("mif.nhl2005@gmail.com", isEn ? "Copied" : "Скопировано"); });
     var copyLetter = document.getElementById("copy-letter");
-    if (copyLetter) copyLetter.addEventListener("click", function () { copyText(letterText(), "Скопировано"); });
+    if (copyLetter) copyLetter.addEventListener("click", function () { copyText(letterText(), isEn ? "Copied" : "Скопировано"); });
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       var href = "mailto:mif.nhl2005@gmail.com?subject=" + encodeURIComponent(topic.value) + "&body=" + encodeURIComponent(letterText());

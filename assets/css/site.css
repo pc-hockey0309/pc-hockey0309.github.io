@@ -1671,3 +1671,16 @@ table.article-stats-table tbody tr:nth-child(even) td{background:#F4F7FB}
   }
   .fin-strip i{display:none}
 }
+
+/* Language switcher RU | EN (approved mockup) */
+.lang{display:flex;align-items:center;flex:0 0 auto;height:30px;padding:2px;background:var(--dark,#14254A);clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}
+.lang a,.lang span{display:flex;align-items:center;justify-content:center;min-width:34px;height:26px;padding:0 9px;font-family:var(--cond,'Roboto Condensed'),sans-serif;font-style:italic;font-weight:800;font-size:14px;letter-spacing:.06em;text-decoration:none;line-height:1}
+.lang .on{background:#fff;color:#14254A;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);box-shadow:inset 0 -2px 0 #B0262E}
+.lang a{color:rgba(255,255,255,.55)}
+.lang a:hover{color:#fff}
+@media (max-width:1100px){.lang{order:1;margin-left:auto}.burger{order:2;margin-left:0 !important}}
+/* EN text summary banner */
+.ru-full-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding:16px 20px;background:#F4F7FB;border:1px solid #D9E2EC;border-left:4px solid #B0262E;border-radius:6px}
+.ru-full-banner p{margin:0;color:#27354A;font-size:14.5px;line-height:1.5;max-width:560px}
+.ru-full-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:#14254A;color:#fff !important;font-family:var(--cond,'Roboto Condensed'),sans-serif;font-style:italic;font-weight:700;font-size:15px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none !important;border-radius:4px;white-space:nowrap}
+.ru-full-btn:hover{background:#B0262E}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Обратная связь — ЧР 2003–2009</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Сообщить об ошибке или попросить удалить материал.">
+<meta name="description" content="Обратная связь с автором архива.">
 <link rel="icon" href="../assets/logos/favicon.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
@@ -18,33 +18,28 @@
       <input type="search" id="player-search" placeholder="Найти участника" aria-label="Найти участника" autocomplete="off">
       <div class="suggest" id="player-suggest" hidden></div>
     </div>
+    <div class="lang" aria-label="Язык / Language"><span class="on" aria-current="true">RU</span><a href="../en/feedback/" hreflang="en" lang="en">EN</a></div>
   </div></header>
 <main class="page">
 <p class="kicker">Обратная связь</p>
-      <h1 class="page-title">Обратная связь</h1>
+      <h1 class="page-title">Написать автору архива</h1>
       <div class="card prose">
-        <p>Напишите на <a href="mailto:mif.nhl2005@gmail.com">mif.nhl2005@gmail.com</a>. Если почтовый клиент не настроен, скопируйте адрес или готовый текст письма.</p>
-        <p class="feedback-mail"><a href="mailto:mif.nhl2005@gmail.com">mif.nhl2005@gmail.com</a> <button type="button" class="copy-btn secondary" id="copy-mail">Скопировать адрес</button></p>
-        <form class="feedback-form" id="feedback-form">
-          <label>Тема
-            <select id="feedback-topic">
-              <option>Сообщить об ошибке в статистике</option>
-              <option>Попросить удалить фото или данные</option>
-              <option>Поделиться фото / материалами</option>
-              <option>Другой вопрос</option>
-            </select>
-          </label>
-          <label>Страница или участник
-            <input id="feedback-page" type="text" autocomplete="off">
-          </label>
-          <label>Сообщение
-            <textarea id="feedback-message"></textarea>
-          </label>
-          <div class="feedback-actions">
-            <button type="submit">Открыть в почтовом клиенте</button>
-            <button type="button" class="secondary" id="copy-letter">Скопировать текст письма</button>
+        <p>Нашли ошибку в счёте или имени, хотите прислать старые фото и протоколы или попросить убрать данные — заполните форму ниже или напишите напрямую на <a href="mailto:mif.nhl2005@gmail.com">mif.nhl2005@gmail.com</a>.</p>
+        <form id="feedback-form" class="fb-form">
+          <label>Тема<select id="feedback-topic">
+            <option>Уточнить результат или статистику</option>
+            <option>Прислать фото, протоколы или текст</option>
+            <option>Попросить удалить фото или данные</option>
+            <option>Другой вопрос</option>
+          </select></label>
+          <label>Страница или участник<input id="feedback-page" type="text" placeholder="Например: ЧР 2006 или ник участника"></label>
+          <label>Сообщение<textarea id="feedback-message" rows="5" placeholder="Опишите поправку или просьбу"></textarea></label>
+          <div class="fb-actions">
+            <button type="submit" class="db-btn">Открыть письмо</button>
+            <button type="button" id="copy-letter" class="fb-sec">Скопировать текст</button>
+            <button type="button" id="copy-mail" class="fb-sec">Скопировать адрес</button>
+            <span id="copy-status" class="fb-status" aria-live="polite"></span>
           </div>
-          <p class="copy-status" id="copy-status" role="status"></p>
         </form>
       </div>
 </main>

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Performances — RC 2003–2009</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Best Performances">
+<link rel="icon" href="../../../assets/logos/favicon.png">
+<link rel="stylesheet" href="../../../assets/css/site.css">
+<style>
+
+html,body{margin:0;padding:0}
+.pt{--red:#B0262E;--ink:#222;--muted:#666;--line:#ddd;--head:#efefef;--zebra:#f7f7f7;--hover:#f3eeee;
+  --gold:#f3e3a8;--silver:#e4e4e4;--bronze:#e8cbb0;--top8:#f6e0e0;--other:#f4f4f4;
+  box-sizing:border-box;max-width:1100px;width:100%;height:100%;min-height:100%;margin:0 auto;
+  padding:0 0 2px;color:var(--ink);display:flex;flex-direction:column;
+  font-family:"Roboto Condensed","Barlow Condensed","Arial Narrow",sans-serif}
+.pt *,.pt *::before,.pt *::after{box-sizing:border-box}
+.pt-title{flex:0 0 auto;margin:0 0 8px;padding:0 2px;font-size:16px;font-weight:700;color:var(--ink)}
+.pt-title span{color:var(--red)}
+.pt-filters{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 0 8px;flex:0 0 auto}
+.pt-filters input[type="search"],.pt-filters select{font:inherit;font-size:14px;color:var(--ink);
+  border:1px solid var(--line);border-radius:6px;padding:6px 8px;background:#fff;min-width:0}
+.pt-filters input[type="search"]{flex:1 1 180px;max-width:280px}
+.pt-filters select{flex:0 1 170px}
+.pt-filters label.pt-check{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--ink);cursor:pointer;user-select:none}
+.pt-filters button{font:inherit;font-size:14px;font-weight:700;color:var(--red);background:#fff;
+  border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+.pt-filters button:hover{border-color:var(--red)}
+.pt-count{font-size:13px;color:var(--muted);margin:0 0 6px;padding:0 2px;flex:0 0 auto}
+.pt-scroll{flex:1 1 auto;min-height:600px;overflow:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08);-webkit-overflow-scrolling:touch}
+.pt-table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;line-height:1.25;
+  font-variant-numeric:tabular-nums;min-width:1040px}
+.pt-table th,.pt-table td{padding:5px 6px;border-bottom:1px solid #eee;text-align:left;white-space:nowrap;background:#fff}
+.pt-table thead th{position:sticky;top:0;z-index:3;background:var(--head);font-size:11px;font-weight:700;
+  color:#555;text-transform:none;border-bottom:1px solid var(--line);box-shadow:0 1px 0 var(--line);
+  cursor:pointer;user-select:none;white-space:normal;line-height:1.2;vertical-align:bottom}
+.pt-table thead th:hover{color:var(--red)}
+.pt-table th.pt-nick,.pt-table td.pt-nick{position:sticky;left:0;z-index:2;min-width:108px;max-width:138px;
+  font-weight:700;color:var(--red);background:#fff;box-shadow:3px 0 5px rgba(0,0,0,.10);white-space:nowrap}
+.pt-table thead th.pt-nick{z-index:5;color:var(--ink);box-shadow:3px 0 5px rgba(0,0,0,.10),0 1px 0 var(--line)}
+.pt-table tbody tr:nth-child(even) td{background:var(--zebra)}
+.pt-table tbody tr:nth-child(even) td.pt-nick{background:var(--zebra)}
+.pt-table tbody tr:hover td,.pt-table tbody tr:hover td.pt-nick{background:var(--hover)}
+.pt-table td.num,.pt-table th.num{text-align:right}
+.pt-table td.cen,.pt-table th.cen{text-align:center}
+.pt-sort{display:inline-block;min-width:0.9em;margin-left:2px;color:var(--red);font-size:11px}
+.pt-outrank{color:var(--muted);font-style:normal}
+.plc{display:inline-block;min-width:1.4em;text-align:center;border-radius:4px;padding:1px 5px;font-weight:700}
+.plc-1{background:var(--gold)}
+.plc-2{background:var(--silver)}
+.plc-3{background:var(--bronze)}
+.plc-8{background:var(--top8)}
+.plc-x{background:var(--other);font-weight:400}
+.delta-pos{color:#1a7a3a;font-weight:700}
+.delta-neg{color:var(--red);font-weight:700}
+.pt-legend{margin:10px 2px 0;font-family:Bitter,Georgia,serif;font-size:11pt;line-height:1.5;color:var(--ink);flex:0 0 auto}
+.pt-legend h3{margin:0 0 4px;font-size:11pt;font-weight:700}
+.pt-legend p{margin:0 0 6px}
+.pt-sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px;border:1px solid rgba(0,0,0,.08)}
+.pt-src{margin:10px 2px 0;font-family:Bitter,Georgia,serif;font-size:8.5pt;color:#9a9a9a;line-height:1.4;flex:0 0 auto}
+.pt{overflow:auto}
+.pt-method{margin:10px 2px 0;font-family:Bitter,Georgia,serif;font-size:11pt;line-height:1.5;color:var(--ink);flex:0 0 auto}
+.pt-method>summary{cursor:pointer;font-weight:700;font-size:11pt;color:var(--red);padding:4px 0;list-style:none}
+.pt-method>summary::-webkit-details-marker{display:none}
+.pt-method>summary::before{content:"▸ ";font-weight:700}
+.pt-method[open]>summary::before{content:"▾ "}
+.pt-method-body{padding:2px 0 4px}
+.pt-method h4{margin:12px 0 4px;font-size:11pt;font-weight:700;color:var(--ink)}
+.pt-method p,.pt-method li{margin:0 0 8px}
+.pt-method ul{margin:0 0 8px;padding:0 0 0 1.15em}
+.pt-method li{margin:0 0 4px}
+.pt-method-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 10px}
+.pt-method-table{width:100%;border-collapse:collapse;font-size:10.5pt;line-height:1.35;
+  font-variant-numeric:tabular-nums;min-width:0}
+.pt-method-table th,.pt-method-table td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:right;color:var(--ink)}
+.pt-method-table td{white-space:nowrap}
+.pt-method-table thead th{background:var(--head);font-weight:700;color:#555;text-align:right;white-space:normal;line-height:1.2}
+.pt-method-table th:first-child,.pt-method-table td:first-child{text-align:left}
+.pt.pt-method-open .pt-scroll{min-height:200px}
+@media (max-width:700px){
+  .pt-filters input[type="search"]{flex:1 1 100%;max-width:none}
+  .pt-table{font-size:12.5px}
+  .pt-legend{font-size:10pt}
+  .pt-method{font-size:10pt}
+  .pt-method>summary{font-size:10pt}
+  .pt-method h4{font-size:10pt}
+  .pt-method-table{font-size:9.5pt}
+  .pt-method-table th,.pt-method-table td{padding:3px 5px}
+}
+
+
+.v5 .up-photo img,.v5 .wb-photo{border:0;clip-path:none;border-radius:0;object-fit:contain;height:auto;background:transparent}
+.v5 .up-head,.v5 .rrc .card,.v5 .rrc details,.v5 .rcp .rcp-card,.v5 .ch-card,.card{
+  background:#fff;clip-path:none;box-shadow:none;border:1px solid #DDE2EA;border-top:4px solid #14254A
+}
+.v5 .ch-hero{background:#fff;border:1px solid #DDE2EA;border-top:4px solid #14254A;padding:16px 18px;margin:0 0 14px}
+.v5 .ch-hero > img{width:auto;height:92px;max-width:120px;object-fit:contain;background:#fff;border:0;border-radius:0}
+body.v5{background:#f4f7f9}
+.pt,.rcm,.rcc,.rct,.rcp,.up{background:#fff}
+.rcc,.rcm,.rct{background:#fff}
+.pt-scroll,.rcm-wrap,.rcp-wrap,.rcpx-wrap,.rct-wrap,.scroll-x{background:#fff}
+.pt-table th.pt-nick,.pt-table td.pt-nick,
+.rcp-nick,.rcm-city,
+table.chess th.nick,table.chess td.nick,
+table.final tr > :nth-child(2),
+.rcp table td.rcp-pl,.rcp table th.rcp-pl,
+.rcpx-t tbody th:first-child,.rcpx-t thead th:first-child,
+.rct table th[scope="row"]{
+  position:sticky;left:0;z-index:2;background:#fff
+}
+.rcp table th.rcp-y{
+  position:sticky;left:34px;z-index:2;background:#fff
+}
+.pt-table thead th,.rcp-t thead th,.rcm-t thead th,
+table.chess thead th,table.final thead th,.rcpx-t thead th{
+  background:#14254A;color:#e6ecf6
+}
+.pt-table thead th.pt-nick,.rcp-t thead th.rcp-nick,.rcm-t thead th.rcm-city,
+table.chess thead th.nick,table.final thead th.nick,.rcpx-t thead th:first-child{
+  z-index:4;background:#14254A;color:#fff
+}
+.pt-table tbody tr:nth-child(even) td.pt-nick{background:#f4f6f8}
+.pt-table tbody tr:hover td.pt-nick{background:#f7eeee}
+.rcm-t tbody tr:nth-child(even) .rcm-city,.rcm-t tbody tr:nth-child(even) .rcp-nick{background:#f4f6f8}
+.rcp tr.rcp-off>*,.rcp th.rcp-off{color:#8a93a3}
+.rcp th.rcp-y{white-space:nowrap;vertical-align:middle}
+.rcp .rcp-nu{display:inline;margin-left:.45em;font-size:11px;font-weight:600;color:#8a93a3;line-height:1}
+.rcp td.rcp-pl,.rcp th.rcp-pl{vertical-align:middle}
+img{object-fit:contain}
+.up-photo img{width:100%;height:auto;object-fit:contain}
+
+
+.stats-doc,.stats-doc .rcc,.stats-doc .rcm,.stats-doc .rct,.stats-doc .rcp,.stats-doc .pt,.stats-doc .rcc-card,.stats-doc .rcp-h3,.stats-doc .rcp-path h3,.stats-doc .rcp-vs h3{
+  font-family:Montserrat,sans-serif !important
+}
+.stats-doc h1,.stats-doc h2,.stats-doc h3,.stats-doc .stats-kicker,.stats-doc table,.stats-doc .rcp-box b{
+  font-family:"Roboto Condensed",sans-serif !important
+}
+.stats-doc .rcc,.stats-doc .rcm,.stats-doc .rct{background:#fff;padding:0}
+.stats-doc h2,.stats-doc .rcc-title,.stats-doc .rcp-part,.stats-doc .rct-title{
+  font-family:"Roboto Condensed",sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;
+  letter-spacing:.03em;color:#14254A;text-align:left;font-size:26px;line-height:1.15;margin:18px 0 8px
+}
+.stats-doc h3,.stats-doc .rcp-h3,.stats-doc .rcc-card h3,.stats-doc .rcc-section{
+  font-family:"Roboto Condensed",sans-serif;font-style:italic;font-weight:800;color:#14254A;text-align:left
+}
+.stats-doc .rcp-box,.stats-doc .rcc-card{
+  background:#fff;border:1px solid #DDE2EA;border-top:4px solid #14254A;border-radius:0;box-shadow:none
+}
+.stats-doc .rcp-box b{font-family:"Roboto Condensed",sans-serif;color:#B0262E}
+.stats-doc table thead th,
+.stats-doc .rcm .rcm-t thead th,
+.stats-doc .rcm .rcp-t thead th,
+.stats-doc .pt-table thead th,
+.stats-doc .pt-method-table thead th,
+.stats-doc .rct tr.rct-cities th,
+.stats-doc .rct tr.rct-cities td{
+  background:#14254A !important;color:#fff !important;
+  font-family:"Roboto Condensed",sans-serif !important;font-size:13px !important;font-weight:700;
+  vertical-align:middle !important;padding:8px 8px;border-bottom:0;box-shadow:none
+}
+.stats-doc table thead th a,.stats-doc .rct tr.rct-cities a{color:#fff !important}
+.stats-doc .pt-table thead th:hover{color:#fff !important}
+.stats-doc table thead th.rcp-nick,
+.stats-doc table thead th.rcm-city,
+.stats-doc table thead th.pt-nick,
+.stats-doc .rcm .rcm-t thead th.rcm-city,
+.stats-doc .rcm .rcp-t thead th.rcp-nick,
+.stats-doc .rct tr.rct-cities th{
+  position:sticky;left:0;z-index:5;background:#14254A !important;color:#fff !important
+}
+.stats-doc .rct,.stats-doc .rct th,.stats-doc .rct td,.stats-doc .rct caption{
+  font-family:"Roboto Condensed",sans-serif
+}
+.stats-doc .rct caption{background:#fff;border-bottom:2px solid #14254A}
+.stats-doc .rct th{color:#14254A}
+.stats-doc .rct tr.rct-total th,.stats-doc .rct tr.rct-total td{background:#B0262E;color:#fff;border-bottom-color:#B0262E}
+.stats-doc table:has(thead th:first-child.rcp-nick) tbody td:first-child,
+.stats-doc table:has(thead th:first-child.rcm-city) tbody td:first-child{
+  position:sticky;left:0;z-index:2;background:#fff
+}
+.stats-doc table:has(thead th:first-child.rcp-nick) tbody tr:nth-child(even) td:first-child,
+.stats-doc table:has(thead th:first-child.rcm-city) tbody tr:nth-child(even) td:first-child{
+  background:#f4f6f8
+}
+
+</style>
+</head>
+<body class="v5 stats-doc">
+<header class="hdr"><div class="hdr-in">
+    <a class="brand" href="../../index.html"><img src="../../../assets/logos/logo_header.png" alt="RC 2003–2009 Logo"><span>Russian Cyberhockey<br>Championships</span></a>
+    <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><i></i><i></i><i></i></button>
+    <nav class="nav" id="main-nav" aria-label="Main menu"><div class="item"><span class="lbl">Championships <span class="caret">▼</span></span><div class="dd"><a href="../../championships/2003/">RC 2003</a><a href="../../championships/2004/">RC 2004</a><a href="../../championships/2005/">RC 2005</a><a href="../../championships/2006/">RC 2006</a><a href="../../championships/2007/">RC 2007</a><a href="../../championships/2008/">RC 2008</a><a href="../../championships/2009/">RC 2009</a></div></div><div class="item"><span class="lbl">Stats <span class="caret">▼</span></span><div class="dd"><a href="../../stats/summary/">All-Time Summary</a><a href="../../stats/leaders/">Player Leaders</a><a href="../../stats/performances/">Best Performances</a><a href="../../stats/champions/">Champions</a><a href="../../stats/cities/">Cities</a><a href="../../stats/championships/">Championships</a></div></div><div class="item"><a href="../../players/">Players</a></div><div class="item"><a href="../../texts/">Texts</a></div></nav>
+    <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="#B0262E" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
+      <div class="suggest" id="player-suggest" hidden></div>
+    </div>
+    <div class="lang" aria-label="Язык / Language"><a href="../../../stats/performances/" hreflang="ru" lang="ru">RU</a><span class="on" aria-current="true">EN</span></div>
+  </div></header>
+<main class="page">
+<p class="stats-kicker"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke="#B0262E" d="M32 8 L38.5 23 L55 24.5 L42.5 35.5 L46 52 L32 43.5 L18 52 L21.5 35.5 L9 24.5 L25.5 23 Z"/></svg><span>Best Performances</span></p>
+<div class="pt" id="pt">
+  <div class="pt-title">Prime Rating: <span>best year</span> of every RC 2003–2009 player</div>
+  <div class="pt-filters">
+    <input type="search" name="q" placeholder="Search by nick or name" autocomplete="off" spellcheck="false">
+    <select name="city" aria-label="City">
+      <option value="">All cities</option>
+      <option value="Belovo">Belovo</option>
+          <option value="Bryansk">Bryansk</option>
+          <option value="Glazov">Glazov</option>
+          <option value="Grodno">Grodno</option>
+          <option value="Yekaterinburg">Yekaterinburg</option>
+          <option value="Izhevsk">Izhevsk</option>
+          <option value="Irkutsk">Irkutsk</option>
+          <option value="Krasnodar">Krasnodar</option>
+          <option value="Magnitogorsk">Magnitogorsk</option>
+          <option value="Minsk">Minsk</option>
+          <option value="Moscow">Moscow</option>
+          <option value="Novomoskovsk">Novomoskovsk</option>
+          <option value="Novosibirsk">Novosibirsk</option>
+          <option value="Norilsk">Norilsk</option>
+          <option value="Omsk">Omsk</option>
+          <option value="Saint Petersburg">Saint Petersburg</option>
+          <option value="Saratov">Saratov</option>
+          <option value="Severodvinsk">Severodvinsk</option>
+          <option value="Surgut">Surgut</option>
+          <option value="Tallinn">Tallinn</option>
+          <option value="Tolyatti">Tolyatti</option>
+          <option value="Tula">Tula</option>
+          <option value="Ufa">Ufa</option>
+          <option value="Chelyabinsk">Chelyabinsk</option>
+          <option value="Yaroslavl">Yaroslavl</option>
+    </select>
+    <select name="year" aria-label="Prime Year">
+      <option value="">All prime years</option>
+      <option value="2003"><a href="../../championships/2003/">2003</a></option>
+          <option value="2004"><a href="../../championships/2004/">2004</a></option>
+          <option value="2005"><a href="../../championships/2005/">2005</a></option>
+          <option value="2006"><a href="../../championships/2006/">2006</a></option>
+          <option value="2007"><a href="../../championships/2007/">2007</a></option>
+          <option value="2008"><a href="../../championships/2008/">2008</a></option>
+          <option value="2009"><a href="../../championships/2009/">2009</a></option>
+    </select>
+    <label class="pt-check"><input type="checkbox" name="qual"> ranked only (5+ games)</label>
+    <button type="button" data-reset>Reset</button>
+  </div>
+  <div class="pt-count">Showing 152 of 152</div>
+  <div class="pt-scroll scroll-x">
+    <table class="pt-table pt-stats">
+      <thead class="pt-thead"></thead>
+      <tbody class="pt-tbody"></tbody>
+    </table>
+  </div>
+  <div class="pt-legend">
+    <h3>Legend</h3><p><b>Prime OVR</b> rates each player's single best championship using the same weighted percentile formula as career OVR (<code>40 + 0.59 × avg percentile</code>). Only each player's best tournament (one prime year per player) enters the pool. Players with 5+ games in that year receive a Prime Rank (# of 110); others are marked unranked.</p><p><b>Strength Index (S)</b> accounts for field size and roster quality (~1.000 = average year) and scales the RC Finish metric. <b>Win %</b> = (W + ½·T) / G. <b>Career OVR</b> is the career rating from player cards; <b>Diff</b> = Prime OVR − Career OVR.</p><p>Finish colors: <span class="c1">gold</span> · <span class="c2">silver</span> · <span class="c3">bronze</span> · <span class="c4">4th–8th</span> · 9th and below.</p><details><summary>How Prime Rating is calculated</summary><h4>1. Each tournament appearance is evaluated separately</h4><p>The unit of analysis is one player-championship (286 total across 152 players), scored on 7 metrics: <b>Wins</b> (W% with draws = ½), <b>Dominance</b> (5-minute normalized goal diff/game), <b>RC Finish</b> (place adjusted by Strength Index), <b>vs Top-16</b>, <b>Playoffs</b>, <b>Experience</b> (games in that tournament), and <b>Medals</b> (5/3/2 pts).</p><h4>2. Tournament strength adjustment</h4><p>Strength Index <code>S = (N/40)^0.20 × (Q/Q̄)^1.10</code> rewards strong finishes in larger, deeper fields (N = players, Q = mean of field career OVR and top-8 career OVR).</p><h4>3. Selecting each player's prime year</h4><p>For players with multiple appearances, the tournament with the highest Prime OVR is selected.</p><h4>4. Comparing peak performances only</h4><p>Percentiles are computed across the 152 peak seasons (ranked among the 110 with 5+ games).</p></details>
+  <p class="pt-src">Table compiled from 2003–2009 Russian Championships statistics.</p>
+</div>
+
+
+
+</main>
+<footer class="ftr"><div class="ftr-in"><a href="../../about/">About &amp; Contact</a><i>·</i><a href="../../privacy/">Privacy &amp; Removal</a><i>·</i><a href="../../feedback/">Feedback</a></div></footer>
+<script src="../../../assets/js/players_en.js"></script>
+<script src="../../../assets/js/facts_en.js"></script>
+<script src="../../../assets/js/site.js"></script>
+<script>
+window.PT_DATA=[{"id":"37","nick":"Fata1ity","name":"Evgeny Podkovyrov","city":"Novosibirsk","year":2008,"place":1,"G":16,"W":14,"T":0,"L":2,"win":0.875,"gf":90,"ga":50,"diff":40,"S":1.023,"ovr":98,"rank":1,"of":110,"q":true,"covr":96,"delta":2},{"id":"74","nick":"MIF","name":"Maxim Frost","city":"Krasnodar","year":2005,"place":1,"G":15,"W":13,"T":0,"L":2,"win":0.8667,"gf":101,"ga":46,"diff":55,"S":1.035,"ovr":96,"rank":2,"of":110,"q":true,"covr":96,"delta":0},{"id":"116","nick":"Snoopy","name":"Andrey Gurkin","city":"Magnitogorsk","year":2007,"place":1,"G":17,"W":15,"T":0,"L":2,"win":0.8824,"gf":122,"ga":64,"diff":58,"S":0.961,"ovr":96,"rank":3,"of":110,"q":true,"covr":94,"delta":2},{"id":"143","nick":"Zamutchik","name":"Artem Duplinsky","city":"Novosibirsk","year":2006,"place":1,"G":16,"W":14,"T":0,"L":2,"win":0.875,"gf":128,"ga":50,"diff":78,"S":1.013,"ovr":95,"rank":4,"of":110,"q":true,"covr":98,"delta":-3},{"id":"3","nick":"4e6ypь","name":"Artem Vereshchagin","city":"Krasnodar","year":2003,"place":1,"G":14,"W":12,"T":0,"L":2,"win":0.8571,"gf":106,"ga":67,"diff":39,"S":0.914,"ovr":93,"rank":5,"of":110,"q":true,"covr":95,"delta":-2},{"id":"91","nick":"Partyzan","name":"Kirill Utyupin","city":"Novosibirsk","year":2009,"place":2,"G":21,"W":17,"T":0,"L":4,"win":0.8095,"gf":114,"ga":68,"diff":46,"S":1.042,"ovr":93,"rank":6,"of":110,"q":true,"covr":89,"delta":4},{"id":"22","nick":"DEMOn","name":"Dmitry Bochkarev","city":"Magnitogorsk","year":2007,"place":2,"G":16,"W":13,"T":1,"L":2,"win":0.8438,"gf":111,"ga":63,"diff":48,"S":0.961,"ovr":92,"rank":7,"of":110,"q":true,"covr":92,"delta":0},{"id":"117","nick":"Sokol","name":"Ilya Sokolovsky","city":"Moscow","year":2004,"place":3,"G":15,"W":11,"T":0,"L":4,"win":0.7333,"gf":94,"ga":53,"diff":41,"S":1.038,"ovr":88,"rank":8,"of":110,"q":true,"covr":93,"delta":-5},{"id":"70","nick":"MadMike","name":"Mikhail Ulikhin","city":"Saint Petersburg","year":2005,"place":3,"G":14,"W":10,"T":0,"L":4,"win":0.7143,"gf":74,"ga":50,"diff":24,"S":1.035,"ovr":87,"rank":9,"of":110,"q":true,"covr":84,"delta":3},{"id":"118","nick":"Spartak","name":"Rustam Gindullin","city":"Ufa","year":2007,"place":3,"G":15,"W":12,"T":0,"L":3,"win":0.8,"gf":74,"ga":55,"diff":19,"S":0.961,"ovr":87,"rank":10,"of":110,"q":true,"covr":89,"delta":-2},{"id":"99","nick":"Raul","name":"Ilya Perepechin","city":"Novosibirsk","year":2006,"place":3,"G":14,"W":12,"T":0,"L":2,"win":0.8571,"gf":62,"ga":42,"diff":20,"S":1.013,"ovr":86,"rank":11,"of":110,"q":true,"covr":89,"delta":-3},{"id":"34","nick":"Egorys","name":"Egor Kirzhakov","city":"Moscow","year":2003,"place":3,"G":13,"W":11,"T":0,"L":2,"win":0.8462,"gf":88,"ga":40,"diff":48,"S":0.914,"ovr":84,"rank":12,"of":110,"q":true,"covr":89,"delta":-5},{"id":"90","nick":"Paka","name":"Pavel Krupa","city":"Novosibirsk","year":2004,"place":4,"G":14,"W":10,"T":0,"L":4,"win":0.7143,"gf":81,"ga":63,"diff":18,"S":1.038,"ovr":83,"rank":13,"of":110,"q":true,"covr":84,"delta":-1},{"id":"119","nick":"Sport","name":"Yaroslav Ermakov","city":"Novosibirsk","year":2004,"place":5,"G":11,"W":9,"T":0,"L":2,"win":0.8182,"gf":95,"ga":55,"diff":40,"S":1.038,"ovr":83,"rank":14,"of":110,"q":true,"covr":91,"delta":-8},{"id":"2","nick":"2ManyFaces","name":"Anton Vinogradov","city":"Yaroslavl","year":2009,"place":6,"G":15,"W":11,"T":0,"L":4,"win":0.7333,"gf":66,"ga":35,"diff":31,"S":1.042,"ovr":81,"rank":15,"of":110,"q":true,"covr":84,"delta":-3},{"id":"55","nick":"Karlik","name":"Sergey Spirev","city":"Novosibirsk","year":2007,"place":5,"G":13,"W":9,"T":0,"L":4,"win":0.6923,"gf":57,"ga":42,"diff":15,"S":0.961,"ovr":80,"rank":16,"of":110,"q":true,"covr":85,"delta":-5},{"id":"40","nick":"Frikaz0id","name":"Viktor Purgin","city":"Magnitogorsk","year":2008,"place":6,"G":12,"W":8,"T":0,"L":4,"win":0.6667,"gf":63,"ga":44,"diff":19,"S":1.023,"ovr":79,"rank":17,"of":110,"q":true,"covr":83,"delta":-4},{"id":"56","nick":"Kelt","name":"Alexander Loskat","city":"Moscow","year":2003,"place":5,"G":9,"W":7,"T":0,"L":2,"win":0.7778,"gf":67,"ga":34,"diff":33,"S":0.914,"ovr":79,"rank":18,"of":110,"q":true,"covr":72,"delta":7},{"id":"27","nick":"Djataka","name":"Dmitry Kozlov","city":"Yaroslavl","year":2009,"place":7,"G":15,"W":8,"T":1,"L":6,"win":0.5667,"gf":69,"ga":56,"diff":13,"S":1.042,"ovr":78,"rank":19,"of":110,"q":true,"covr":82,"delta":-4},{"id":"36","nick":"eXranger","name":"Vladimir Smirnov","city":"Saint Petersburg","year":2003,"place":6,"G":10,"W":7,"T":0,"L":3,"win":0.7,"gf":74,"ga":46,"diff":28,"S":0.914,"ovr":77,"rank":20,"of":110,"q":true,"covr":81,"delta":-4},{"id":"49","nick":"Heymexa","name":"Pavel Gavrilov","city":"Saint Petersburg","year":2007,"place":6,"G":13,"W":8,"T":1,"L":4,"win":0.6538,"gf":50,"ga":40,"diff":10,"S":0.961,"ovr":76,"rank":21,"of":110,"q":true,"covr":74,"delta":2},{"id":"9","nick":"Alon","name":"Alexander Vasilev","city":"Ufa","year":2004,"place":9,"G":8,"W":6,"T":0,"L":2,"win":0.75,"gf":76,"ga":41,"diff":35,"S":1.038,"ovr":75,"rank":22,"of":110,"q":true,"covr":77,"delta":-2},{"id":"97","nick":"Rams","name":"Roman Frolov","city":"Moscow","year":2009,"place":8,"G":15,"W":9,"T":0,"L":6,"win":0.6,"gf":54,"ga":47,"diff":7,"S":1.042,"ovr":75,"rank":23,"of":110,"q":true,"covr":79,"delta":-4},{"id":"101","nick":"Rill-sv","name":"Alexey Chastukhin","city":"Ufa","year":2008,"place":7,"G":13,"W":7,"T":0,"L":6,"win":0.5385,"gf":55,"ga":52,"diff":3,"S":1.023,"ovr":74,"rank":24,"of":110,"q":true,"covr":74,"delta":0},{"id":"136","nick":"Visier","name":"Anton Sedov","city":"Magnitogorsk","year":2004,"place":11,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":61,"ga":42,"diff":19,"S":1.038,"ovr":74,"rank":25,"of":110,"q":true,"covr":77,"delta":-3},{"id":"14","nick":"Azimut","name":"Azamat Abdrakhmanov","city":"Ufa","year":2005,"place":10,"G":8,"W":5,"T":1,"L":2,"win":0.6875,"gf":33,"ga":24,"diff":9,"S":1.035,"ovr":72,"rank":26,"of":110,"q":true,"covr":65,"delta":7},{"id":"112","nick":"Shurko","name":"Alexander Lavrinenko","city":"Yaroslavl","year":2008,"place":14,"G":10,"W":6,"T":0,"L":4,"win":0.6,"gf":51,"ga":34,"diff":17,"S":1.023,"ovr":72,"rank":27,"of":110,"q":true,"covr":74,"delta":-2},{"id":"135","nick":"Vintage","name":"Oleg Chupyatov","city":"Saint Petersburg","year":2006,"place":15,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":37,"ga":11,"diff":26,"S":1.013,"ovr":72,"rank":28,"of":110,"q":true,"covr":71,"delta":1},{"id":"69","nick":"MacNish","name":"Andrey Romanenko","city":"Ufa","year":2005,"place":11,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":33,"ga":30,"diff":3,"S":1.035,"ovr":72,"rank":29,"of":110,"q":true,"covr":67,"delta":5},{"id":"43","nick":"Golfman","name":"Vadim Gareev","city":"Ufa","year":2007,"place":7,"G":12,"W":8,"T":0,"L":4,"win":0.6667,"gf":59,"ga":57,"diff":2,"S":0.961,"ovr":72,"rank":30,"of":110,"q":true,"covr":68,"delta":4},{"id":"31","nick":"Dyn@miT","name":"Nikita Surovtsev","city":"Magnitogorsk","year":2004,"place":12,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":55,"ga":42,"diff":13,"S":1.038,"ovr":72,"rank":31,"of":110,"q":true,"covr":68,"delta":4},{"id":"109","nick":"Sega","name":"","city":"Novosibirsk","year":2009,"place":18,"G":10,"W":5,"T":1,"L":4,"win":0.55,"gf":40,"ga":32,"diff":8,"S":1.042,"ovr":71,"rank":32,"of":110,"q":true,"covr":75,"delta":-4},{"id":"62","nick":"Lanrus","name":"Ruslan Khisamutdinov","city":"Ufa","year":2003,"place":9,"G":7,"W":5,"T":0,"L":2,"win":0.7143,"gf":46,"ga":35,"diff":11,"S":0.914,"ovr":71,"rank":33,"of":110,"q":true,"covr":56,"delta":15},{"id":"108","nick":"Sanek","name":"Alexander Yaloshevsky","city":"Grodno","year":2009,"place":10,"G":12,"W":6,"T":0,"L":6,"win":0.5,"gf":59,"ga":41,"diff":18,"S":1.042,"ovr":71,"rank":34,"of":110,"q":true,"covr":73,"delta":-2},{"id":"126","nick":"The Rocket","name":"Anatoly Guzarevich","city":"Minsk","year":2009,"place":17,"G":10,"W":5,"T":0,"L":5,"win":0.5,"gf":38,"ga":29,"diff":9,"S":1.042,"ovr":71,"rank":35,"of":110,"q":true,"covr":72,"delta":-1},{"id":"83","nick":"NightWolf","name":"Maxim Volkov","city":"Omsk","year":2006,"place":9,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":47,"ga":36,"diff":11,"S":1.013,"ovr":70,"rank":36,"of":110,"q":true,"covr":73,"delta":-3},{"id":"6","nick":"alex 17","name":"Konstantin Alekseev","city":"Saratov","year":2009,"place":19,"G":10,"W":5,"T":1,"L":4,"win":0.55,"gf":41,"ga":36,"diff":5,"S":1.042,"ovr":70,"rank":37,"of":110,"q":true,"covr":69,"delta":1},{"id":"78","nick":"Mitrich","name":"Dmitry Vasilashko","city":"Moscow","year":2006,"place":7,"G":10,"W":6,"T":0,"L":4,"win":0.6,"gf":27,"ga":31,"diff":-4,"S":1.013,"ovr":70,"rank":38,"of":110,"q":true,"covr":69,"delta":1},{"id":"30","nick":"Dutch","name":"Alexander Razin","city":"Moscow","year":2003,"place":7,"G":9,"W":5,"T":0,"L":4,"win":0.5556,"gf":45,"ga":40,"diff":5,"S":0.914,"ovr":69,"rank":39,"of":110,"q":true,"covr":73,"delta":-4},{"id":"72","nick":"Melekhoff","name":"Dmitry Melekhov","city":"Moscow","year":2007,"place":9,"G":9,"W":4,"T":0,"L":5,"win":0.4444,"gf":43,"ga":32,"diff":11,"S":0.961,"ovr":69,"rank":40,"of":110,"q":true,"covr":73,"delta":-4},{"id":"141","nick":"Xorrrtic","name":"Ilya Romanov","city":"Moscow","year":2009,"place":25,"G":5,"W":3,"T":0,"L":2,"win":0.6,"gf":14,"ga":7,"diff":7,"S":1.042,"ovr":69,"rank":41,"of":110,"q":true,"covr":72,"delta":-3},{"id":"120","nick":"Stapler","name":"Kirill Radchenko","city":"Novosibirsk","year":2005,"place":12,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":29,"ga":28,"diff":1,"S":1.035,"ovr":68,"rank":42,"of":110,"q":true,"covr":57,"delta":11},{"id":"131","nick":"Utah","name":"Ivan Markin","city":"Moscow","year":2003,"place":8,"G":9,"W":5,"T":0,"L":4,"win":0.5556,"gf":43,"ga":46,"diff":-3,"S":0.914,"ovr":67,"rank":43,"of":110,"q":true,"covr":54,"delta":13},{"id":"52","nick":"Jadakis","name":"Evgeny Savelev","city":"Omsk","year":2005,"place":13,"G":8,"W":4,"T":0,"L":4,"win":0.5,"gf":34,"ga":29,"diff":5,"S":1.035,"ovr":67,"rank":44,"of":110,"q":true,"covr":71,"delta":-4},{"id":"152","nick":"Стасюня","name":"Stanislav Davydov","city":"Novosibirsk","year":2009,"place":12,"G":13,"W":6,"T":1,"L":6,"win":0.5,"gf":44,"ga":48,"diff":-4,"S":1.042,"ovr":67,"rank":45,"of":110,"q":true,"covr":70,"delta":-3},{"id":"44","nick":"Gosha","name":"Igor Abdrakhmanov","city":"Ufa","year":2008,"place":21,"G":8,"W":5,"T":0,"L":3,"win":0.625,"gf":37,"ga":34,"diff":3,"S":1.023,"ovr":66,"rank":46,"of":110,"q":true,"covr":60,"delta":6},{"id":"140","nick":"Werty","name":"Andrey Verkhozin","city":"Irkutsk","year":2003,"place":10,"G":7,"W":4,"T":0,"L":3,"win":0.5714,"gf":27,"ga":28,"diff":-1,"S":0.914,"ovr":66,"rank":47,"of":110,"q":true,"covr":58,"delta":8},{"id":"128","nick":"Updater","name":"Alexander Matveev","city":"Moscow","year":2008,"place":17,"G":8,"W":4,"T":0,"L":4,"win":0.5,"gf":47,"ga":38,"diff":9,"S":1.023,"ovr":66,"rank":48,"of":110,"q":true,"covr":68,"delta":-2},{"id":"149","nick":"Карацупа","name":"Denis Orlov","city":"Moscow","year":2003,"place":11,"G":7,"W":4,"T":0,"L":3,"win":0.5714,"gf":30,"ga":35,"diff":-5,"S":0.914,"ovr":65,"rank":49,"of":110,"q":true,"covr":70,"delta":-5},{"id":"85","nick":"Non-stop","name":"Anton Tumakov","city":"Tolyatti","year":2003,"place":12,"G":7,"W":4,"T":0,"L":3,"win":0.5714,"gf":25,"ga":31,"diff":-6,"S":0.914,"ovr":64,"rank":50,"of":110,"q":true,"covr":56,"delta":8},{"id":"15","nick":"Bi[G]Rip","name":"Mark Yagovkin","city":"Chelyabinsk","year":2008,"place":11,"G":10,"W":5,"T":0,"L":5,"win":0.5,"gf":46,"ga":54,"diff":-8,"S":1.023,"ovr":64,"rank":51,"of":110,"q":true,"covr":68,"delta":-4},{"id":"96","nick":"Prizrak","name":"Nikolay Lapenok","city":"Saint Petersburg","year":2003,"place":14,"G":7,"W":2,"T":2,"L":3,"win":0.4286,"gf":34,"ga":37,"diff":-3,"S":0.914,"ovr":63,"rank":52,"of":110,"q":true,"covr":67,"delta":-4},{"id":"20","nick":"charly_gold","name":"Andrey Ognev","city":"Moscow","year":2009,"place":27,"G":5,"W":2,"T":1,"L":2,"win":0.5,"gf":16,"ga":15,"diff":1,"S":1.042,"ovr":63,"rank":53,"of":110,"q":true,"covr":60,"delta":3},{"id":"93","nick":"Penguin","name":"Sergey Velitsky","city":"Moscow","year":2009,"place":16,"G":12,"W":5,"T":1,"L":6,"win":0.4583,"gf":40,"ga":49,"diff":-9,"S":1.042,"ovr":63,"rank":54,"of":110,"q":true,"covr":68,"delta":-5},{"id":"110","nick":"sERR","name":"Alexey Cherepanov","city":"Omsk","year":2007,"place":12,"G":8,"W":4,"T":0,"L":4,"win":0.5,"gf":30,"ga":37,"diff":-7,"S":0.961,"ovr":63,"rank":55,"of":110,"q":true,"covr":68,"delta":-5},{"id":"13","nick":"Avs","name":"Andrey Agafonov","city":"Moscow","year":2003,"place":13,"G":7,"W":3,"T":0,"L":4,"win":0.4286,"gf":37,"ga":38,"diff":-1,"S":0.914,"ovr":63,"rank":56,"of":110,"q":true,"covr":55,"delta":8},{"id":"8","nick":"Alf","name":"Alexey Chernavin","city":"Saratov","year":2009,"place":22,"G":10,"W":4,"T":0,"L":6,"win":0.4,"gf":44,"ga":39,"diff":5,"S":1.042,"ovr":63,"rank":57,"of":110,"q":true,"covr":61,"delta":2},{"id":"7","nick":"AlexGreat","name":"","city":"Novomoskovsk","year":2009,"place":14,"G":12,"W":5,"T":0,"L":7,"win":0.4167,"gf":37,"ga":44,"diff":-7,"S":1.042,"ovr":62,"rank":58,"of":110,"q":true,"covr":66,"delta":-4},{"id":"86","nick":"NuMBer66","name":"Alexander Bogus","city":"Moscow","year":2006,"place":18,"G":8,"W":3,"T":0,"L":5,"win":0.375,"gf":22,"ga":13,"diff":9,"S":1.013,"ovr":62,"rank":59,"of":110,"q":true,"covr":68,"delta":-6},{"id":"47","nick":"Hair","name":"Artem Shabalin","city":"Yekaterinburg","year":2009,"place":26,"G":5,"W":2,"T":1,"L":2,"win":0.5,"gf":15,"ga":13,"diff":2,"S":1.042,"ovr":62,"rank":60,"of":110,"q":true,"covr":67,"delta":-5},{"id":"92","nick":"Pavel","name":"Pavel Volkov","city":"Moscow","year":2006,"place":12,"G":8,"W":4,"T":0,"L":4,"win":0.5,"gf":14,"ga":24,"diff":-10,"S":1.013,"ovr":62,"rank":61,"of":110,"q":true,"covr":63,"delta":-1},{"id":"32","nick":"dynamite","name":"Anton Zhdanchikov","city":"Moscow","year":2007,"place":17,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":25,"ga":19,"diff":6,"S":0.961,"ovr":61,"rank":62,"of":110,"q":true,"covr":61,"delta":0},{"id":"114","nick":"Slavershark","name":"","city":"Minsk","year":2009,"place":20,"G":10,"W":4,"T":0,"L":6,"win":0.4,"gf":37,"ga":41,"diff":-4,"S":1.042,"ovr":61,"rank":63,"of":110,"q":true,"covr":65,"delta":-4},{"id":"130","nick":"Ustas","name":"Stanislav Dereshev","city":"Novosibirsk","year":2008,"place":16,"G":10,"W":4,"T":0,"L":6,"win":0.4,"gf":37,"ga":43,"diff":-6,"S":1.023,"ovr":61,"rank":64,"of":110,"q":true,"covr":61,"delta":0},{"id":"16","nick":"Bigfoot","name":"Ainar Khantimerov","city":"Ufa","year":2007,"place":21,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":15,"ga":17,"diff":-2,"S":0.961,"ovr":60,"rank":65,"of":110,"q":true,"covr":65,"delta":-5},{"id":"104","nick":"Roma","name":"Roman Bondarev","city":"Saint Petersburg","year":2003,"place":15,"G":7,"W":3,"T":0,"L":4,"win":0.4286,"gf":32,"ga":42,"diff":-10,"S":0.914,"ovr":60,"rank":66,"of":110,"q":true,"covr":64,"delta":-4},{"id":"121","nick":"Sullivan","name":"Ivan Nepyuk","city":"Yaroslavl","year":2009,"place":29,"G":5,"W":2,"T":1,"L":2,"win":0.5,"gf":13,"ga":16,"diff":-3,"S":1.042,"ovr":59,"rank":67,"of":110,"q":true,"covr":63,"delta":-4},{"id":"144","nick":"Zhir7","name":"","city":"Saint Petersburg","year":2009,"place":21,"G":10,"W":4,"T":0,"L":6,"win":0.4,"gf":28,"ga":35,"diff":-7,"S":1.042,"ovr":59,"rank":68,"of":110,"q":true,"covr":63,"delta":-4},{"id":"102","nick":"Rinar","name":"Roman Shumilin","city":"Moscow","year":2009,"place":30,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":6,"ga":10,"diff":-4,"S":1.042,"ovr":59,"rank":69,"of":110,"q":true,"covr":59,"delta":0},{"id":"19","nick":"boy","name":"Roman Tsyganov","city":"Saratov","year":2007,"place":14,"G":8,"W":3,"T":0,"L":5,"win":0.375,"gf":28,"ga":34,"diff":-6,"S":0.961,"ovr":58,"rank":70,"of":110,"q":true,"covr":62,"delta":-4},{"id":"148","nick":"Егооорр","name":"Egor Minaev","city":"Magnitogorsk","year":2008,"place":20,"G":8,"W":3,"T":0,"L":5,"win":0.375,"gf":31,"ga":43,"diff":-12,"S":1.023,"ovr":58,"rank":71,"of":110,"q":true,"covr":62,"delta":-4},{"id":"53","nick":"Jason","name":"Alexander Drach","city":"Tolyatti","year":2005,"place":17,"G":8,"W":3,"T":0,"L":5,"win":0.375,"gf":17,"ga":33,"diff":-16,"S":1.035,"ovr":58,"rank":72,"of":110,"q":true,"covr":62,"delta":-4},{"id":"1","nick":"007","name":"Evgeny Khalipa","city":"Magnitogorsk","year":2008,"place":32,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":28,"ga":32,"diff":-4,"S":1.023,"ovr":58,"rank":73,"of":110,"q":true,"covr":62,"delta":-4},{"id":"80","nick":"Mosjuve","name":"Sergey Mosyagin","city":"Yaroslavl","year":2009,"place":32,"G":5,"W":2,"T":1,"L":2,"win":0.5,"gf":10,"ga":15,"diff":-5,"S":1.042,"ovr":57,"rank":74,"of":110,"q":true,"covr":61,"delta":-4},{"id":"142","nick":"yamiren","name":"Renat Yamidanov","city":"Ufa","year":2007,"place":26,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":13,"ga":13,"diff":0,"S":0.961,"ovr":56,"rank":75,"of":110,"q":true,"covr":61,"delta":-5},{"id":"42","nick":"Gleb","name":"Gleb Rtishchev","city":"Moscow","year":2003,"place":16,"G":7,"W":2,"T":1,"L":4,"win":0.3571,"gf":26,"ga":41,"diff":-15,"S":0.914,"ovr":56,"rank":76,"of":110,"q":true,"covr":65,"delta":-9},{"id":"68","nick":"m0bile","name":"Alexander Gusev","city":"Magnitogorsk","year":2008,"place":26,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":16,"ga":21,"diff":-5,"S":1.023,"ovr":56,"rank":77,"of":110,"q":true,"covr":61,"delta":-5},{"id":"124","nick":"Tarantas","name":"Artem Tarantaev","city":"Magnitogorsk","year":2007,"place":24,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":12,"ga":16,"diff":-4,"S":0.961,"ovr":56,"rank":78,"of":110,"q":true,"covr":60,"delta":-4},{"id":"139","nick":"Walz","name":"Vasily Borzyaev","city":"Tolyatti","year":2007,"place":27,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":16,"ga":18,"diff":-2,"S":0.961,"ovr":55,"rank":79,"of":110,"q":true,"covr":56,"delta":-1},{"id":"71","nick":"McArov","name":"Alexander Makarov","city":"Saint Petersburg","year":2009,"place":31,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":12,"ga":17,"diff":-5,"S":1.042,"ovr":55,"rank":80,"of":110,"q":true,"covr":60,"delta":-5},{"id":"145","nick":"Борян","name":"Boris Nazarkin","city":"Moscow","year":2008,"place":31,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":15,"ga":27,"diff":-12,"S":1.023,"ovr":55,"rank":81,"of":110,"q":true,"covr":57,"delta":-2},{"id":"87","nick":"OCA","name":"Sergey Orekhov","city":"Saint Petersburg","year":2009,"place":33,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":11,"ga":17,"diff":-6,"S":1.042,"ovr":54,"rank":82,"of":110,"q":true,"covr":66,"delta":-12},{"id":"45","nick":"Graf","name":"","city":"Belovo","year":2009,"place":24,"G":10,"W":2,"T":1,"L":7,"win":0.25,"gf":24,"ga":44,"diff":-20,"S":1.042,"ovr":54,"rank":83,"of":110,"q":true,"covr":56,"delta":-2},{"id":"60","nick":"KuJo","name":"Arseny Ageev","city":"Irkutsk","year":2005,"place":20,"G":8,"W":2,"T":0,"L":6,"win":0.25,"gf":30,"ga":48,"diff":-18,"S":1.035,"ovr":54,"rank":84,"of":110,"q":true,"covr":56,"delta":-2},{"id":"75","nick":"Mihuy","name":"Mikhail Guzanov","city":"Moscow","year":2009,"place":23,"G":10,"W":2,"T":1,"L":7,"win":0.25,"gf":25,"ga":48,"diff":-23,"S":1.042,"ovr":54,"rank":85,"of":110,"q":true,"covr":50,"delta":4},{"id":"66","nick":"Lisiy","name":"Sergey Dobrov","city":"Omsk","year":2008,"place":27,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":17,"ga":27,"diff":-10,"S":1.023,"ovr":53,"rank":86,"of":110,"q":true,"covr":58,"delta":-5},{"id":"137","nick":"Vitek","name":"","city":"Tula","year":2009,"place":37,"G":5,"W":1,"T":1,"L":3,"win":0.3,"gf":14,"ga":17,"diff":-3,"S":1.042,"ovr":53,"rank":87,"of":110,"q":true,"covr":57,"delta":-4},{"id":"100","nick":"Rich Pilon","name":"Nikolay Guley","city":"Irkutsk","year":2008,"place":30,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":12,"ga":22,"diff":-10,"S":1.023,"ovr":53,"rank":88,"of":110,"q":true,"covr":54,"delta":-1},{"id":"26","nick":"Dipl2k6","name":"","city":"Moscow","year":2009,"place":39,"G":5,"W":1,"T":1,"L":3,"win":0.3,"gf":9,"ga":14,"diff":-5,"S":1.042,"ovr":52,"rank":89,"of":110,"q":true,"covr":57,"delta":-5},{"id":"79","nick":"MK","name":"","city":"Magnitogorsk","year":2009,"place":35,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":11,"ga":15,"diff":-4,"S":1.042,"ovr":52,"rank":90,"of":110,"q":true,"covr":57,"delta":-5},{"id":"57","nick":"KID","name":"Anton Borzyaev","city":"Tolyatti","year":2007,"place":25,"G":5,"W":2,"T":0,"L":3,"win":0.4,"gf":14,"ga":28,"diff":-14,"S":0.961,"ovr":52,"rank":91,"of":110,"q":true,"covr":59,"delta":-7},{"id":"115","nick":"Slide","name":"Andrey Frolov","city":"Magnitogorsk","year":2008,"place":33,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":10,"ga":18,"diff":-8,"S":1.023,"ovr":50,"rank":92,"of":110,"q":true,"covr":54,"delta":-4},{"id":"48","nick":"Handzus","name":"Evgeny Burmagin","city":"Ufa","year":2007,"place":30,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":15,"ga":24,"diff":-9,"S":0.961,"ovr":50,"rank":93,"of":110,"q":true,"covr":54,"delta":-4},{"id":"127","nick":"Toxa","name":"Anton Tkachev","city":"Omsk","year":2008,"place":34,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":13,"ga":27,"diff":-14,"S":1.023,"ovr":48,"rank":94,"of":110,"q":true,"covr":52,"delta":-4},{"id":"67","nick":"LorenZo","name":"Ilya Belousov","city":"Moscow","year":2009,"place":44,"G":5,"W":0,"T":1,"L":4,"win":0.1,"gf":7,"ga":15,"diff":-8,"S":1.042,"ovr":48,"rank":95,"of":110,"q":true,"covr":53,"delta":-5},{"id":"4","nick":"Adan","name":"","city":"Moscow","year":2009,"place":43,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":16,"ga":24,"diff":-8,"S":1.042,"ovr":48,"rank":96,"of":110,"q":true,"covr":52,"delta":-4},{"id":"5","nick":"Aleks","name":"Alexey Emelyanov","city":"Ufa","year":2007,"place":31,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":13,"ga":28,"diff":-15,"S":0.961,"ovr":47,"rank":97,"of":110,"q":true,"covr":51,"delta":-4},{"id":"94","nick":"PinKy","name":"Dmitry Kotkov","city":"Magnitogorsk","year":2008,"place":35,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":14,"ga":35,"diff":-21,"S":1.023,"ovr":47,"rank":98,"of":110,"q":true,"covr":51,"delta":-4},{"id":"129","nick":"Use_Nick","name":"","city":"Moscow","year":2009,"place":41,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":12,"ga":25,"diff":-13,"S":1.042,"ovr":47,"rank":99,"of":110,"q":true,"covr":50,"delta":-3},{"id":"107","nick":"Sakic","name":"Vitaly Bozhok","city":"Minsk","year":2009,"place":42,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":6,"ga":23,"diff":-17,"S":1.042,"ovr":46,"rank":100,"of":110,"q":true,"covr":49,"delta":-3},{"id":"17","nick":"BOG","name":"Andrey Kashirtsev","city":"Magnitogorsk","year":2008,"place":36,"G":5,"W":1,"T":0,"L":4,"win":0.2,"gf":9,"ga":31,"diff":-22,"S":1.023,"ovr":46,"rank":101,"of":110,"q":true,"covr":50,"delta":-4},{"id":"133","nick":"Vanhelsing","name":"Sergey Petryakin","city":"Magnitogorsk","year":2007,"place":33,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":10,"ga":26,"diff":-16,"S":0.961,"ovr":46,"rank":102,"of":110,"q":true,"covr":49,"delta":-3},{"id":"41","nick":"Giorgio","name":"Georgy Skvortsov","city":"Moscow","year":2008,"place":37,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":4,"ga":24,"diff":-20,"S":1.023,"ovr":45,"rank":103,"of":110,"q":true,"covr":48,"delta":-3},{"id":"151","nick":"Немец","name":"Sergey Shvartsman","city":"Magnitogorsk","year":2008,"place":39,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":9,"ga":24,"diff":-15,"S":1.023,"ovr":45,"rank":104,"of":110,"q":true,"covr":49,"delta":-4},{"id":"138","nick":"vovka70","name":"Vladimir Popov","city":"Moscow","year":2008,"place":41,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":6,"ga":32,"diff":-26,"S":1.023,"ovr":44,"rank":105,"of":110,"q":true,"covr":47,"delta":-3},{"id":"123","nick":"TANKoff","name":"Dmitry Ponkin","city":"Ufa","year":2008,"place":40,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":11,"ga":36,"diff":-25,"S":1.023,"ovr":43,"rank":106,"of":110,"q":true,"covr":47,"delta":-4},{"id":"39","nick":"Finn","name":"","city":"Moscow","year":2009,"place":47,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":5,"ga":27,"diff":-22,"S":1.042,"ovr":43,"rank":107,"of":110,"q":true,"covr":47,"delta":-4},{"id":"77","nick":"Mitek","name":"Dmitry Biryukov","city":"Ufa","year":2008,"place":42,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":8,"ga":35,"diff":-27,"S":1.023,"ovr":43,"rank":108,"of":110,"q":true,"covr":46,"delta":-3},{"id":"88","nick":"Oksi10","name":"Dmitry Matveenko","city":"Ufa","year":2007,"place":36,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":5,"ga":33,"diff":-28,"S":0.961,"ovr":43,"rank":109,"of":110,"q":true,"covr":47,"delta":-4},{"id":"111","nick":"Shiloff","name":"","city":"Saint Petersburg","year":2009,"place":48,"G":5,"W":0,"T":0,"L":5,"win":0.0,"gf":3,"ga":31,"diff":-28,"S":1.042,"ovr":42,"rank":110,"of":110,"q":true,"covr":46,"delta":-4},{"id":"10","nick":"Anarchy","name":"Timur Minnakhmetov","city":"Izhevsk","year":2004,"place":40,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":6,"ga":43,"diff":-37,"S":1.038,"ovr":42,"rank":null,"of":110,"q":false,"covr":44,"delta":-2},{"id":"11","nick":"Andre","name":"Andrey Zamuriev","city":"Tolyatti","year":2004,"place":29,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":23,"ga":26,"diff":-3,"S":1.038,"ovr":53,"rank":null,"of":110,"q":false,"covr":55,"delta":-2},{"id":"12","nick":"Andy","name":"Andrey Shmelev","city":"Moscow","year":2003,"place":36,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":11,"ga":28,"diff":-17,"S":0.914,"ovr":45,"rank":null,"of":110,"q":false,"covr":48,"delta":-3},{"id":"18","nick":"Boole","name":"Alexander Zubanov","city":"Bryansk","year":2003,"place":29,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":20,"ga":18,"diff":2,"S":0.914,"ovr":54,"rank":null,"of":110,"q":false,"covr":59,"delta":-5},{"id":"21","nick":"Crazy","name":"Andrey Lobov","city":"Saint Petersburg","year":2003,"place":17,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":29,"ga":14,"diff":15,"S":0.914,"ovr":63,"rank":null,"of":110,"q":false,"covr":68,"delta":-5},{"id":"23","nick":"Demon_","name":"Ilya Gorokhov","city":"Saint Petersburg","year":2003,"place":30,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":14,"ga":17,"diff":-3,"S":0.914,"ovr":52,"rank":null,"of":110,"q":false,"covr":56,"delta":-4},{"id":"24","nick":"Denis 67","name":"Denis Polikarpov","city":"Severodvinsk","year":2003,"place":35,"G":4,"W":0,"T":1,"L":3,"win":0.125,"gf":8,"ga":17,"diff":-9,"S":0.914,"ovr":48,"rank":null,"of":110,"q":false,"covr":52,"delta":-4},{"id":"25","nick":"Dima","name":"Dmitry Yukhnev","city":"Moscow","year":2003,"place":40,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":6,"ga":46,"diff":-40,"S":0.914,"ovr":43,"rank":null,"of":110,"q":false,"covr":46,"delta":-3},{"id":"28","nick":"Doctor","name":"Dmitry Noskov","city":"Ufa","year":2004,"place":23,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":18,"ga":24,"diff":-6,"S":1.038,"ovr":57,"rank":null,"of":110,"q":false,"covr":62,"delta":-5},{"id":"33","nick":"EclipSe","name":"Maxim Mikhaylov","city":"Moscow","year":2006,"place":23,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":19,"ga":17,"diff":2,"S":1.013,"ovr":60,"rank":null,"of":110,"q":false,"covr":65,"delta":-5},{"id":"35","nick":"EugeneV","name":"Evgeny Vasilev","city":"Ufa","year":2004,"place":27,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":15,"ga":23,"diff":-8,"S":1.038,"ovr":51,"rank":null,"of":110,"q":false,"covr":55,"delta":-4},{"id":"38","nick":"Figurist","name":"Roman Kazarin","city":"Novosibirsk","year":2005,"place":32,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":6,"ga":16,"diff":-10,"S":1.035,"ovr":48,"rank":null,"of":110,"q":false,"covr":52,"delta":-4},{"id":"46","nick":"Gudr0n","name":"Nikita Kayurov","city":"Novosibirsk","year":2005,"place":29,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":10,"ga":14,"diff":-4,"S":1.035,"ovr":52,"rank":null,"of":110,"q":false,"covr":56,"delta":-4},{"id":"50","nick":"Huligan","name":"Alexey Petin","city":"Irkutsk","year":2003,"place":18,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":19,"ga":15,"diff":4,"S":0.914,"ovr":61,"rank":null,"of":110,"q":false,"covr":68,"delta":-7},{"id":"51","nick":"Iron","name":"Dmitry Akolzin","city":"Novosibirsk","year":2005,"place":28,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":7,"ga":14,"diff":-7,"S":1.035,"ovr":51,"rank":null,"of":110,"q":false,"covr":55,"delta":-4},{"id":"54","nick":"John","name":"Evgeny Dolgoarshinnykh","city":"Saint Petersburg","year":2003,"place":32,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":18,"ga":24,"diff":-6,"S":0.914,"ovr":51,"rank":null,"of":110,"q":false,"covr":56,"delta":-5},{"id":"58","nick":"Kip","name":"Sergey Dubrov","city":"Tolyatti","year":2004,"place":32,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":11,"ga":26,"diff":-15,"S":1.038,"ovr":48,"rank":null,"of":110,"q":false,"covr":52,"delta":-4},{"id":"59","nick":"Klon","name":"Sergey Vasilev","city":"Ufa","year":2003,"place":26,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":19,"ga":19,"diff":0,"S":0.914,"ovr":54,"rank":null,"of":110,"q":false,"covr":49,"delta":5},{"id":"61","nick":"Ky3mu4","name":"Artur Kuznetsov","city":"Surgut","year":2004,"place":24,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":7,"ga":16,"diff":-9,"S":1.038,"ovr":55,"rank":null,"of":110,"q":false,"covr":60,"delta":-5},{"id":"63","nick":"LEIF","name":"Andrey Puzanov","city":"Saint Petersburg","year":2004,"place":25,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":14,"ga":31,"diff":-17,"S":1.038,"ovr":54,"rank":null,"of":110,"q":false,"covr":57,"delta":-3},{"id":"64","nick":"Leosh","name":"Dmitry Gort","city":"Novosibirsk","year":2005,"place":23,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":29,"ga":28,"diff":1,"S":1.035,"ovr":55,"rank":null,"of":110,"q":false,"covr":59,"delta":-4},{"id":"65","nick":"Lesik","name":"Alexey Tarasov","city":"Saint Petersburg","year":2003,"place":21,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":21,"ga":15,"diff":6,"S":0.914,"ovr":60,"rank":null,"of":110,"q":false,"covr":66,"delta":-6},{"id":"73","nick":"Meph","name":"Dmitry Tumar","city":"Moscow","year":2003,"place":25,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":12,"ga":17,"diff":-5,"S":0.914,"ovr":56,"rank":null,"of":110,"q":false,"covr":58,"delta":-2},{"id":"76","nick":"Minin 99","name":"Andrey Minin","city":"Saint Petersburg","year":2003,"place":22,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":19,"ga":13,"diff":6,"S":0.914,"ovr":63,"rank":null,"of":110,"q":false,"covr":68,"delta":-5},{"id":"81","nick":"Mustis","name":"Ivan Veresov","city":"Tolyatti","year":2005,"place":21,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":14,"ga":18,"diff":-4,"S":1.035,"ovr":58,"rank":null,"of":110,"q":false,"covr":63,"delta":-5},{"id":"82","nick":"Nas","name":"Alexey Starovoytov","city":"Omsk","year":2005,"place":36,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":9,"ga":18,"diff":-9,"S":1.035,"ovr":46,"rank":null,"of":110,"q":false,"covr":50,"delta":-4},{"id":"84","nick":"Noname2111","name":"Fyodor Dovolnov","city":"Moscow","year":2006,"place":33,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":17,"ga":29,"diff":-12,"S":1.013,"ovr":48,"rank":null,"of":110,"q":false,"covr":52,"delta":-4},{"id":"89","nick":"Olgerd","name":"Oleg Vyazovsky","city":"Saint Petersburg","year":2006,"place":28,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":21,"ga":27,"diff":-6,"S":1.013,"ovr":52,"rank":null,"of":110,"q":false,"covr":51,"delta":1},{"id":"95","nick":"Plut","name":"Artur Khayrullin","city":"Ufa","year":2006,"place":37,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":4,"ga":11,"diff":-7,"S":1.013,"ovr":46,"rank":null,"of":110,"q":false,"covr":48,"delta":-2},{"id":"98","nick":"Ramshish","name":"Roman Bernardsky","city":"Novosibirsk","year":2005,"place":40,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":2,"ga":32,"diff":-30,"S":1.035,"ovr":42,"rank":null,"of":110,"q":false,"covr":45,"delta":-3},{"id":"103","nick":"Rokky","name":"Evgeny Lesnikov","city":"Norilsk","year":2004,"place":34,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":13,"ga":37,"diff":-24,"S":1.038,"ovr":47,"rank":null,"of":110,"q":false,"covr":50,"delta":-3},{"id":"106","nick":"SADIM","name":"Dmitry Samoylov","city":"Irkutsk","year":2005,"place":22,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":21,"ga":18,"diff":3,"S":1.035,"ovr":60,"rank":null,"of":110,"q":false,"covr":65,"delta":-5},{"id":"105","nick":"S_ISH","name":"Alexander Ishimov","city":"Ufa","year":2004,"place":30,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":17,"ga":26,"diff":-9,"S":1.038,"ovr":51,"rank":null,"of":110,"q":false,"covr":55,"delta":-4},{"id":"113","nick":"Skull","name":"Maxim Dederko","city":"Novosibirsk","year":2005,"place":34,"G":4,"W":0,"T":1,"L":3,"win":0.125,"gf":11,"ga":23,"diff":-12,"S":1.035,"ovr":46,"rank":null,"of":110,"q":false,"covr":50,"delta":-4},{"id":"122","nick":"Swamp Thing","name":"Alexey Stryapin","city":"Saint Petersburg","year":2003,"place":34,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":13,"ga":21,"diff":-8,"S":0.914,"ovr":50,"rank":null,"of":110,"q":false,"covr":54,"delta":-4},{"id":"125","nick":"Teflon","name":"Oleg Rybakov","city":"Moscow","year":2006,"place":35,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":null,"ga":null,"diff":null,"S":1.013,"ovr":50,"rank":null,"of":110,"q":false,"covr":53,"delta":-3},{"id":"132","nick":"Vaclav","name":"Vyacheslav Goryaev","city":"Saint Petersburg","year":2003,"place":28,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":21,"ga":28,"diff":-7,"S":0.914,"ovr":51,"rank":null,"of":110,"q":false,"covr":55,"delta":-4},{"id":"134","nick":"Vanish","name":"Ivan Blinov","city":"Glazov","year":2004,"place":22,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":15,"ga":14,"diff":1,"S":1.038,"ovr":59,"rank":null,"of":110,"q":false,"covr":64,"delta":-5},{"id":"146","nick":"Булдин","name":"Vladimir Buldin","city":"Tallinn","year":2003,"place":38,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":6,"ga":40,"diff":-34,"S":0.914,"ovr":43,"rank":null,"of":110,"q":false,"covr":46,"delta":-3},{"id":"147","nick":"Бутури","name":"David Buturi","city":"Saint Petersburg","year":2003,"place":39,"G":4,"W":0,"T":0,"L":4,"win":0.0,"gf":5,"ga":42,"diff":-37,"S":0.914,"ovr":42,"rank":null,"of":110,"q":false,"covr":46,"delta":-4},{"id":"150","nick":"Крайнюков","name":"Igor Kraynyukov","city":"Saint Petersburg","year":2003,"place":31,"G":4,"W":1,"T":0,"L":3,"win":0.25,"gf":19,"ga":24,"diff":-5,"S":0.914,"ovr":52,"rank":null,"of":110,"q":false,"covr":56,"delta":-4},{"id":"153","nick":"Тищенко","name":"Andrey Tishchenko","city":"Moscow","year":2003,"place":24,"G":4,"W":2,"T":0,"L":2,"win":0.5,"gf":25,"ga":20,"diff":5,"S":0.914,"ovr":59,"rank":null,"of":110,"q":false,"covr":64,"delta":-5}];
+
+(function(){
+  const root = document.getElementById("pt");
+  const PLAYER_URLS = {"1": "../../players/001/", "2": "../../players/002/", "3": "../../players/003/", "4": "../../players/004/", "5": "../../players/005/", "6": "../../players/006/", "7": "../../players/007/", "8": "../../players/008/", "9": "../../players/009/", "10": "../../players/010/", "11": "../../players/011/", "12": "../../players/012/", "13": "../../players/013/", "14": "../../players/014/", "15": "../../players/015/", "16": "../../players/016/", "17": "../../players/017/", "18": "../../players/018/", "19": "../../players/019/", "20": "../../players/020/", "21": "../../players/021/", "22": "../../players/022/", "23": "../../players/023/", "24": "../../players/024/", "25": "../../players/025/", "26": "../../players/026/", "27": "../../players/027/", "28": "../../players/028/", "30": "../../players/030/", "31": "../../players/031/", "32": "../../players/032/", "33": "../../players/033/", "34": "../../players/034/", "35": "../../players/035/", "36": "../../players/036/", "37": "../../players/037/", "38": "../../players/038/", "39": "../../players/039/", "40": "../../players/040/", "41": "../../players/041/", "42": "../../players/042/", "43": "../../players/043/", "44": "../../players/044/", "45": "../../players/045/", "46": "../../players/046/", "47": "../../players/047/", "48": "../../players/048/", "49": "../../players/049/", "50": "../../players/050/", "51": "../../players/051/", "52": "../../players/052/", "53": "../../players/053/", "54": "../../players/054/", "55": "../../players/055/", "56": "../../players/056/", "57": "../../players/057/", "58": "../../players/058/", "59": "../../players/059/", "60": "../../players/060/", "61": "../../players/061/", "62": "../../players/062/", "63": "../../players/063/", "64": "../../players/064/", "65": "../../players/065/", "66": "../../players/066/", "67": "../../players/067/", "68": "../../players/068/", "69": "../../players/069/", "70": "../../players/070/", "71": "../../players/071/", "72": "../../players/072/", "73": "../../players/073/", "74": "../../players/074/", "75": "../../players/075/", "76": "../../players/076/", "77": "../../players/077/", "78": "../../players/078/", "79": "../../players/079/", "80": "../../players/080/", "81": "../../players/081/", "82": "../../players/082/", "83": "../../players/083/", "85": "../../players/085/", "84": "../../players/084/", "86": "../../players/086/", "87": "../../players/087/", "88": "../../players/088/", "89": "../../players/089/", "90": "../../players/090/", "91": "../../players/091/", "92": "../../players/092/", "93": "../../players/093/", "94": "../../players/094/", "95": "../../players/095/", "96": "../../players/096/", "97": "../../players/097/", "98": "../../players/098/", "99": "../../players/099/", "100": "../../players/100/", "101": "../../players/101/", "102": "../../players/102/", "103": "../../players/103/", "104": "../../players/104/", "105": "../../players/105/", "106": "../../players/106/", "107": "../../players/107/", "108": "../../players/108/", "109": "../../players/109/", "110": "../../players/110/", "111": "../../players/111/", "112": "../../players/112/", "113": "../../players/113/", "114": "../../players/114/", "115": "../../players/115/", "116": "../../players/116/", "117": "../../players/117/", "118": "../../players/118/", "119": "../../players/119/", "120": "../../players/120/", "121": "../../players/121/", "122": "../../players/122/", "123": "../../players/123/", "124": "../../players/124/", "125": "../../players/125/", "126": "../../players/126/", "127": "../../players/127/", "128": "../../players/128/", "129": "../../players/129/", "130": "../../players/130/", "131": "../../players/131/", "132": "../../players/132/", "133": "../../players/133/", "134": "../../players/134/", "135": "../../players/135/", "136": "../../players/136/", "137": "../../players/137/", "138": "../../players/138/", "139": "../../players/139/", "140": "../../players/140/", "141": "../../players/141/", "142": "../../players/142/", "143": "../../players/143/", "144": "../../players/144/", "145": "../../players/145/", "146": "../../players/146/", "147": "../../players/147/", "148": "../../players/148/", "149": "../../players/149/", "150": "../../players/150/", "151": "../../players/151/", "152": "../../players/152/", "153": "../../players/153/"};
+  const DATA = window.PT_DATA;
+  const TOTAL = DATA.length;
+  let sortKey = "rank";
+  let sortDir = 1;
+
+  const els = {
+    q: root.querySelector("[name=q]"),
+    city: root.querySelector("[name=city]"),
+    year: root.querySelector("[name=year]"),
+    qual: root.querySelector("[name=qual]"),
+    reset: root.querySelector("[data-reset]"),
+    count: root.querySelector(".pt-count"),
+    thead: root.querySelector(".pt-thead"),
+    tbody: root.querySelector(".pt-tbody"),
+    method: root.querySelector(".pt-method"),
+  };
+  if (els.method){
+    const syncMethod = function(){ root.classList.toggle("pt-method-open", !!els.method.open); };
+    els.method.addEventListener("toggle", syncMethod);
+    syncMethod();
+  }
+
+  function esc(s){
+    return String(s==null?"":s).replace(/[&<>"']/g, function(c){
+      return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"})[c];
+    });
+  }
+  function nickCell(d){
+    var url = PLAYER_URLS[d.id];
+    if (url) return '<a href="'+url+'">'+esc(d.nick)+"</a>";
+    return esc(d.nick);
+  }
+  function winPct(d){
+    if (d.win == null) return "—";
+    return Math.round(d.win * 100) + "%";
+  }
+  function fmtDiff(n){
+    if (n == null) return "—";
+    if (n > 0) return "+" + n;
+    if (n < 0) return "−" + Math.abs(n);
+    return "0";
+  }
+  function placeCell(p){
+    if (p == null) return "—";
+    var cls = p===1?"plc-1":p===2?"plc-2":p===3?"plc-3":p<=8?"plc-8":"plc-x";
+    return '<span class="plc '+cls+'">'+p+"</span>";
+  }
+  function rankCell(d){
+    if (d.rank == null) return '<span class="pt-outrank">unranked</span>';
+    return "#"+d.rank+" из "+d.of;
+  }
+  function deltaCell(n){
+    if (n == null) return "—";
+    var cls = n>0?"delta-pos":n<0?"delta-neg":"";
+    var t = n>0?("+"+n):n<0?("−"+Math.abs(n)):"0";
+    return '<span class="'+cls+'">'+t+"</span>";
+  }
+  function wtl(d){ return d.W+"–"+d.T+"–"+d.L; }
+  function goals(d){
+    if (d.gf==null || d.ga==null) return "—";
+    return d.gf+":"+d.ga;
+  }
+
+  const COLS = [
+    ["nick","Nick",""],
+    ["city","City",""],
+    ["year","Prime Year","num"],
+    ["place","Place в<br>тот year","cen"],
+    ["G","Games","num"],
+    ["wtl","W–D–L","num"],
+    ["win","Win %","num"],
+    ["goals","Goals","num"],
+    ["diff","Diff","num"],
+    ["S","Сила RC<br>(индекс)","num"],
+    ["ovr","Прайм-OVR","num"],
+    ["rank","Prime Rank","num"],
+    ["covr","Career OVR","num"],
+    ["delta","Прайм −<br>общий","num"]
+  ];
+
+  function val(d, key){
+    if (key==="wtl") return d.W + 0.01*d.T - 0.0001*d.L;
+    if (key==="goals") return d.diff;
+    if (key==="S") return d.S;
+    if (key==="ovr") return d.ovr;
+    if (key==="covr") return d.covr;
+    return d[key];
+  }
+
+  function filtered(){
+    var q = els.q.value.trim().toLowerCase();
+    var city = els.city.value;
+    var year = els.year.value;
+    var qual = els.qual.checked;
+    return DATA.filter(function(d){
+      if (qual && !d.q) return false;
+      if (city && d.city !== city) return false;
+      if (year && String(d.year) !== year) return false;
+      if (q){
+        var blob = (d.nick+" "+d.name+" "+d.city).toLowerCase();
+        if (blob.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function sorted(list){
+    return list.slice().sort(function(a,b){
+      var va = val(a, sortKey), vb = val(b, sortKey);
+      var ea = va==null || va==="";
+      var eb = vb==null || vb==="";
+      if (ea && eb) return a.nick.localeCompare(b.nick,"ru",{sensitivity:"base"});
+      if (ea) return 1;
+      if (eb) return -1;
+      var r;
+      if (typeof va === "string") r = va.localeCompare(vb,"ru",{sensitivity:"base",numeric:true});
+      else r = (va<vb)?-1:(va>vb)?1:0;
+      if (r===0) r = a.nick.localeCompare(b.nick,"ru",{sensitivity:"base"});
+      return sortDir * r;
+    });
+  }
+
+  function arrow(key){
+    if (key!==sortKey) return '<span class="pt-sort"></span>';
+    return '<span class="pt-sort">'+(sortDir===1?"▲":"▼")+"</span>";
+  }
+
+  function head(){
+    return "<tr>"+COLS.map(function(c){
+      return '<th class="'+(c[0]==="nick"?"pt-nick ":"")+(c[2]||"")+'" data-key="'+c[0]+'" scope="col">'+c[1]+arrow(c[0])+"</th>";
+    }).join("")+"</tr>";
+  }
+
+  function row(d){
+    return "<tr>"+
+      '<td class="pt-nick">'+nickCell(d)+"</td>"+
+      "<td>"+esc(d.city)+"</td>"+
+      '<td class="num">'+d.year+"</td>"+
+      '<td class="cen">'+placeCell(d.place)+"</td>"+
+      '<td class="num">'+d.G+"</td>"+
+      '<td class="num">'+wtl(d)+"</td>"+
+      '<td class="num">'+winPct(d)+"</td>"+
+      '<td class="num">'+goals(d)+"</td>"+
+      '<td class="num">'+fmtDiff(d.diff)+"</td>"+
+      '<td class="num">'+d.S.toFixed(3)+"</td>"+
+      '<td class="num"><b>'+d.ovr+"</b></td>"+
+      '<td class="num">'+rankCell(d)+"</td>"+
+      '<td class="num">'+(d.covr==null?"—":d.covr)+"</td>"+
+      '<td class="num">'+deltaCell(d.delta)+"</td>"+
+      "</tr>";
+  }
+
+  function render(){
+    var list = sorted(filtered());
+    els.count.textContent = "Showing " + list.length + " из " + TOTAL;
+    els.thead.innerHTML = head();
+    els.tbody.innerHTML = list.map(row).join("");
+    els.thead.querySelectorAll("th[data-key]").forEach(function(th){
+      th.setAttribute("aria-sort", th.getAttribute("data-key")===sortKey ? (sortDir===1?"ascending":"descending") : "none");
+    });
+  }
+
+  els.thead.addEventListener("click", function(ev){
+    var th = ev.target.closest("th[data-key]");
+    if (!th) return;
+    var key = th.getAttribute("data-key");
+    if (sortKey===key) sortDir *= -1;
+    else { sortKey=key; sortDir=1; }
+    render();
+  });
+  ["input","change"].forEach(function(evt){
+    els.q.addEventListener(evt, render);
+    els.city.addEventListener(evt, render);
+    els.year.addEventListener(evt, render);
+    els.qual.addEventListener(evt, render);
+  });
+  els.reset.addEventListener("click", function(){
+    els.q.value=""; els.city.value=""; els.year.value=""; els.qual.checked=false;
+    sortKey="rank"; sortDir=1;
+    render();
+  });
+  render();
+})();
+
+</script>
+</body>
+</html>
