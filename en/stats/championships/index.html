@@ -282,18 +282,18 @@ img{object-fit:contain}
 <script>
 
 (function(){
-  /* ДАННЫЕ: правьте здесь. null = нет значения (показывается «—»). */
+  /* ДАННЫЕ: правьте здесь. null = n/a (показывается «—»). */
   var YEARS=[2003,2004,2005,2006,2007,2008,2009];
   var METRICS=[
-    {title:"Cities-участники",          values:[9,12,9,10,10,10,14],                 decimals:0, suffix:""},
-    {title:"Иногородние участники",     values:[58,70,65,55,72,74,71],               decimals:0, suffix:"%"},
-    {title:"Среднее goals/game",      values:[9.97.10.91.8.67.10.75.7.64.8.23.6.95], decimals:2, suffix:""},
-    {title:"Среднее goals/game in playoffs", values:[10.29.8.65.8.78.10.22.8.40.8.59.7.50], decimals:2, suffix:""}
+    {title:"Participating Cities",          values:[9,12,9,10,10,10,14],                 decimals:0, suffix:""},
+    {title:"Visiting Players",     values:[58,70,65,55,72,74,71],               decimals:0, suffix:"%"},
+    {title:"Goals per Game (5m)",      values:[9.97,10.91,8.67,10.75,7.64,8.23,6.95], decimals:2, suffix:""},
+    {title:"Playoff Goals per Game", values:[10.29,8.65,8.78,10.22,8.40,8.59,7.50], decimals:2, suffix:""}
   ];
   /* Новые показатели: рассчитаны по t_Results скриптом rebuild_pages/compute_all.py; notes = n/N по годам, nullNotes = причина «—», partial = неполный охват (*). */
   var NEW_METRICS=[
  {
-  "title": "Games, решённые в 1 шайбу",
+  "title": "1-Goal Games",
   "values": [
    27.3,
    22.1,
@@ -309,8 +309,8 @@ img{object-fit:contain}
    "33 of 121 games",
    "31 of 140 games",
    "43 of 138 games",
-   "17 of 74 games; exact known scores only: 74 of 138 игровых games года",
-   "47 of 139 games; без 1 технического результата",
+   "17 of 74 games; exact scores only: 74 of 138 played games",
+   "47 of 139 games; excl. 1 forfeit",
    "63 of 175 games",
    "70 of 220 games"
   ],
@@ -332,10 +332,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля games с разницей ровно 1 шайба по фактическому счёту (включая OT). Знаменатель — games с известным точным счётом (статус genau у хотя бы одной перспективы, без ungenau), без технических результатов. Metric сырая: для 10-минутных games 2007 года не пересчитывается."
+  "method": "Share of games decided by exactly 1 goal in actual score (incl. OT). Denominator: games with exact recorded scores, excluding forfeits. Raw scale (2007 10-minute games not normalized)."
  },
  {
-  "title": "Крупные победы (diff ≥ 5 в 5-мин. шкале)",
+  "title": "Blowouts (5+ Goal Margin, 5m Scale)",
   "values": [
    28.1,
    35.7,
@@ -351,8 +351,8 @@ img{object-fit:contain}
    "34 of 121 games",
    "50 of 140 games",
    "36 of 138 games",
-   "30 of 74 games; exact known scores only: 74 of 138 игровых games года",
-   "31 of 139 games; без 1 технического результата",
+   "30 of 74 games; exact scores only: 74 of 138 played games",
+   "31 of 139 games; excl. 1 forfeit",
    "43 of 175 games",
    "33 of 220 games"
   ],
@@ -374,10 +374,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля games с разницей ≥ 5 шайб после приведения к 5-минутным периодам (Diff _ 5m; не индексная шкала 5mN и не авторское поле «Разгромы»). Тот же знаменатель: известные точные счета без технических результатов."
+  "method": "Share of games with a 5+ goal differential after normalizing to 5-minute periods (Diff_5m). Denominator: games with exact recorded scores, excluding forfeits."
  },
  {
-  "title": "Games с отметкой OT — групповой этап",
+  "title": "Overtime Games — Group Stage",
   "values": [
    11.5,
    10.8,
@@ -393,8 +393,8 @@ img{object-fit:contain}
    "12 of 104 games",
    "13 of 120 games",
    "12 of 120 games",
-   "7 of 72 games; только games с известным счётом и типом исхода: 72 of 120",
-   "9 of 89 games; без 1 технического результата",
+   "7 of 72 games; games with known score & outcome: 72 of 120",
+   "9 of 89 games; excl. 1 forfeit",
    "20 of 141 games",
    "18 of 180 games"
   ],
@@ -416,10 +416,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля games с пометкой OT (тип исхода OT / «OT» в счёте) среди games группового этапа с известным счётом, без технических результатов. Регламент овертаймов по годам не восстанавливался; в группах встречаются ничьи. Неточные (ungenau) счета включены: тип исхода у них указан."
+  "method": "Share of group-stage games marked OT among games with recorded scores, excluding forfeits. Approximate scores are included when outcome type is recorded."
  },
  {
-  "title": "Games с отметкой OT — плей-офф",
+  "title": "Overtime Games — Playoffs",
   "values": [
    23.5,
    15.0,
@@ -458,10 +458,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля games с пометкой OT (тип исхода OT / «OT» в счёте) среди games плей-офф с известным счётом, без технических результатов. Регламент овертаймов по годам не восстанавливался; в группах встречаются ничьи. Неточные (ungenau) счета включены: тип исхода у них указан."
+  "method": "Share of playoff games marked OT among games with recorded scores, excluding forfeits. Approximate scores are included when outcome type is recorded."
  },
  {
-  "title": "Новички (впервые на RC)",
+  "title": "Rookies (First RC Appearance)",
   "values": [
    null,
    77.5,
@@ -483,7 +483,7 @@ img{object-fit:contain}
    "21 of 48 players"
   ],
   "nullNotes": [
-   "нет предыдущих RC в базе",
+   "no prior RC in database",
    null,
    null,
    null,
@@ -500,10 +500,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля players года, которых нет ни в одном предыдущем RC базы. Считается по ID игрока; charly_gold учтён как один игрок за все свои чемпионаты, включая 2004 year."
+  "method": "Share of that year's field with no prior Russian Championship appearance in the database. Tracked by player ID."
  },
  {
-  "title": "Удержание players прошлого RC",
+  "title": "Returning Players (from Prior RC)",
   "values": [
    null,
    22.5,
@@ -517,15 +517,15 @@ img{object-fit:contain}
   "suffix": "%",
   "notes": [
    null,
-   "9 of 40 players RC 2003",
-   "20 of 40 players RC 2004",
-   "15 of 40 players RC 2005",
-   "17 of 40 players RC 2006",
-   "19 of 36 players RC 2007",
-   "19 of 42 players RC 2008"
+   "9 of 40 players from RC 2003",
+   "20 of 40 players from RC 2004",
+   "15 of 40 players from RC 2005",
+   "17 of 40 players from RC 2006",
+   "19 of 36 players from RC 2007",
+   "19 of 42 players from RC 2008"
   ],
   "nullNotes": [
-   "нет предыдущего RC в базе",
+   "no prior RC in database",
    null,
    null,
    null,
@@ -542,10 +542,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля players предыдущего RC, сыгравших и в этом году: |участники t ∩ участники t−1| / |участники t−1|. По ID игрока; charly_gold учтён как один игрок за все свои чемпионаты, включая 2004 year."
+  "method": "Share of the previous year's participants who also played in the current year: |players_t ∩ players_(t-1)| / |players_(t-1)|. Tracked by player ID."
  },
  {
-  "title": "Вернулись после пропуска (чел.)",
+  "title": "Returned After Missing a Year (Players)",
   "values": [
    null,
    null,
@@ -567,8 +567,8 @@ img{object-fit:contain}
    "8 of 48 players"
   ],
   "nullNotes": [
-   "нет предыдущих RC в базе",
-   "пропуск невозможен: до 2004 был один RC",
+   "no prior RC in database",
+   "not applicable: only one prior RC before 2004",
    null,
    null,
    null,
@@ -584,10 +584,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Число players года, игравших на каком-либо более раннем RC, но пропустивших предыдущий. Не путать с удержанием. По ID игрока; charly_gold учтён как один игрок за все свои чемпионаты, включая 2004 year."
+  "method": "Number of players who appeared in an earlier RC, missed the previous year, and returned. Tracked by player ID."
  },
  {
-  "title": "Доля players of 3 самых представленных городов",
+  "title": "Share of Players from Top 3 Cities",
   "values": [
    80.0,
    60.0,
@@ -626,10 +626,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Total players трёх самых представленных городов / все участники года. City игрока берётся за этот чемпионат (t_Players, City_RC03…City_RC09; то же поле City в t_Results). Два игрока меняли city между годами: ID 20 (2004 Ufa, 2008–2009 Moscow) и Ustas (2008 Novosibirsk, 2009 Moscow)."
+  "method": "Sum of players from the three largest cities divided by total field size. City is taken per tournament (t_Players / t_Results)."
  },
  {
-  "title": "Камбэки в сериях до 2 wins",
+  "title": "Comebacks in Best-of-3 Series",
   "values": [
    0.0,
    28.6,
@@ -668,10 +668,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля series плей-офф до 2 wins, которые выиграл игрок, проигравший первый Game series. 3rd Place Game не считается серией. Формат определён по базе (число wins победителя series)."
+  "method": "Share of best-of-3 playoff series won by the player who lost Game 1. Excludes 3rd place games."
  },
  {
-  "title": "Камбэки в сериях до 3 wins",
+  "title": "Comebacks in Best-of-5 Series",
   "values": [
    null,
    null,
@@ -693,13 +693,13 @@ img{object-fit:contain}
    null
   ],
   "nullNotes": [
-   "в этом году таких series не было",
-   "в этом году таких series не было",
-   "в этом году таких series не было",
-   "в этом году таких series не было",
+   "no best-of-5 series that year",
+   "no best-of-5 series that year",
+   "no best-of-5 series that year",
+   "no best-of-5 series that year",
    null,
-   "в этом году таких series не было",
-   "в этом году таких series не было"
+   "no best-of-5 series that year",
+   "no best-of-5 series that year"
   ],
   "partial": [
    false,
@@ -710,10 +710,10 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Доля series плей-офф до 3 wins, которые выиграл игрок, проигравший первый Game series. 3rd Place Game не считается серией. Формат определён по базе (число wins победителя series)."
+  "method": "Share of best-of-5 playoff series won by the player who lost Game 1. Excludes 3rd place games."
  },
  {
-  "title": "Прошлогодние полуфиналисты снова в топ-4",
+  "title": "Prior-Year Semifinalists Back in Top 4",
   "values": [
    null,
    1,
@@ -727,15 +727,15 @@ img{object-fit:contain}
   "suffix": "",
   "notes": [
    null,
-   "1 of 4 semifinalists RC 2003",
-   "1 of 4 semifinalists RC 2004",
-   "2 of 4 semifinalists RC 2005",
-   "1 of 4 semifinalists RC 2006",
-   "2 of 4 semifinalists RC 2007",
-   "2 of 4 semifinalists RC 2008"
+   "1 of 4 semifinalists from RC 2003",
+   "1 of 4 semifinalists from RC 2004",
+   "2 of 4 semifinalists from RC 2005",
+   "1 of 4 semifinalists from RC 2006",
+   "2 of 4 semifinalists from RC 2007",
+   "2 of 4 semifinalists from RC 2008"
   ],
   "nullNotes": [
-   "нет предыдущего RC в базе",
+   "no prior RC in database",
    null,
    null,
    null,
@@ -752,7 +752,7 @@ img{object-fit:contain}
    false,
    false
   ],
-  "method": "Сколько из четырёх semifinalists прошлого RC снова вышли в полуфинал (топ-4 = участники полуфиналов; совпадает с финалом и матчем за 3-е место). По ID игрока."
+  "method": "How many of the previous year's four semifinalists reached the semifinals again (top 4). Tracked by player ID."
  }
 ];
   METRICS=METRICS.concat(NEW_METRICS);
@@ -766,7 +766,7 @@ img{object-fit:contain}
     var foots=[];
     YEARS.forEach(function(y,i){
       var v=m.values[i],isNull=(v===null||v===undefined);
-      var note=m.notes?m.notes[i]:null, nn=(m.nullNotes&&m.nullNotes[i])||m.nullNote||"нет значения";
+      var note=m.notes?m.notes[i]:null, nn=(m.nullNotes&&m.nullNotes[i])||m.nullNote||"n/a";
       var part=m.partial&&m.partial[i];
       var row=document.createElement("div");
       row.className="rcc-row"+(isNull?" is-null":"")+(!isNull&&v===max?" is-max":"");
@@ -785,7 +785,7 @@ img{object-fit:contain}
       var p=document.createElement("p");p.textContent=m.method;d.appendChild(p);
       var ul=document.createElement("ul");
       YEARS.forEach(function(y,i){var li=document.createElement("li");var v=m.values[i];
-        li.textContent=y+": "+((v===null||v===undefined)?"— ("+((m.nullNotes&&m.nullNotes[i])||"нет значения")+")":fmt(v,m.decimals,m.suffix)+(m.notes[i]?" — "+m.notes[i]:""));ul.appendChild(li);});
+        li.textContent=y+": "+((v===null||v===undefined)?"— ("+((m.nullNotes&&m.nullNotes[i])||"n/a")+")":fmt(v,m.decimals,m.suffix)+(m.notes[i]?" — "+m.notes[i]:""));ul.appendChild(li);});
       d.appendChild(ul);card.appendChild(d);
     }
     grid.appendChild(card);
